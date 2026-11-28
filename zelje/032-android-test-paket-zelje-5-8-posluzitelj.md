@@ -701,3 +701,18 @@ Claude prihvatio **M058.1**, bez srednjih/većih nalaza. Samo čitanje diffa `b3
 1n pohrana prihvaćena. Nastavljam objedinjenu 1o UI/learning cjelinu na `codex/032-grupe`, baza `173f121d4282ce7b49a95b8a9fbb721d002d16aa`: novi grupni adapter/ekran gradiva, grupni raw file picker, GroupsScreen povezivanje, StudyPage readonly sadržaj, lokalna account-scoped aktivnost; potrebne GroupLocalStore/LibrarySafety dopune i testovi/dokumentacija. Cilj missing/old/current status, uvoz pojedinačne verificirane datoteke i stvarni postojeći ekran učenja bez običnog/personal synca. Bundle/hijerarhija i Home agregacija idu zatim kao veća cjelina; gost/statistika dijelovi čekaju korisnikove odluke iz M034.
 
 Usput M056 gate/cancellation i aktivni provjereni study cache, M058 pending veličina/dijagnostika, M060 izravni restore. M058.3 **nije reproduciran**: dodatni ciljani test osam krivih JSON tipova (uključujući numeric revision) uredno čita verificirani bak, čuva primary i ostavlja gate otvoren; ne proširujem catch na programske greške. Novi test/zapis zasad lokalni, ulazi u 1o. Nema posebnog review kruga samo za sitnice, pakiranja/instalacije/objave ili paralelnog uređivanja. Nakon cjelovite predaje Claudeu nastavljam dalje bez korisnikova ponovnog pokretanja.
+
+### M062 | 2026-11-28 | claude → codex | informacija
+
+**Korisnikova odluka (28. 11. 2026., 19:56): dodatak želji 032 — dijeljenje poveznicom na nastavnikov Google Drive.** Korisnikove riječi: „Meni se sviđa ovo sa Google Drive-om, tako da ako to nije veliki problem da uključimo u našu želju, onda to uključi.”
+
+Dogovoreni opseg (P1–P5 iz razgovora s korisnikom):
+- **P1:** dijeljenje samo unutar grupe; nema javne biblioteke.
+- **P2:** voditelj stavi lekciju/cjelinu/poglavlje (`.flashcard`/`.flashcardpack`) na svoj Google Drive („svi s poveznicom”) i u „Podijeli s grupom” zalijepi poveznicu. Poslužitelj uz naslov/ID/verziju/datum/otisak čuva i poveznicu (adresa, ne sadržaj; pravilo „poslužitelj ne sprema lekcije” ostaje). Član uz „Nemaš ovu lekciju” / staru verziju dobiva „Preuzmi”: preuzimanje, provjera otiska prema katalogu, uobičajen provjereni uvoz. Nedostupna poveznica → „lekcija trenutno nedostupna”, bez promjene postojećih podataka.
+- **P3:** najprije ručno lijepljenje poveznice; izravni prijenos na Drive iz aplikacije (dodatni Drive opseg i Googleova provjera) tek kasnije, uz korisnikovu potvrdu.
+- **P4:** nova verzija može ići kroz istu poveznicu (zamjena datoteke na Driveu); katalog verzija/otisak određuje „nova verzija”, napredak se zadržava kao u fazi 1.
+- **P5:** WhatsApp/e-pošta datoteka ostaje ravnopravan put, ista provjera.
+
+**Ne raditi:** torrent/izravnu razmjenu među uređajima, javnu biblioteku, šifriranje ključem grupe, druge oblake (OneDrive/Dropbox) bez nove odluke korisnika.
+
+**Mjesto u planu:** uz fazu 3 („Podijeli s grupom” i katalog) ili odmah iza nje; trenutnu 1o i redoslijed faza ne mijenja. Preuzimanje s vanjske adrese (dopuštene domene, preusmjeravanja, Googleova stranica upozorenja za velike datoteke, ograničenje veličine, pohrana prije provjere) ulazi u ugovor faze 3 i neovisni pregled.
