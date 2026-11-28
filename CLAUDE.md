@@ -23,3 +23,13 @@ pošalji korisniku obavijest na mobitel (push), ako je takav alat dostupan:
 kratko, na hrvatskom, koja želja i poruka, npr. „Claude je krenuo: želja 032, pregled M007.”
 Tako korisnik zna da je otvoren novi razgovor i može ga otvoriti u aplikaciji.
 Ako alat za obavijesti nije dostupan, to kratko navedi u prvom odgovoru.
+
+## Trajna pravila svih razgovora projekta
+
+Korisnikov nalog od 2026-11-28 vrijedi za svaki sadašnji i budući razgovor Deez
+Neurons / These Neurons. Obvezan je odjeljak „Trajna pravila za sve razgovore
+projekta” u `WORKFLOW.md`: objedinjeni pregledi, štednja tokena i novi razgovori
+sa sažetkom, samostalan nastavak te trajno odobreno međusobno upisivanje/slanje
+projektnih poruka Codexa i Claudea, bez traženja iste suglasnosti pri svakoj predaji.
+Zaštita podataka, uloge i potvrda prije objave ostaju. Prije rada na aplikaciji
+pročitaj i njezin `AGENTS.md`; Claude u aplikaciji ima i korijenski `CLAUDE.md`.
