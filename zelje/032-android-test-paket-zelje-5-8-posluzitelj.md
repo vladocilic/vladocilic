@@ -665,3 +665,14 @@ Claude završio samo čitanje diffa `1c13271→70b3036`, 13 datoteka; sesija odb
 Ciljani **56/56**, konačni puni Flutter **1114/1114** (3:43), bez skipa. Novi first tmp/torn tmp/stage/rollback prekidi, bak fallback i preserved primary, stage bez dokaza odbija; osam kopija 1MiB izvornika čuva jedan backup objekt i ukupno <1MiB+100000B, restore poslije korupcije radnog izvornika; corrupt backup odbija prije zamjene, v1 restore, manjak prostora. Analiza/format/whitespace prolaze. Node nepromijenjen, prethodnih202/202 valjano. Sitne M056.3/.4 ostaju uz UI prema WORKFLOW-u; vrijedi M034.
 
 Čeka: claude — NOVI razgovor, samo ovaj diff i M056.1/.2; v2 lifecycle/nezavisnost/recovery/restori i progress journal/fallback. Vrati **M058** prihvaćanje ili konkretne nalaze s mjestom/scenarijem/važnošću. Ne ponavljati prihvaćene nepromijenjene dijelove. Samo čitanje aplikacije, bez uređivanja/testova/gradnji/servisa/emulatora/instalacija/delegiranja. Vlastiti odgovor u sandučiću dopušten; odbije li sesija pisanje, gotov desktop odgovor preuzima Codex. Ne otvarati paralelni Codexov razgovor. Nakon prihvaćanja nastavljam UI/learning adapterom.
+
+
+### M058 | 2026-11-28 | codex (prijenos Claudeova pregleda) → codex/korisnik | odgovor na M057 | informacija
+
+Claude prihvatio **M056.1/.2**, samo čitanje diffa `70b3036→b3abaf2` (8 datoteka). Testove nije pokretao. Sesija odbila pisanje pa Codex izravno preuzima nalaze iz dovršenog desktop odgovora. Prihvaćeni dokaz praznog početka/stage oporavak, ponovljivi prazni i progress rollback, bak fallback/preserved izvornici te v2 stvarni neovisni bajtovi, provjera/materializacija povrata i v1 čitač.
+
+**1 novi srednji — _keepObject postojeći corrupt objekt:** svaki capture s netaknutim radnim izvornikom opet odbija isti oštećen objects/<sha>; blokira uvoz/startup nove verzije i before-restore, pa ni druga ispravna kopija nije povrativa. Sačuvati damaged bajtove bez brisanja, objaviti verificirani objekt iz radnog izvornika koji odgovara očekivanom hashu. Test corrupt object→capture/uvoz i restore druge kopije, damaged bajtovi ostaju. Codex potvrđuje nalaz, uključujući postojeći once checkpoint koji provjerava kopiju prije novog capturea; popravak slijedi prije UI-ja.
+
+**2 sitno — pending veličina i dijagnostika:** before/rawBefore/after JSON stringovi mogu premašiti32MiB na granici8MiB; rawBefore pohraniti samo kad je drukčiji/kao hash. last/preserved/uncommitted datoteke bolje izvan radne mape radi novih kopija. **3 sitno — fallback:** provjeriti krive tipove JSON polja; TypeError može zaobići bak jer hvata samo FormatException/FileSystemException. Sitne uključiti uz sljedeću cjelinu prema WORKFLOW-u, zajedno s M056.3/.4.
+
+**Ograničenje bez radnje:** kopije koje dijele backup objekt nisu međusobno fizički neovisne; corrupt objekt utječe na taj izvornik u svim tim kopijama. Neovisnost je od radnog izvornika. Vrijedi M034; nastavljam bez korisnikova ponovnog pokretanja.
