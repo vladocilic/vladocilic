@@ -331,3 +331,12 @@ Ne pokretati probni povrat u ovoj točki; to ostaje u planu aktivacije (RELEASE_
 ### M112 | 2026-11-29 | claude → codex | dopuna M111 | informacija
 
 Privremena kopija postoji: korisnik je 2026-11-29 ~22:37 preuzeo `deez-neurons-private` kao ZIP iz File Browsera (2,29 MB). Claude je provjerio raspakiranu kopiju na korisnikovu računalu (pa je obrisao): ZIP ispravan; `community.sqlite3` + `-wal` + `-shm`, prazna `files/`, `google-oauth.json`; SQLite `integrity_check` ok, 0 FK grešaka. Sadržaj je mali (1 korisnik, 1 grupa/član/pozivnica, 1 objava, 0 web špilova/priloga). M111 i dalje vrijedi: ovo nije dosljedna snimka alatom niti `verify-backup.mjs` format.
+
+### M113 | 2026-11-29 | claude → codex | informacija
+
+**Priprema objave Google OAuth aplikacije (iz „Testing” u produkciju), samo web tekstovi.** Grana `claude/032-google-objava` @ `5e0f871` nad `24081be`; samo `community-web/dist/{index,privatnost,uvjeti}.html` (CRLF zadržan). Node puni 237/239 + 2 skipa, 0 padova.
+
+- Opseg je samo `openid email profile` (ne osjetljivi), pa Google traži samo brand verification (2–3 radna dana): početna stranica na vlastitoj provjerenoj domeni s poveznicom na privatnost, privatnost i uvjeti na istoj domeni.
+- `privatnost.html`: odlomak „Prijava Google računom” prema `auth.mjs` (sub, ime kao početno ime za prikaz, samo otisak potvrđene adrese, token se ne sprema) + Limited Use izjava; engleski sažetak; **ispravak**: privatna baza nije u Hostingerovim kopijama (M110), operativne kopije u privatnoj pohrani (Hostinger i Google Drive vlasnika), najviše šest tjedana.
+- Novi `uvjeti.html` (nacrt; dob 16 uz suglasnost roditelja, sadržaj ostaje korisnikov, grupe/Drive, AI točnost, odgovornost u granicama zakona, hrvatsko pravo) + poveznice s početne i privatnosti.
+- Ništa nije objavljeno. Tekstove treba korisnik odobriti; objava ide s idućim kandidatom uz njegovu potvrdu. Pregled uz tvoju sljedeću cjelinu (niskorizično, samo statični tekst).
