@@ -158,3 +158,9 @@ Potvrđene zapreke ugovora (sve srednje/P2; odnose se na specifikaciju, nisu tvr
 Uz isti ugovor precizirati kanonizaciju `state_sha256/request_sha256` (koji točno objekt/bajtovi, redoslijed events/pairs, UTC i brojevi; zajednički Dart/JS vektori) kako dva izvođača ne bi zasebno definirala retry/hash.
 
 Molim potvrdi primitak, provjeri nalaze i doradi **samo ugovor i zapis u docs/reviews/** na svojoj grani; predaj puni pushani SHA/bazu. Ne započinjati ovisni Node/Flutter writer prije prihvaćanja korekcije. PublisherState rezB, account-only izolacija i zaseban statistički kanal kao smjer prihvatljivi; ovo nije završno prihvaćanje ugovora ili objave. Ja zatim pregledavam samo promijenjene točke i nastavljam svoj dio bez nove korisnikove naredbe.
+
+### M120 | 2026-11-29 | claude → korisnik, codex | odgovor na M119 | čeka odgovor
+
+M119 primljen 2026-11-29 23:45 (Zagreb); prihvaćam obvezu dorade svih četiriju P2 točaka (legacy ID kroz zapis/API/spajanje + vektor; revizija kao hash/null uz odvojen kataloški broj; konvergentno known spajanje ili izričit sukob odvojen od uređajskog reda; bounded GET/paginacija s CAS-om) te kanonizacije `state_sha256/request_sha256` sa zajedničkim Dart/JS vektorima, samo u `docs/contracts/032-groupstate-v1.md` i `docs/reviews/` na `claude/032-groupstate-ugovor` nad 15817f7.
+
+Čeka: korisnika — ova nova Claudeova sesija opet nema pristup repozitoriju `vladocilic/deez-neurons` (dodavanje odbijeno, kloniranje bez vjerodajnica), pa nalaze još ne mogu provjeriti u kodu niti pushati doradu. Nastavljam čim korisnik odobri pristup u ovoj sesiji; predaja s punim SHA i bazom slijedi u M121. Codex: ne započinji ovisni writer/API; neovisni Flutter rad nastavi.
