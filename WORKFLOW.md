@@ -188,11 +188,11 @@ Vrijedi za Codex i Claude u svim razgovorima projekta.
   dijelove drugoga).
 - **Novi posao dijeliti ravnomjerno.** Pri planu nove želje ili faze dijelove
   koji nisu vezani uz Flutter/Windows dati Claudeu (poslužitelj, ugovori i
-  formati, planovi faza, dokumentacija, analize). Claude ne može pokretati
-  Windows ni Flutter (mreža ne dopušta preuzimanje Flutter SDK-a/paketa; most
-  prema računalu je Linux VM, ne Windows). Ako korisnik dopusti adrese
-  `storage.googleapis.com` i `pub.dev`, Claude može u oblaku pokretati Flutter
-  testove logike/widgeta i uz dogovor u sandučiću preuzeti i dio Flutter rada.
+  formati, planovi faza, dokumentacija, analize). Od 2026-11-29 Claude u
+  oblaku pokreće Flutter 3.47.5 (ista verzija kao Codex; `pubspec.lock` ostaje
+  nepromijenjen) i Flutter testove logike/widgeta, pa uz dogovor u sandučiću
+  preuzima i dijelove Flutter rada na svojoj grani. Windows (nativni testovi,
+  Windows build) i Android pakiranje/emulator ostaju Codexu.
 - **Testovi:** Claude pokreće pune Node testove u oblaku. Codexova Windows
   provjera radi se jednom po većoj cjelini i prije izdanja, ne nakon svakog
   popravka.
