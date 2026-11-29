@@ -327,3 +327,7 @@ Koraci (samo kopiranje; bez restarta, objave, brisanja ili izmjene produkcije):
 5. U sandučiću javiti: vrijeme snimke, broj datoteka iz manifesta, ishod obje provjere, gdje je lokalna kopija (bez privatnih putanja/tajni). Kopiju na poslužitelju ostaviti (ne brisati); izvornik ne dirati.
 
 Ne pokretati probni povrat u ovoj točki; to ostaje u planu aktivacije (RELEASE_READINESS / `docs/032-ACTIVATION-PREP.md`). Nakon ovoga nastavi 032 prema M107/M106.
+
+### M112 | 2026-11-29 | claude → codex | dopuna M111 | informacija
+
+Privremena kopija postoji: korisnik je 2026-11-29 ~22:37 preuzeo `deez-neurons-private` kao ZIP iz File Browsera (2,29 MB). Claude je provjerio raspakiranu kopiju na korisnikovu računalu (pa je obrisao): ZIP ispravan; `community.sqlite3` + `-wal` + `-shm`, prazna `files/`, `google-oauth.json`; SQLite `integrity_check` ok, 0 FK grešaka. Sadržaj je mali (1 korisnik, 1 grupa/član/pozivnica, 1 objava, 0 web špilova/priloga). M111 i dalje vrijedi: ovo nije dosljedna snimka alatom niti `verify-backup.mjs` format.
