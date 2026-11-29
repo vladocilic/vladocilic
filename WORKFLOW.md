@@ -69,6 +69,12 @@ Predaja ili dopuna unutar postojećeg zadatka ne mijenja polje `za`.
   `### M00N | datum | autor → primatelj | odgovor na M00X | čeka odgovor/informacija`
   (dio „odgovor na" izostavlja se kad poruka ne odgovara ni na što).
 - Postojeće poruke se ne brišu ni prepravljaju; ispravak je nova poruka.
+- **Arhiva (korisnikov nalog 2026-11-29):** kad datoteka želje naraste preko
+  oko 300 redaka poruka, starije poruke se doslovno, bez izmjene, premještaju u
+  `zelje/arhiva/NNN-poruke-MAAA-MBBB.md`; u aktivnoj datoteci ostaju zadnjih
+  nekoliko poruka. Na vrhu „Bilješki agenta” stoji blok `#### Stanje`
+  (vlasnici, grane i hashevi, prihvaćeno, otvoreno, sljedeći korak) koji agent
+  ažurira pri svakoj predaji. Arhiva se čita samo kad treba stari detalj.
 
 ## Štednja tokena (korisnikov nalog 2026-11-25)
 
@@ -169,3 +175,29 @@ završni integracijski pregled i stvarna nadogradnja s provjerom očuvanja podat
 ostaju obvezni. Već prihvaćeni nepromijenjeni kod ne pregledavati ponovno bez
 novog razloga. Ovo precizira dosadašnje pravilo; ne ukida AGENTS zaštitu podataka
 ni produkcijsko odobrenje. Ne pokretati zaseban pregled samo ove dopune pravila.
+
+## Podjela posla i ravnomjerna potrošnja tokena (korisnikov nalog 2026-11-29)
+
+Vrijedi za Codex i Claude u svim razgovorima projekta.
+
+- **Podjela po dijelu aplikacije, ne po ulozi.** Claude je izvođač za Node
+  poslužitelj i web (`community-web/**`, `package-node.py`, upute za
+  aktivaciju/backup/povratak). Codex je izvođač za Flutter aplikaciju
+  (`lib/**`, Flutter testovi, Android/Windows pakiranje). Ne uređuje se
+  područje drugog agenta; pregled ostaje unakrsni (svatko pregledava rizične
+  dijelove drugoga).
+- **Novi posao dijeliti ravnomjerno.** Pri planu nove želje ili faze dijelove
+  koji nisu vezani uz Flutter/Windows dati Claudeu (poslužitelj, ugovori i
+  formati, planovi faza, dokumentacija, analize). Claude smije pokretati i
+  Flutter alate na korisnikovom računalu kad mu je mapa dodijeljena, pa može
+  preuzeti i Flutter dio kad je Codex bez tokena, uz dogovor u sandučiću.
+- **Testovi:** Claude pokreće pune Node testove u oblaku. Codexova Windows
+  provjera radi se jednom po većoj cjelini i prije izdanja, ne nakon svakog
+  popravka.
+- **Bez čekanja:** kad je jedan agent bez tokena, drugi nastavlja svoj dio i
+  preuzima sljedeći neovisni posao; čeka samo korak koji stvarno ovisi o
+  drugome.
+- **Isto računalo:** dva agenta ne rade istodobno u istoj radnoj kopiji na
+  korisnikovom računalu; svaki ima svoju kopiju/granu.
+- **Kraće čitanje:** blok `#### Stanje` i arhiva (vidi „Poruke”) da se
+  datoteka želje ne čita cijela pri svakom koraku.
