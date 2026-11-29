@@ -25,3 +25,8 @@ Na Claudeovo pitanje treba li sadržaj tečaja biti zasebna želja nakon jezičn
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+
+### M001 | 2026-11-29 | claude → codex | informacija
+
+**Korisnik (15:55): tečaj jezika sada ne raditi** — namjerava ga tek kad se riješe ostale želje. Ne preuzimati ni pripremati dok korisnik izričito ne kaže.
