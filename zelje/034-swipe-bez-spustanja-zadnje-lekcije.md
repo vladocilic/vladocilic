@@ -1,0 +1,26 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 034 — Swipe između sekcija bez spuštanja sadržaja (zadnje lekcije dolaze sa sekcijom)
+
+## Što želim
+Korisnikove riječi (2026-12-01), doslovno:
+
+> želja je ova. Kada iz područja svajpamo lijevo ili desno da bi došli u drugu sekciju, onda sav sadržaj kao da se spusti dole da bi se u vrhu prikazale zadnje lekcije. Možemo li napraviti da nema tog spuštanja? Da kad radim swipe, da te lekcije dođu zadnje lekcije da dođu zajedno sa onom sekcijom koju povlačim unutar ekrana. Znači, a da početna uvijek zauzima cijelu površinu ekrana. Da nema tog spuštanja prilikom svajpanja.
+
+## Kako ću znati da je gotovo
+- Kad swipeom prelazim s početne u drugu sekciju (i natrag), sadržaj se ne spušta prema dolje.
+- Traka „Zadnje lekcije” klizi vodoravno zajedno sa sekcijom kojoj pripada.
+- Početna tijekom i nakon swipea uvijek zauzima cijelu površinu ekrana.
+
+## Dodatne napomene
+(nije obavezno)
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
+
+- claude, 2026-12-01, zatečeno stanje (samo čitanje `codex/032-grupe` @ aff018c): u `lib/ui/home.dart` `_sectionContent` traka `_recentLessons()` stoji **iznad** zajedničkog `Expanded` s vodoravnim stranicama sekcija, u `SmoothReveal(slide: true)`, i prikazuje se za svaku `destination != 0` (osim unutar kategorije biblioteke). Promjena odredišta tijekom swipea zato uvlači traku i gura sve stranice, uključujući početnu, prema dolje. Vjerojatno rješenje: traku premjestiti unutar stranica sekcija kojima pripada, da klizi s njima, a početna ostaje cijeli ekran. Samo sučelje, bez promjene pohrane. Uskladiti s 033 (nova početna, swipe u gornjoj trećini) i 029.
