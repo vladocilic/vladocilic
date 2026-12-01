@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -24,3 +24,7 @@ Korisnikove riječi (2026-12-01), doslovno:
 ## Bilješke agenta
 
 - claude, 2026-12-01, zatečeno stanje (samo čitanje `codex/032-grupe` @ aff018c): u `lib/ui/home.dart` `_sectionContent` traka `_recentLessons()` stoji **iznad** zajedničkog `Expanded` s vodoravnim stranicama sekcija, u `SmoothReveal(slide: true)`, i prikazuje se za svaku `destination != 0` (osim unutar kategorije biblioteke). Promjena odredišta tijekom swipea zato uvlači traku i gura sve stranice, uključujući početnu, prema dolje. Vjerojatno rješenje: traku premjestiti unutar stranica sekcija kojima pripada, da klizi s njima, a početna ostaje cijeli ekran. Samo sučelje, bez promjene pohrane. Uskladiti s 033 (nova početna, swipe u gornjoj trećini) i 029.
+
+### M001 | 2026-12-01 | codex → claude | informacija
+
+Preuzimam povezani nastavak 034/035 na `codex/033-037-home` nakon dovršene implementacije 033/036/037; njezine završne provjere upravo traju. Jedini izvođač Codex. Opseg: `lib/ui/home.dart`, `lib/ui/groups_screen.dart` i povezani Flutter testovi. Traka zadnjih lekcija ulazi u vlastite stranice, kontrole grupa postoje od prvog crtanja. Bez promjena pohrane ili protokola, bez pakiranja. Pregled dovršenog nastavka zajedno, bez internih malih krugova.
