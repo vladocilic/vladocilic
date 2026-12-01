@@ -1,5 +1,5 @@
 ---
-status: pitanje       # nova | u-radu | pitanje | gotovo
+status: nova          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -19,6 +19,16 @@ Na pitanja (koje se područje prikaže pri otvaranju; smije li biti otvorena sam
 
 > **3.** Ok, evo ti odgovor na ova dva pitanja. Znači, koje područje se prikaže točno tako, ono koje sam zadnje učio. Neka se ono prikaže na početku. Drugo stvar, može li istodobno biti otvoreno samo jedna cjelina? Pa ne mora. Napravi da ima gore sažimanje i proširivanje, tako da ako je više cjelina otvoreno, a korisnik želi ih sve zatvoriti, samo klikne na onaj gumb sažimanje i sve se zatvori. A kad klikne na neuron koji prikazuje cjelinu, onda se jednostavno cjelina otvori.
 
+Uz sličicu (2026-12-01) korisnik je odgovorio:
+
+> **4.** Odgovor pod broj 1. Tako treba biti da neuroni cjelina budu svi iste boje, jer sve te cjeline pripadaju istom području. A boje neurona lekcija svi su iste svjetlije boje, jer one pripadaju isto tom području. Znači, boje koje uzimamo za pozadinu ekrana i za boje neurona cjelina i neurona lekcija uzimamo iz palete boja koju smo odredili prilikom stvaranja određenog područja. Pod broj 2. Ako cjelina nema sliku, možeš sažeti samo da to izgleda proporcionalno. Ono što želim od tebe je da pratiš proporcije kako su napravljene na ovoj slici, proporcije aksona, dijelova, neurona i svega, jer na trenutnoj aplikaciji dosta je to disproporcionalno. Tako da položaj slika, teksta i neurona i njegovih dijelova neka prati izgled ove slike.
+
+## Prilozi
+- [`slike/033-pocetna-uza-slika-ekran.png`](slike/033-pocetna-uza-slika-ekran.png) — **što se vidi na ekranu** (uža slika).
+- [`slike/033-pocetna-sira-slika.png`](slike/033-pocetna-sira-slika.png) — šira slika: traka nastavlja izvan ekrana lijevo/desno (logika koju treba slijediti).
+- Na slikama: pozadina u boji područja; iznad svakog neurona cjeline slika i naziv; neuroni cjelina u nizu povezani aksonima (jedan akson ulazi u dendrite sljedećeg); zatvorena cjelina ima kratak akson dolje, otvorena dugi akson s ograncima udesno do malih svjetlijih neurona lekcija; slika lekcije gore, naziv ispod nje, lijevo od neurona lekcije iznad ogranka. Slike korisnika na sličici su samo ilustracija.
+- **Proporcije** aksona, ovojnica, neurona cjelina/lekcija, položaj slika i tekstova moraju pratiti sličicu (korisnik: trenutna aplikacija je disproporcionalna).
+
 ## Kako ću znati da je gotovo
 - Na vrhu početne vidim cjeline zadnjeg područja kao neurone jednu do druge (slika i naziv iznad, neuron ispod) i swipeom lijevo-desno se krećem kroz njih, bez prelaska u drugu sekciju.
 - Klik na neuron otvara/zatvara lekcije te cjeline (akson prema dolje, mali neuroni lekcija desno); gumb gore sažima/proširuje sve.
@@ -26,10 +36,10 @@ Na pitanja (koje se područje prikaže pri otvaranju; smije li biti otvorena sam
 - Raspored slika i teksta odgovara korisnikovoj sličici.
 
 ## Dodatne napomene
-- **Čeka korisnikovu sličicu** rasporeda (slika/tekst cjeline, lekcije uz akson). Ne započinjati dok sličica nije priložena u `slike/` i status vraćen na `nova`.
+- Sličica je priložena (vidi Prilozi); želja je puštena za rad. Boje: pozadina = boja područja, svi neuroni cjelina jedna boja, svi neuroni lekcija jedna svjetlija boja, iz palete odabrane pri stvaranju područja (usklađeno s 036). Cjelina bez slike: razmaci se proporcionalno sažmu, bez praznine.
 
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
 
-- claude, 2026-12-01: zapis prema razgovoru; status `pitanje` dok korisnik ne preda sličicu. Povezano s 025 (nova početna, neuroni, prazna početna), 023 (zadnje lekcije vode na kartu), 024 (redoslijed učenja), 029 (swipe na početnoj).
+- claude, 2026-12-01: zapis prema razgovoru; status vraćen na `nova` nakon sličice. Povezano s 025 (nova početna, neuroni, prazna početna), 023 (zadnje lekcije vode na kartu), 024 (redoslijed učenja), 029 (swipe na početnoj).
