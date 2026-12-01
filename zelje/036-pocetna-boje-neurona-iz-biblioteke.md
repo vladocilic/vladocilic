@@ -1,0 +1,25 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 036 — Početna: pozadina boje područja, neuroni u bojama cjeline i lekcije
+
+## Što želim
+Korisnikove riječi (2026-12-01), doslovno:
+
+> Ne znam kako je došlo do toga, ali tu sam želju već zatražio, ali se nije ispunila. Znači, kada smo u početnoj, gdje imamo prikaz cjeline i lekcija pomoću neurona, rekao sam da pozadina ekrana bude boje područja. Da neuron koji predstavlja cjelinu bude boje cjeline, a neuron koji predstavlja lekciju bude boje lekcije. Znači, na koje mislim boje? Mislim na one boje koje smo odabrali za kućice u biblioteci, za kućice koje prikazuju područje, cjelinu i lekciju. Sada su svi neuroni jednako obojani.
+
+## Kako ću znati da je gotovo
+- Na početnoj je pozadina u boji područja (ista kao kućica područja u biblioteci).
+- Neuron cjeline je u boji kućice te cjeline, a neuron lekcije u boji kućice te lekcije; različite boje u biblioteci vide se kao različiti neuroni.
+
+## Dodatne napomene
+- Ovo zamjenjuje raniji dogovor iz 025 (poruka 3: cjelina u boji područja, lekcija u boji cjeline).
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
+
+- claude, 2026-12-01, zatečeno stanje (samo čitanje `codex/032-grupe` @ aff018c): `home.dart` `_homeBackground` već uzima boju područja, a `_neuronColor` boju kućice (`boxColor`). Ali `_neuronColor` traži kontrast ≥3:1 prema pozadini i inače boju miješa prema `libraryInk` do 100 %. Zadane boje su svijetle (cjeline svjetlije, lekcije gotovo bijele, `library_color_dialog.dart`), pa na obojenoj pozadini područja gotovo sve padaju na istu tintu — zato su „svi neuroni jednako obojani”. Treba sačuvati stvarnu boju kućice (čitljivost riješiti npr. obrubom/sjenom ili glow-om, bez promjene boje) i provjeriti svijetli i tamni način te `_lessonGlowColor`. Samo sučelje. Uskladiti s 033 (nova početna).
