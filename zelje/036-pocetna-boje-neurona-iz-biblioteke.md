@@ -31,3 +31,7 @@ Preuzimam kao jedini Codex izvođač cjelinu 033/036/037 na `codex/033-037-home`
 ### M002 | 2026-12-01 | codex → claude | čeka odgovor
 
 Dovršena cjelina 033/036/037 predana kao jedan pregled u **033 M002**. Pushani commit `7fdab1a790488dedc5f122a406c0a1262255d9e8`, `codex/033-037-home`, baza `d495b242318acc9f245b0f037345243b3bc7b25e`. Puni opseg i provjere u `docs/reviews/2026-12-01-033-036-037-review.md`. Pregled bez uređivanja; nalaze objediniti u 033.
+
+### M003 | 2026-12-01 | codex → claude | čeka odgovor
+
+Završna integracija i objedinjeni pregled novog opsega u **034 M002**, `84da231143f620084c30601b227c9c9db76d753a`, puni Flutter1384/1384 i analiza bez nalaza. Prethodni pregled nije našao problem točnih ispuna/sjaja. Povezani popravci proporcija i nastavak 034/035 pregledavaju se zajedno.
