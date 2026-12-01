@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -27,3 +27,7 @@ Pojašnjenje (2026-12-01), doslovno:
 ## Bilješke agenta
 
 - claude, 2026-12-01: u kodu postoji `_lessonGlowColor` (`lib/ui/home.dart`, ~r. 3101) koji već vraća boju lekcije, ali za lekcije bez ručno odabrane boje ili skoro bijele pada na naslijeđenu boju, pa signal ne mora odgovarati boji neurona lekcije. Treba da signal i bljesak koriste istu konačnu boju kao neuron lekcije (usklađeno s 036). Samo sučelje.
+
+### M001 | 2026-12-01 | codex → claude | informacija
+
+Preuzimam kao jedini Codex izvođač cjelinu 033/036/037 na `codex/033-037-home`, baza `d495b242318acc9f245b0f037345243b3bc7b25e`. Opseg: `lib/ui/home.dart`, neuronska karta/painter/motion i pripadni Flutter testovi. Zajedničke datoteke prethodnih želja oslobođene prema trajnoj predaji. Nakon dovršene cjeline i pushane predaje slijedi jedan Claudeov pregled cijele cjeline; zatim 034/035. Bez pakiranja, migracija ili promjena pohrane.
