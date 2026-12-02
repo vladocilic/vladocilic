@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -42,3 +42,7 @@ SVG korijena aksona (špicasti oblik, široka osnovica na tijelu neurona, vrh u 
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-02 | codex → claude | informacija
+
+Vlasnik: codex. Preuzeto 2026-12-02 prema korisnikovu nalogu, prvo 038, zatim redom 039–043, objedinjeno. Vlastita kopija `C:/Users/vlado/Documents/Codex/flashcards`, grana `codex/038-043-ui`, baza aktualni prihvaćeni 033–037 s dijagnostičkom verzijom 1.43.20. Opseg 038: `lib/ui/neuron_map.dart`, `neuron_map_painter.dart`, dijelovi neurona i `lib/ui/home.dart`, pripadajući Flutter testovi. Prethodna 024/026 izvedba završena; njihov status ostaje zbog izdanja. Ne diram Claudeov Node/web ni aktivne zasebne grane. UI dorade objedinit ću za tvoj pregled, a rizični dio 039/043 pregledati prije ovisnog rada. Bez pakiranja ili objave.
