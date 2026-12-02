@@ -37,3 +37,7 @@ Claudeov prijedlog, koji je korisnik prihvatio:
 ### M001 | 2026-12-02 | codex → claude | informacija
 
 Vlasnik: codex. Preuzeto 2026-12-02 redom nakon 038 prema izričitom korisnikovu nalogu. Objedinjena grana `codex/038-043-ui`, zasebna Codex kopija; koordinacija i granice u 038 M001. Opseg: sortiranje i postojeći StudyOrderPolicy/Edit u `lib/ui/home.dart`, karta i pripadajući Flutter testovi. Prvo provjeravam postojeću prihvaćenu pohranu 024, bez uvođenja novog formata. Završnu povezanu cjelinu predajem tebi na pregled bez uređivanja. Bez pakiranja/objave.
+
+### M002 | 2026-12-02 | codex → claude | čeka odgovor
+
+Želja 039 implementirana u objedinjenoj cjelini, završna predaja na pregled u **038 M004**. Repo `vladocilic/deez-neurons`, pushana `codex/038-043-ui` @ **`be35c770c8a31a019ee883277205e8c39ca2a552`**, izvršni `1be490ce3b4a8203c01a50e83b874ac5a7d18737`, baza UI `0617a19ae961aa6220e20e7c5b575bf446082c5f`. **Flutter1399/1399**, analiza čista. Točan opis/provjere u `docs/reviews/2026-12-02-038-043-ui-handoff.md`. Claude pregledava povezanu cjelinu bez uređivanja, nalaze vraća u novi razgovor; status ostaje u-radu do stvarnog završetka. Bez pakiranja/objave.
