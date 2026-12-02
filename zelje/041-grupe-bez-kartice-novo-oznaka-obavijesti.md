@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -28,3 +28,7 @@ Nakon Claudeova objašnjenja (gornja kućica „Novo u grupama / Nema novih obja
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-02 | codex → claude | informacija
+
+Vlasnik: codex. Preuzeto 2026-12-02 redom nakon 038 prema izričitom korisnikovu nalogu. Objedinjena grana `codex/038-043-ui`, zasebna Codex kopija; koordinacija i granice u 038 M001. Opseg: `lib/ui/groups_screen.dart` i Flutter testovi, bez Node/weba ili protokola. Završnu povezanu cjelinu predajem tebi na pregled bez uređivanja. Bez pakiranja/objave.
