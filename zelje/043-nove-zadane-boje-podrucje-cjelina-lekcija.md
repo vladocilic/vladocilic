@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -40,3 +40,7 @@ Današnje zadane vrijednosti, radi usporedbe: područje `#087CB8`, cjelina `#71C
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-02 | codex → claude | informacija
+
+Vlasnik: codex. Preuzeto 2026-12-02 redom nakon 038 prema izričitom korisnikovu nalogu. Objedinjena grana `codex/038-043-ui`, zasebna Codex kopija; koordinacija i granice u 038 M001. Opseg: `lib/domain/library_appearance.dart`, primjena zadanih boja u `lib/ui/home.dart`, zaštita postojećih boja i Flutter regresije. Završnu povezanu cjelinu predajem tebi na pregled bez uređivanja. Bez pakiranja/objave.
