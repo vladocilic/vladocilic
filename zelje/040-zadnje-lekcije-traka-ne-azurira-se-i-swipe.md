@@ -11,6 +11,8 @@ Korisnikove riječi (2026-12-02), doslovno:
 
 > Zadnje lekcije koje stoje u vrhu ekrana, znači lekcije koje sam zadnje učio, ne rade dobro. Znači, kad otvorim neku novu lekciju, ona se ne pojavljuje gore kao prva lekcija, ne pojavljuje se uopće, izgleda da su zablokirale. I druga stvar, te zadnje lekcije, kad swipam, one uvijek dolaze na novo sa novim ekranom. Možemo li napraviti da one dolaze samo kad swipam s početne ili na početnu? U stvari da se tada nestaju i dolaze sa ekranom. A na drugim ekranima da one uvijek stoje u vrhu, a da se samo ekrani sekcija swipaju. Je li to moguće?
 
+Odluka (2026-12-02), na pitanje nosi li kartica boju cjeline ili boju lekcije, doslovno: „Neka nosi boju cjeline."
+
 Dopuna (2026-12-02), doslovno:
 
 > Neka bude 5 lekcija da se prikažuje za njih. I molim te provjeri još jednom da te zadnje lekcije za pozadinsku boju imaju boju cjeline iz koje dolaze.
@@ -20,12 +22,12 @@ Dopuna (2026-12-02), doslovno:
 - Pri swipeu između sekcija traka ostaje na vrhu na svom mjestu i ne dolazi iznova sa svakim ekranom; mijenja se samo sadržaj sekcije ispod nje.
 - Samo pri swipeu s Početne ili na Početnu traka nestaje, odnosno dolazi zajedno s ekranom Početne.
 - Traka prikazuje najviše **5** zadnjih lekcija (sada 4).
-- Pozadina kartice svake zadnje lekcije ima boju cjeline iz koje dolazi (provjera koda niže u napomenama).
+- Pozadina kartice svake zadnje lekcije ima boju cjeline iz koje lekcija dolazi (korisnikova odluka; danas kartica nosi boju same lekcije, vidi napomene).
 
 ## Dodatne napomene
 - Povezano s 034 (swipe bez spuštanja zadnje lekcije) i 037 (zadnja lekcija na Početnoj).
 - Claudeova provjera koda (`main` aplikacije, `lib/ui/home.dart`, `_recentLessons`, 2026-12-02): traka sortira lekcije po `updatedAt` (zadnje uređivanje), a ne po zadnjem učenju, i prikazuje najviše 4 (`clamp(0, 4)`). Moguć uzrok da se otvorena lekcija ne pojavi je što otvaranje/učenje ne mijenja `updatedAt`; nepotvrđeno, treba provjeriti na grani s najnovijim kodom.
-- Claudeova provjera boje (2026-12-02): `_recentLessons` koristi `coloredLesson` → `boxColor(document.id)` → `LibraryAppearance.colorFor`. Kartica dobiva **vlastitu boju lekcije**; ako je nema, nijansu lekcije iz palete područja; ako ni to nema, bijelu (bez boje). Boja same cjeline se ne koristi izravno. Treba li kartica nositi boju cjeline ili boju lekcije (kao njezin neuron, vidi 036/037), dogovoriti pri izvedbi.
+- Claudeova provjera boje (2026-12-02): `_recentLessons` koristi `coloredLesson` → `boxColor(document.id)` → `LibraryAppearance.colorFor`. Kartica dobiva **vlastitu boju lekcije**; ako je nema, nijansu lekcije iz palete područja; ako ni to nema, bijelu (bez boje). Boja same cjeline se ne koristi izravno. Korisnik je odlučio da kartica nosi boju cjeline (ne boju lekcije); treba promijeniti izvor boje u `_recentLessons`.
 - Korisnik pita je li to izvedivo; odgovor i uzrok greške da ne ažurira treba utvrditi pri izvedbi.
 
 ---
