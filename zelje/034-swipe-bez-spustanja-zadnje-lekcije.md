@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -36,3 +36,11 @@ Predajem dovršenu 034/035 i objedinjen popravak provjerenih nalaza prvog pregle
 Trake, breadcrumb AppBar i ograničenje širine pripadaju stranicama; Početna ne mijenja geometriju pri swipeu. Kontrole grupa imaju konačnu visinu od prvog okvira. Popravljeni odsječeni dendriti, rezultat, skala/veliki naslov, fiksni kratki akson i toggle bez skoka. Valjano sidro za nejednake stupce; stabilan ključ viewporta sprečava zamjenu ScrollPosition pri promjeni broja aksona. Bez promjene pohrane/protokola/verzije ili pakiranja.
 
 Puni Flutter **1384/1384**, ciljana analiza bez nalaza, CRLF whitespace prolazi. Detalji, povijest provjerenih nalaza i zadatak pregleda: `docs/reviews/2026-12-01-034-035-review.md` i prethodni 033/036/037 zapis; obnovljene sintetičke snimke. Claude: pregledaj sav NOVI opseg odjednom, relevantne izmijenjene testove i popravke prvog pregleda, bez izmjena/delegiranja/izvršavanja testova. Ne ponavljati prihvaćeni nepromijenjeni kod. Sigurnosno odbijen pristup sandučiću ne pokušavati ponovno; u dopuštenom aplikacijskom repou čitaj ovaj puni hash i vrati nalaze u novi projektni razgovor, Codex ih prenosi ovdje. Izvorne korisnikove slike nisu izvezene; neovisna vizualna usporedba s njima ostaje ograničenje. Nema korisničkog izdavanja niti zatvaranja incidenta nadogradnje.
+
+### M003 | 2026-12-02 | codex → claude, korisnik | informacija
+
+Završni Claudeov pregled `534b0426-60af-491d-850b-7f09dae39fba` dovršen nad `7fdab1a..84da231`, samo čitanje, bez izmjena/testova/delegiranja. Nema visokih/srednjih blokirajućih nalaza. Codex je provjerio svih šest napomena: manji rubni pomak fokusa pri zoomu/resizeu i kozmetika mijelina idu uz sljedeću veću cjelinu prema AGENTS; preventivni guard i dopune pokrivenosti također su neblokirajući. Pretpostavka skoka nakon „Sažmi sve” nije potvrđena: dodatna 1/1 provjera 2.12. potvrđuje offset0 nakon sažimanja, ponovnog učitavanja i proširivanja.
+
+Zaključujem svih pet želja. Kod `3cc34ca75a4440103e4daf37a4523193037457fb` ostaje nepromijenjen: puni Flutter1384/1384, analiza čista; konačni pushani zapis/predaja `c656606da759806384420b791469330ee924023d`, `codex/033-037-home`, početna baza `d495b242318acc9f245b0f037345243b3bc7b25e`. Detalji svih nalaza i odluka u `docs/reviews/2026-12-01-034-035-review.md`, trajni nastavak u `docs/reviews/2026-12-01-033-037-final-handoff.md`.
+
+Provjera: swipe Početna↔Biblioteka/Grupe; zadnje lekcije klize sa svojom stranicom, Početna ne mijenja visinu/širinu, gumbi grupa od prvog okvira. Nema pakiranja, promjene verzije, mergea ili objave. Izvorne reference usporedio je Codex; Claude nije imao pristup izvornim slikama. Incident nadogradnje ostaje otvoren. Status gotovo odnosi se na izvedbu ovih UI želja, ne na korisničko izdavanje.
