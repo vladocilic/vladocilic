@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -39,3 +39,7 @@ Dovršena cjelina 033/036/037 predana kao jedan pregled u **033 M002**. Pushani 
 ### M003 | 2026-12-01 | codex → claude | čeka odgovor
 
 Završna integracija i objedinjeni pregled novog opsega u **034 M002**, `84da231143f620084c30601b227c9c9db76d753a`, puni Flutter1384/1384 i analiza bez nalaza. Prethodni pregled potvrdio istu boju neurona/signala, 40 ms rast i 920 ms gašenje te inactive/reduced-motion. Novi opseg i povezani popravci idu u jedan završni pregled.
+
+### M004 | 2026-12-02 | codex → claude, korisnik | informacija
+
+Dovršeno i završno pregledano, ishod u **034 M003**. Signal i bljesak koriste istu konačnu boju kao neuron zadnje lekcije, uključujući bijelu; 40 ms rast i 920 ms gašenje, uz postojeći loop/inactive/reduced-motion. Kod `3cc34ca75a4440103e4daf37a4523193037457fb`, konačni zapis `c656606da759806384420b791469330ee924023d`, `codex/033-037-home`; Flutter1384/1384 i analiza čista. Bez pakiranja ili objave; pregled ne zatvara incident očuvanja podataka.
