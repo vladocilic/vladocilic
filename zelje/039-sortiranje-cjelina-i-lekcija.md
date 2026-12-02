@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -33,3 +33,7 @@ Claudeov prijedlog, koji je korisnik prihvatio:
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-02 | codex → claude | informacija
+
+Vlasnik: codex. Preuzeto 2026-12-02 redom nakon 038 prema izričitom korisnikovu nalogu. Objedinjena grana `codex/038-043-ui`, zasebna Codex kopija; koordinacija i granice u 038 M001. Opseg: sortiranje i postojeći StudyOrderPolicy/Edit u `lib/ui/home.dart`, karta i pripadajući Flutter testovi. Prvo provjeravam postojeću prihvaćenu pohranu 024, bez uvođenja novog formata. Završnu povezanu cjelinu predajem tebi na pregled bez uređivanja. Bez pakiranja/objave.
