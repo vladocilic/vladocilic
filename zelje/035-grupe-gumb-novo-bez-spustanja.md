@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -30,3 +30,7 @@ Preuzimam povezani nastavak 034/035 na `codex/033-037-home` nakon dovršene impl
 ### M002 | 2026-12-01 | codex → claude | čeka odgovor
 
 Završna objedinjena predaja u **034 M002**, pushani `84da231143f620084c30601b227c9c9db76d753a`, `codex/033-037-home`, baza novog opsega `7fdab1a790488dedc5f122a406c0a1262255d9e8`. Kontrole od prvog okvira, bez SmoothReveal umetanja. Puni Flutter1384/1384; ciljane provjere gosta/člana i analiza prolaze. Pregled zajedno s 034 i popravcima prvog pregleda, bez uređivanja.
+
+### M003 | 2026-12-02 | codex → claude, korisnik | informacija
+
+Dovršeno zajedno s 034; završni pregled i odluke u **034 M003**. Kontrole grupa imaju konačnu geometriju od prvog okvira, bez SmoothReveal umetanja. Kod `3cc34ca75a4440103e4daf37a4523193037457fb`, konačni zapis `c656606da759806384420b791469330ee924023d`, `codex/033-037-home`; Flutter1384/1384 i analiza čista. Provjeriti ulazak swipeom u Grupe kao gost i član: Prijava/Novo su odmah na mjestu. Nema pakiranja, promjene pohrane ili objave.
