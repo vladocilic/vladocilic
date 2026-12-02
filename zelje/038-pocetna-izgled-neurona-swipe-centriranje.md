@@ -1,0 +1,44 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 038 — Početna: izgled neurona (bez obruba, korijen aksona), lijevi akson cjeline, swipe, centriranje lekcija, veće sličice
+
+## Što želim
+Korisnikove riječi (2026-12-02), doslovno:
+
+> Neuroni ne izgledaju baš kako sam zamislio, odličan, proporcije su odlične, raspored je odličan, par stvari moramo promijeniti. Znači, outline koji daješ neuronima, u stvari dijelovima neurona, treba ukloniti. Dijelovi neurona moraju biti bez outline. Drugo, tamo gdje izlazi akson, tamo ne smije biti dendrit, ili kako se već zove, onaj kratki krak. Znači, tamo gdje izlaze aksoni, ne smiju biti kratki krakovi. Akson uvijek na početku ima onaj mali dio koji sam napravio poput dendrita, ali on završava sa špicom. Tako da bi akson imao zadebljanje na dodiru sa tijelom neurona. Tako da, molim te, to koristi. Sljedeće, aksoni koji stoje sa strane tijela neurona, govorim o cjelinama, govorim o neuronima koji predstavljaju cjeline. Znači, jednu granu, u stvari jedan taj akson si napravio, ja mislim da je s desne strane dobar, ali s lijeve strane izgleda da je obrnut. Izgleda da su one 3 glave okrenute prema tijelu neurona, a početak aksona gleda od njega prema drugom neuronu. To treba promijeniti. Dakle, kad ja gledam na ekran, lijevi akson neurona koji predstavlja cjelinu, kao da je cijeli zarotiran za 180. To treba popraviti i da one 3 glave gledaju od neurona, a ne da dodiruju tijelo neurona. One služe da bi se neuron spojio s drugim neuronom. Dalje, kad svajpam lijevo i desno, znači radi sve, gornji dio svajpa unutar početne da vidim cjeline, a donji dio svajpa između sekcija. No, ako sam svajpao između sekcija i nije do kraja se prozor početne došao na svoje mjesto, onda mi ne radi gornji swipe unutar cjeline. Možemo li napraviti znači na gornjem dijelu tada radi swipe za sekcije? Možemo li napraviti da na gornjem dijelu nikada ne radi swipe za sekcije? Znači nema veze kada swipam na gornjoj trećini da uvijek swipam te cjeline, a samo donje 2/3 ekrana da služe za swipanje između sekcija. Sljedeće. Znači, kada otvaram neku od cjelina, želim da ta cjelina se otvori i pomakne tako da lekcije koje se nalaze u toj cjelini budu po sredini ekrana. Sada se ništa ne desi. Znači, ako kliknem slučajno neki neuron sa strane, da se on otvori, svi ti neuroni cjelina se moraju pomaknuti zajedno sa lekcijama, da bi lekcije onog neurona cjeline bile točno po sredini ekrana poravnate. I sljedeća stvar je, znači, akson, najduži akson koji se otvara kad kliknemo na cjelinu, kad kliknemo na neuron cjeline, akson koji se spusti dole da vidimo lekcije, on nema svoj korijen, nema proširenje. Tu stavi onaj mali dio koji izgleda kao dendrit sa jednom glavom, ali u stvari nema glavu nego je špičast. To sam ti već dao u SVG fajlu ranije.
+
+Dopuna (2026-12-02), doslovno:
+
+> Sličice koje su na lekcijama moraju biti duplo veće, čak i 250% veće da se vide, jer sada se uopće ne vide, pa ih stavi. Malo tekst na cjelinama malo podigni od neurona, jer previše je blizu neurona, kao da ga dodiruje. To je što se tiče toga. A sljedeće je, moramo imati sortiranje cjelina i lekcija, jer sada su zbrkane, ne idu redoslijedom kako treba. Znači, ako već ne možemo drugačije, moramo napraviti da možemo sortirati lekcije po nazivu i ne znam, predložim još na koji bi način bilo najbolje da ih sortiramo. Jer sada imamo lekciju, ne znam, 2, 3, 5, 1, potpuno su pogrešno sortirane.
+
+Pojašnjenja (2026-12-02), doslovno:
+
+> Odgovor pod 1. Znači računamo samo od područja početne stranice bez trake na vrhu i donje navigacije. Znači 1/3 početne stranice. Odgovor broj 2 za točku 5. Mislim da se neuron koji predstavlja cjelinu pomakne lijevo ili desno, ne gore ili dolje, nego znači taj se neuron mora pomaknuti lijevo ili desno da bi cjeline njegovih lekcija bile po sredini ekrana, tako micanjem lijevo i desno da centriramo te lekcije da su na sred ekrana.
+
+> Treba li korijen biti iste veličine na svim neuronima: ovisno prema neuronu i ako je neuron veći, onda naravno skaliraš da je malo veći, a ako je manji, onda da je malo manji.
+
+SVG korijena aksona (špicasti oblik, široka osnovica na tijelu neurona, vrh u smjeru aksona): [`slike/038-korijen_axona.svg`](slike/038-korijen_axona.svg).
+
+## Kako ću znati da je gotovo
+1. **Bez obruba:** nijedan dio neurona na Početnoj nema obrub (outline).
+2. **Korijen aksona:** gdje god akson izlazi iz tijela neurona nema kratkog kraka (dendrita); umjesto njega je korijen aksona iz priloženog SVG-a (zadebljanje uz tijelo koje se sužava u špicu, bez glavice). Okreće se prema smjeru u kojem akson izlazi, a veličina mu se skalira s veličinom neurona.
+3. **Lijevi akson neurona cjeline:** više nije zarotiran za 180°. Tri glavice gledaju od tijela neurona prema drugom neuronu (ne dodiruju tijelo), isto kao s desne strane, koja je već dobra.
+4. **Swipe:** gornja trećina područja Početne (bez gornje trake i donje navigacije) uvijek mijenja cjeline, i dok se prozor sekcije još vraća na mjesto nakon swipea između sekcija. Donje dvije trećine služe za swipe između sekcija.
+5. **Otvaranje cjeline:** kad se otvori neuron cjeline, svi neuroni cjelina pomiču se zajedno s lekcijama, samo vodoravno (lijevo/desno, ne gore/dolje), tako da lekcije otvorene cjeline budu točno na vodoravnom središtu ekrana. Radi i kad se slučajno otvori neuron sa strane.
+6. **Dugi akson prema lekcijama** (onaj koji se spušta kad se otvori cjelina) ima korijen, isti špicasti oblik kao u točki 2.
+7. **Sličice na lekcijama** su duplo veće, do 250 % današnje veličine, tako da se jasno vide.
+8. **Tekst na cjelinama** je malo podignut od neurona i više ga ne dodiruje.
+(Sortiranje cjelina i lekcija iz iste diktature zapisano je kao zasebna želja 039.)
+
+## Dodatne napomene
+- Povezano s 014/025/033 (neuronska karta i izgled), 029/034 (swipe na Početnoj) i 036/037 (boje i signal). Samo sučelje, bez promjena pohrane.
+- Korisnik još diktira ostale želje za Početnu; ova datoteka ne mora biti zadnja.
+- Nije izričito rečeno što se događa s pomakom kad se cjelina zatvori (vraća li se pogled ili ostaje); ako treba, postaviti `status: pitanje`.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
