@@ -1,0 +1,35 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 048 — Biblioteka: „Police” za grupiranje područja
+
+## Što želim
+Korisnikove riječi (2026-12-03), doslovno:
+
+> Sada mi treba tvoj prijedlog. Znači u biblioteci bilo bi dobro da napravimo kategorije, da Među gumbima koji se nalaze iznad svih područja da stavimo i mali gumbić za kategorije ili neki sličan naziv, ti mi predloži, kojim bi mogli napraviti grupiranje određenih područja po kategorijama. Znači da možemo staviti kategoriju sažeci knjiga, osobni rast, osnovno znanje, jezici i sl.
+
+Claude je predložio naziv „Police” i ponašanje opisano niže, uz dva prijedloga: jedno područje za početak samo na jednoj polici i police kao filtar. Korisnikov odgovor, doslovno:
+
+> Prihvaćam tvoje prijedloge, zapiši želju i pošalji.
+
+## Kako ću znati da je gotovo
+1. Među gumbima iznad područja u Biblioteci postoji mali gumb „Police”.
+2. Kad se uključi, vidi se red oznaka: „Sve”, korisnikove police (npr. Sažeci knjiga, Osobni rast, Osnovno znanje, Jezici) i „+” za novu policu.
+3. Dodir na policu filtrira prikaz na samo njezina područja.
+4. Područje se stavlja na policu preko svog izbornika s tri točkice.
+5. Jedno područje može biti najviše na jednoj polici.
+6. Područja bez police vide se pod „Sve”.
+7. Brisanje police ne briše ni područja ni lekcije.
+8. Police samo grupiraju: ne mijenjaju boje ni hijerarhiju.
+
+## Dodatne napomene
+- „Police” nisu isto što i `categories` u kodu (to su područja i cjeline).
+- Traži novu pohranu (police i dodjele), pa vrijede zaštita podataka i neovisni pregled. Postojeća biblioteka mora ostati netaknuta.
+- Nije izričito dogovoreno: preimenovanje police i prenose li se police sinkronizacijom/sigurnosnom kopijom. Ako treba, postaviti `status: pitanje`.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
