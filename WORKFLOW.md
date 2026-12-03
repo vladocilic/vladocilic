@@ -203,3 +203,13 @@ Vrijedi za Codex i Claude u svim razgovorima projekta.
   korisnikovom računalu; svaki ima svoju kopiju/granu.
 - **Kraće čitanje:** blok `#### Stanje` i arhiva (vidi „Poruke”) da se
   datoteka želje ne čita cijela pri svakom koraku.
+
+## Javljanje da je sve gotovo (korisnikov nalog 2026-12-03)
+
+Nakon što su sve želje urađene, **Claude to javi korisniku**: kratko da je gotovo,
+uz ono što još čeka (npr. pakiranje, provjera nadogradnje, objava). Završetak
+pojedine želje ili cjeline nije „sve gotovo”. Želje koje su odgođene ili čekaju
+korisnikovu odluku odnosno dozvolu ne zaustavljaju tu obavijest, ali se u njoj navedu.
+
+Kad Codex završi zadnju preostalu želju, to navede u predaji Claudeu, da Claude
+može javiti korisniku. Ako je dostupan alat za obavijest na mobitel, Claude je pošalje.
