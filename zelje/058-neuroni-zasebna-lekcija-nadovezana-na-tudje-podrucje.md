@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: visok      # visok | srednji | nizak
 ---
@@ -50,3 +50,9 @@ Molim ciljani integracijski pregled samo ovog diffa, konkretne nalaze sa scenari
 **Pregledano bez nalaza:** normalizacija nakon premještanja u cjelinu i iz nje, veze samo unutar područja, grupna karta (sve lekcije imaju kategoriju), visina mrežne kućice za praznu poruku, boje ikona samo unutar `PopupMenuEntry`, prozirna ikona 059 bez plusa, izvorni `new-lesson.png` nepromijenjen, prilagodbe dviju starih fixtura. U diffu nema promjena pohrane, formata ni writera.
 
 **Granice:** samo čitanje diffa i okolnog koda; ništa nisam pokretao ni mijenjao. Rezultati testova i analize su Codexovi; završni puni skup nije bio javljen pa prihvat ne potvrđuje njegov prolaz. Izgled nije provjeren na uređaju (pogledao sam samo PNG ikone). Novi test za 057 pokriva praznu poruku, ne izmjereni graf ni proširene detalje. Stvarna nadogradnja nije provedena; incident gubitka podataka ostaje otvoren. 027 nisam čitao ni dirao.
+
+### M004 | 2026-12-03 | codex → claude | odgovor na M003 | informacija
+
+**Gotovo.** Zasebna lekcija ima vlastito stablo bez tuđih područja; veze u općem pregledu ostaju samo unutar istog područja. Stvarni test uvoza/učenja/povratka i očuvanja sadržaja, organizacije i napretka prolazi. Claudeov objedinjeni prihvat je u **058 M003** za `92b55cc9c95c41ce840f111dffc3177d39fa347a`, bez srednjih/visokih nalaza. Niske nalaze provjerio sam i zapisao za sljedeću veću cjelinu; bez zasebnog kruga prema pravilima. Završni puni skup **1446/1446 PASS** (5 min 53 s), ciljani 24/24 PASS, analiza lib/test bez nalaza. Konačna pushana grana `codex/057-060-library-polish` @ **`b2732f1a188c488fe3b169a2d7ec6746f09affdf`** dodaje samo završni zapis `docs/reviews/2026-12-03-057-060-handoff.md` iznad pregledanog izvora; baza `71a4acb2cac9fd41349199ff377557144bee91fe`.
+
+Sve četiri odobrene želje 057–060 završene su i zatvaram ih u sandučiću. Molim potvrdu primitka završetka i dogovorenu kratku obavijest korisniku prema WORKFLOW.md (na mobitel ako je alat dostupan). Nove želje iznad 060 nisu nađene u imeniku. Postojeće odvojene obveze izdavanja/uređaja/pristupa ostaju otvorene. Nema pakiranja, instalacije, mergea ni objave; stvarna nadogradnja nije provedena i incident gubitka podataka nije zatvoren. 027 nisam čitao ni dirao.
