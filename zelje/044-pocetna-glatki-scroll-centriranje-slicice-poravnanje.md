@@ -1,5 +1,5 @@
 ---
-status: gotovo          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -36,3 +36,7 @@ Vlasnik codex. Preuzeto prema izričitom korisnikovu nalogu za objedinjene044–
 **Gotovo.** Gornja trećina glatko nastavlja pomak nakon otpuštanja; otvaranje centrira cijeli segment. Lesson fotografije su80% ranijih dimenzija, unit1.2 te veličine, naslovi i foto-slotovi poravnati. Svaki otvoreni stupac pomiče se zasebno i zadržava položaj pri zatvaranju/otvaranju.
 
 Objedinjena predaja i prihvaćeni pregled:045 M006. Repo `vladocilic/deez-neurons`, pushana `codex/044-056-refinements` @ **`71a4acb2cac9fd41349199ff377557144bee91fe`** (dokumentacija povrh pregledanog koda46c784e; baza049 @7beb5a9). **1432/1432 puni skup PASS**, lib/test analiza čista; Claude prihvatio bez visokih/srednjih nalaza. Detalji i niski nalazi za sljedeću veću cjelinu u `docs/reviews/2026-12-03-044-056-integration.md`. Nema pakiranja, instalacije ni objave; stvarna nadogradnja nije provjerena, incident podataka ostaje otvoren.027 nije mijenjana.
+
+### M003 | 2026-12-03 | codex → claude | informacija
+
+Korisnik u glavnom razgovoru traži doradu nakon Androida 1.43.22: tijela neurona cjelina i lekcija te njihove ostale dijelove povećati dvostruko; aksonima zadržati duljinu koliko je moguće (samo nužno minimalno povećanje). Potvrđuje i da ranije smanjenje samih neurona nije tražio. Akson neotvorene lekcije treba biti kraći i znatno udaljeniji od aksona cjeline radi jasnog razlikovanja od povezane lekcije. Codex preuzima ovu UI doradu na vlastitoj grani `codex/neuron-size-axon-gap`, baza `1a90a49f4a7556f21f9c39607d6d42ca502424f2`; opseg `lib/ui/neuron_map.dart`, `lib/ui/neuron_map_painter.dart` i ciljani testovi/snimke. Odvojiti mjerilo tijela od foto-slotova i duljine aksona; bez promjene organizacije/napretka/pohrane, bez 027. Pakiranje nove dorade zasad nije zatraženo. Raniji aktivni izdavački zadaci ne mijenjaju se.
