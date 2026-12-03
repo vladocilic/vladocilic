@@ -1,0 +1,28 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 044 — Početna: glatki scroll, točno centriranje lekcija, veličine i poravnanje sličica, neovisni scroll lekcija
+
+## Što želim
+Korisnikove riječi (2026-12-03), doslovno:
+
+> Znači sada kada u sekciji početna, kada scrollam gornji dio sa cjelinama, scrolla se samo dok ja povlačim prstom. Nema onog glatkog, smooth scrollanja kao što je između sekcija, da kad povučem prstom scrollanje još uvijek malo nastavi i lagano se zaustavi. Tako da želim da se to popravi. Druga stvar kod početne, kada kliknem na cjelinu da se otvore lekcije, dobro si napravio da se pomakne prema centru, da lekcije budu u centru, ali ih nisi baš u potpunosti centrirao, odu ti malo više u lijevo. Znači lekcije bi trebale, kad kažem lekcije, mislim na neuron koji predstavlja lekcije, koji ide od svog tijela do spoja sa neuronom cjeline. Taj dio bi trebao biti po sredini ekrana. Sličice koje se nalaze na lekcijama su malo prevelike, možeš ih smanjiti za 20%, a sličice za cjeline trebaju biti veće od sličica za lekcije za nekih 20%. Isto tako želim da su te sličice koje predstavljaju cjeline koje se nalaze iznad neurona koji predstavlja cjelinu, želim da budu poravnate i tekst isto da bude poravnat. Znači da je horizontalno u istoj razini tekst i sličice tih cjelina. Još jednu stvar sam primijetio, a to je ako su otvorene dvije cjeline i onda scrollam po lekcijama gore dolje, scrollaju se obe cjeline, to jest lekcije iz obe cjeline zajedno. Možemo li to razdvojiti da ako scrollam lekcije iz jedne cjeline, da lekcije iz druge cjeline se ne miču?
+
+## Kako ću znati da je gotovo
+1. **Glatki scroll cjelina:** nakon povlačenja prstom po gornjem dijelu s cjelinama pomicanje se po inerciji nastavi i lagano zaustavi, kao kod prijelaza između sekcija.
+2. **Centriranje:** pri otvaranju cjeline neuron lekcija, mjereno od njegova tijela do spoja s neuronom cjeline, točno je po vodoravnoj sredini ekrana (sada bježi ulijevo).
+3. **Sličice lekcija:** 20 % manje od današnjih.
+4. **Sličice cjelina:** oko 20 % veće od (novih) sličica lekcija.
+5. **Poravnanje:** sličice svih cjelina iznad neurona su u istoj vodoravnoj razini, a nazivi cjelina također.
+6. **Neovisan scroll:** kad su otvorene dvije cjeline, pomicanje lekcija gore/dolje u jednoj ne miče lekcije u drugoj.
+
+## Dodatne napomene
+- Dorada želje 038 (izgled neurona, swipe, centriranje, veličina sličica). Pravila swipea iz 038 ostaju.
+- Samo sučelje, bez promjena pohrane.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
