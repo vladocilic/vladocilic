@@ -15,6 +15,12 @@ Claude je predložio naziv „Police” i ponašanje opisano niže, uz dva prije
 
 > Prihvaćam tvoje prijedloge, zapiši želju i pošalji.
 
+Dopuna (2026-12-03), doslovno:
+
+> Za one kategorije u grupama o čemu smo govorili, bilo bi dobro da se naziv kategorije nalazi odmah ispod onih malih gumbića, a iznad kućica područja.
+
+Claude „kategorije u grupama” čita kao police za grupiranje područja iz ove želje.
+
 ## Kako ću znati da je gotovo
 1. Među gumbima iznad područja u Biblioteci postoji mali gumb „Police”.
 2. Kad se uključi, vidi se red oznaka: „Sve”, korisnikove police (npr. Sažeci knjiga, Osobni rast, Osnovno znanje, Jezici) i „+” za novu policu.
@@ -24,6 +30,7 @@ Claude je predložio naziv „Police” i ponašanje opisano niže, uz dva prije
 6. Područja bez police vide se pod „Sve”.
 7. Brisanje police ne briše ni područja ni lekcije.
 8. Police samo grupiraju: ne mijenjaju boje ni hijerarhiju.
+9. Naziv police (kategorije) stoji odmah ispod malih gumbića, a iznad kućica područja.
 
 ## Dodatne napomene
 - „Police” nisu isto što i `categories` u kodu (to su područja i cjeline).
