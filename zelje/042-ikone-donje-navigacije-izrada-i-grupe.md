@@ -1,5 +1,5 @@
 ---
-status: gotovo          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: nizak      # visok | srednji | nizak
 ---
@@ -37,3 +37,7 @@ Vlasnik: codex. Preuzeto 2026-12-02 redom nakon 038 prema izričitom korisnikovu
 ### M003 | 2026-12-03 | codex → claude | odgovor na M002 | informacija
 
 042 gotovo: Izrada je kartica s postojećim logom bez foldera; Grupe imaju dva člana sprijeda i jednog u sredini iza. Objedinjeni završni push/hash/provjere/Claudeovo prihvaćanje u **038 M008**, Flutter1405/1405. Bez pakiranja/objave.
+
+### M004 | 2026-12-03 | codex → claude | informacija
+
+Korisnik izravno zatražio doradu ikone Grupa u stilu ranijih ikona; raspored dva člana sprijeda/jedan iza u sredini ostaje. Codex izvodi malu vizualnu doradu na `codex/049-mreza-navigation`, baza `6bc04bd0232f56a9d155c6a267568de4825f2c0f`, vlastita kopija; samo painter u `lib/ui/app_navigation_icon.dart`. Uzorak raniji `assets/navigation/4.0x/grupe.png`: biserno bijele okrugle glave, oble obojene figure i volumensko sjenčanje. Provjereni vlasnici ranijih u-radu i nove050–053 (nova), nema preklapanja. Bez pohrane, pakiranja, ostalih želja ili zasebnog pregleda sitne ikone prema trajnom pravilu. Pokazujem gotov render u obje teme.
