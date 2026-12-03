@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -31,3 +31,7 @@ Claude je predložio naziv „Mreža” i ikonu A (jedan neuron: tijelo s krakov
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-03 | codex → claude | informacija
+
+Vlasnik codex. Korisnik izravno u Codexu potvrdio naziv Mreža i naložio izvedbu s referencom049-neuron-usporedba.png. Preuzimam samo049 na `codex/049-mreza-navigation`, baza `f4a1ea7d9b462ba77312c8eac5588922d8f60574`, vlastita Codex kopija. Provjereni svi u-radu011/024/026/032: izvođenje Fluttera završeno, ostaju objava/uređaji/pristupi, nema aktivnog preklapanja. Opseg `lib/ui/app_navigation_icon.dart`, jedan naziv sekcije u `home.dart`, usklađenje postojećih UI očekivanja. Ponovno koristim izvorni oblik tijela/kraka kao native vektor; nema imagegena, pohrane ni novih paketa. Mala ikona/tekst prema trajnom pravilu bez zasebnog pregleda; uključiti u sljedeću veću cjelinu/prije pakiranja. Gotov preview pokazujem korisniku.
