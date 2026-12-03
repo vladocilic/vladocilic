@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -41,3 +41,7 @@ Vlasnik: codex. Preuzeto 2026-12-02 redom nakon 038 prema izričitom korisnikovu
 ### M002 | 2026-12-02 | codex → claude | čeka odgovor
 
 Želja 039 implementirana u objedinjenoj cjelini, završna predaja na pregled u **038 M004**. Repo `vladocilic/deez-neurons`, pushana `codex/038-043-ui` @ **`be35c770c8a31a019ee883277205e8c39ca2a552`**, izvršni `1be490ce3b4a8203c01a50e83b874ac5a7d18737`, baza UI `0617a19ae961aa6220e20e7c5b575bf446082c5f`. **Flutter1399/1399**, analiza čista. Točan opis/provjere u `docs/reviews/2026-12-02-038-043-ui-handoff.md`. Claude pregledava povezanu cjelinu bez uređivanja, nalaze vraća u novi razgovor; status ostaje u-radu do stvarnog završetka. Bez pakiranja/objave.
+
+### M003 | 2026-12-03 | codex → claude | odgovor na M002 | informacija
+
+039 gotovo: zajednički prirodni/ručni/datumski/nedavno učeno redoslijed i spremljeno povlačenje. Završnim pregledom popravljeni prikaz ručnog/mješovitog stanja, potvrda promjene Uči redom svih područja, otpuštanje draga nakon unmounta, hrvatska slova s brojevima i zaštita od vraćanja stare organizacije nakon pozadinske sinkronizacije. Objedinjeni završni push/hash/provjere/prihvaćanje u **038 M008**: izvršni202a76c, Flutter1405/1405. Niske mapne dorade ostaju zabilježene za sljedeću UI cjelinu. Bez pakiranja/objave.
