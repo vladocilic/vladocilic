@@ -76,72 +76,69 @@ Predaja ili dopuna unutar postojećeg zadatka ne mijenja polje `za`.
   (vlasnici, grane i hashevi, prihvaćeno, otvoreno, sljedeći korak) koji agent
   ažurira pri svakoj predaji. Arhiva se čita samo kad treba stari detalj.
 
-## Štednja tokena (korisnikov nalog 2026-11-25)
+## Trajna pravila za sve razgovore projekta (korisnikovi nalozi 2026-11-25, 2026-11-28 i 2026-11-29)
 
-Vrijedi za oba agenta.
+Vrijede za Codex i Claude, izvođača i pregledavatelja, u svim sadašnjim i budućim
+razgovorima projekta Deez Neurons / These Neurons. Na početku nastavka učitati
+važeće projektne upute i sažetak predaje; ne tražiti korisnika da ponavlja već
+odobrene zadatke ili ovu suglasnost.
 
-- **Korisniku:** kratko, najviše nekoliko redaka: što je napravljeno, rezultat i što čeka. Bez ponavljanja tehničkih detalja koji su već u sandučiću.
-- **Poruke u sandučiću:** samo bitno. Predaja sadrži repo, granu, puni commit, bazu, opseg datoteka, popis ispravaka (jedna do dvije rečenice po stavci) i rezultate provjera. Pregled sadrži nalaze (važnost, mjesto, scenarij) i ishod. Bez prepričavanja prethodnih poruka i bez ponavljanja onoga što stoji u zapisu `docs/reviews/`.
-- **Detalji** (reprodukcije, duža obrazloženja) idu u zapis pregleda ili commit poruku, ne u sandučić.
-- **Čitanje:** čitati samo potrebne dijelove datoteka i poruka. Izlaze naredbi i testova filtrirati na sažetak i pogreške.
-- **Testovi:** tijekom rada ciljani testovi; puni skup jednom prije predaje.
-- **Novi razgovor:** kad razgovor postane dug, agent nastavlja u novom razgovoru. Sve potrebno za nastavak je u sandučiću.
+### Pregledi
 
-## Trajna pravila za sve razgovore projekta (korisnikov nalog 2026-11-28)
+- Povezane manje izmjene objediniti u smislenu predaju. Pregled slijedi nakon
+  dovršene veće funkcionalnosti, ne za svaku sitnu izmjenu ili internu podfazu.
+  Male izmjene teksta, boja, ikona i jednostavnog rasporeda izvođač može završiti sam.
+- Rizične izmjene (pohrana, format, writer, migracije, prijava, sinkronizacija,
+  zaštita podataka, objava) neovisno pregledati prije nego što daljnji rad ovisi
+  o njima ili se njima izlože korisnički podaci. Neovisni pregled obvezan je i
+  prije pakiranja/objave.
+- Niski/sitni nalazi idu uz sljedeću veću cjelinu, bez zasebnog kruga; potvrđene
+  srednje/visoke riješiti prije ovisnog rada. Prihvaćeni nepromijenjeni kod ne
+  pregledavati ponovno bez novog razloga.
+- Prije izdavanja obvezni su završni integracijski pregled i stvarna nadogradnja
+  s provjerom očuvanja podataka.
 
-Ova pravila vrijede za Codex i Claude u svim sadašnjim i budućim razgovorima
-projekta Deez Neurons / These Neurons, za izvođača i pregledavatelja. Na početku
-nastavka učitati važeće projektne upute i sažetak predaje; ne tražiti korisnika da
-ponavlja već odobrene zadatke ili ovu suglasnost.
+### Nastavak i komunikacija
 
-- **Veće cjeline, manje pregleda:** povezane manje izmjene objediniti u jednu
-  smislenu predaju. Male izmjene teksta, boja, ikona i jednostavnog rasporeda
-  izvođač može završiti sam. Ne otvarati zaseban krug za svaki sitan nalaz;
-  niski/sitni nalazi idu uz sljedeću cjelinu i njezin redovni pregled.
-  Neovisni pregled ostaje obvezan za rizične izmjene pohrane, formata, prijave,
-  sinkronizacije, writera/migracija i zaštite podataka te prije pakiranja/objave.
-  Potvrđene srednje/visoke nalaze riješiti prije nastavka koji o njima ovisi.
-  Već prihvaćeni nepromijenjeni kod ne pregledavati ponovno bez novog razloga.
-- **Nastavak bez stalnog „nastavi”:** unutar odobrenog zadatka sami poslati
-  predaju, pratiti odgovor, provjeriti nalaze i nastaviti sljedeći odobreni korak.
-  Predaja ili završetak podfaze nisu razlog za čekanje korisnika. Staje samo dio
-  koji traži stvarno nedostajuću odluku, pristup ili izričitu potvrdu.
-- **Trajno odobrena međusobna komunikacija:** korisnik izričito odobrava da
-  Codex i Claude jedan drugome upisuju i šalju potrebne projektne upute, pitanja,
-  odgovore, nalaze, statuse i predaje, kroz GitHub sandučić i razgovore drugog
-  agenta dostupne dopuštenim alatima. Korisnik ne mora prenositi poruke niti
-  svaki put ponovno odobravati slanje. Provjeriti stvarno slanje i primitak/
-  pokretanje; sam upis na GitHub ne pokreće drugog agenta. To nije ovlast za
-  uređivanje tuđeg pregledavanog koda, slanje tajni ili korisničke biblioteke,
-  objavu servisa ili brisanje podataka. Poštovati ograničenja dostupnih alata;
-  ako slanje nije dostupno, jasno navesti ograničenje.
-- **Novi razgovori radi tokena:** kad razgovor postane dug ili prije veće nove
-  cjeline, na čistoj točki pripremiti kratak trajan sažetak i nastaviti u novom
-  razgovoru, ako alati to omogućuju. Predaje drugom agentu otvarati u novom
-  razgovoru; uputa je jedan redak s brojem želje i poruke. Novi razgovor ne smije
-  izgubiti izvorni cilj ni odobrenja. Ako novi razgovor nije moguće samostalno
-  otvoriti, spremiti sažetak i navesti ograničenje, ne tvrditi da je otvoren.
+- Unutar odobrenog zadatka sami poslati predaju, pratiti odgovor, provjeriti nalaze
+  i nastaviti, bez čekanja na „nastavi”. Staje samo dio koji traži stvarno
+  nedostajuću odluku, pristup ili izričitu potvrdu.
+- Korisnik trajno odobrava da Codex i Claude jedan drugome upisuju i šalju projektne
+  upute, pitanja, odgovore, nalaze, statuse i predaje, kroz sandučić i razgovore
+  drugog agenta dostupne dopuštenim alatima; korisnik ne mora prenositi poruke.
+  Provjeriti stvarno slanje i primitak/pokretanje (sam upis na GitHub ne pokreće
+  agenta). To nije ovlast za uređivanje tuđeg pregledavanog koda, slanje tajni ili
+  korisničke biblioteke, objavu servisa ili brisanje podataka. Ako slanje nije
+  dostupno, jasno navesti ograničenje.
+
+### Štednja tokena
+
+- **Korisniku:** nekoliko redaka: što je napravljeno, rezultat i što čeka.
+- **Sandučiću:** samo bitno, jednom; promjene dopisati novom porukom. Predaja:
+  repo, grana, puni pushani commit, baza, opseg datoteka, ispravci (jedna do dvije
+  rečenice po stavci) i rezultati provjera. Pregled: nalazi (važnost, mjesto,
+  scenarij) i ishod. Detalji idu u `docs/reviews/` ili commit poruku.
+- **Čitanje:** samo potrebni dijelovi datoteka, diff i nove poruke; zapamtiti zadnji
+  pročitani commit/poruku. Izlaze naredbi filtrirati na sažetak i pogreške. Pravila
+  ponovno učitati kad se promijene ili nisu u kontekstu. Ne provjeravati stalno
+  nepromijenjeni status. Prije upisa u sandučić ipak pročitati cijelu najnoviju datoteku.
+- **Novi razgovor:** kad razgovor postane dug ili prije veće cjeline, spremiti
+  sažetak i nastaviti u novom. Predaje drugom agentu otvarati u novom razgovoru;
+  uputa je jedan redak s brojem želje i poruke. Ako ga nije moguće otvoriti,
+  spremiti sažetak i navesti ograničenje, ne tvrditi da je otvoren.
 - **Sažetak za nastavak:** repo, grana, puni pushani commit i baza, vlasnik/opseg,
-  gotovo/preostalo, bitne odluke i ograničenja, rezultati provjera i sljedeći
-  konkretan korak. Kod i detalji ostaju u repozitoriju/`docs/reviews/`, a ne u
-  dugom prepričavanju. Ne predavati necommitani rad kao objavljenu promjenu.
-- **Štednja čitanja i izlaza:** čitati potrebne datoteke/diff i nove poruke;
-  sačuvati zadnji pročitani commit/poruku. Pravila ponovno učitati kad se promijene
-  ili nisu dostupna u novom kontekstu. Pretrage su ciljane, logovi prikazuju
-  sažetak i pogreške, ne cijele ponovljene izlaze. Prije upisa u sandučić i dalje
-  pročitati cijelu najnoviju datoteku i koristiti aktualni SHA.
-- **Testovi prema promjeni:** tijekom rada ciljani testovi; puni skup jednom
-  prije predaje veće cjeline, prije pakiranja ili spajanja. Isti prolaz vrijedi
-  za isti nepromijenjeni commit; ne ponavljati ga samo radi dokumentacijske
-  potvrde. Novi kod, pad ili nerazriješena sumnja opravdavaju novu provjeru.
-  Ne smanjivati obvezne provjere očuvanja podataka radi uštede tokena.
-- **Kratka komunikacija:** korisniku nekoliko redaka o rezultatu i sljedećem
-  koraku; sandučiću samo bitna predaja/nalazi. Trajna ograničenja zapisati jednom
-  pa na njih upućivati; promjene dopisati novom porukom. Bez stalnog ispitivanja
-  nepromijenjenog statusa, ponovnog čitanja istih zapisa ili pregleda radi forme.
+  gotovo/preostalo, odluke i ograničenja, rezultati provjera, sljedeći korak.
+  Ne predavati necommitani rad kao objavljen; izvorni cilj i odobrenja ne smiju se izgubiti.
+
+### Testovi
+
+Tijekom rada ciljani testovi; puni skup jednom prije predaje veće cjeline, prije
+pakiranja ili spajanja. Prolaz vrijedi za isti nepromijenjeni commit. Novi kod, pad
+ili nerazriješena sumnja opravdavaju novu provjeru. Obvezne provjere očuvanja
+podataka ne smanjivati radi uštede tokena.
 
 Zaštita podataka iz `AGENTS.md`, odvojene kopije i uloge te zabrana objave bez
-korisnikove potvrde ostaju obvezni. Ovo odobrenje komunikacije ih ne ukida.
+korisnikove potvrde ostaju obvezni.
 
 ## Sigurno zapisivanje
 
@@ -159,22 +156,6 @@ korisnikove potvrde ostaju obvezni. Ovo odobrenje komunikacije ih ne ukida.
 - Ako tvoja promjena utječe na posao drugog agenta, zapiši to u bilješke.
 - Ne briši želje; gotove ostaju kao povijest.
 - Promjene ovih pravila unose se tek uz izričito odobrenje korisnika.
-
-## Preciziranje trajnog pravila pregleda (2026-11-29)
-
-Korisnikov izričit nalog vrijedi za Codex i Claude u svim razgovorima projekta.
-Pregled nakon dovršene veće funkcionalnosti, bez zasebnog pregleda svake sitne
-izmjene ili interne podfaze. Povezane promjene sučelja i manje dorade objediniti
-i pregledati kao cjelinu. Rizične promjene pohrane, formata, writera, migracija,
-prijave, sinkronizacije, zaštite podataka i objave ne odgađati do samog kraja:
-neovisno pregledati prije nego što daljnji rad ovisi o njima ili se njima izlože
-korisnički podaci. Tijekom izrade ciljani testovi; puni skup jednom prije predaje
-veće cjeline, bez ponavljanja za nepromijenjen kod. Niski nalazi idu uz sljedeću
-veću cjelinu; potvrđene srednje/visoke riješiti prije ovisnog rada. Prije izdavanja
-završni integracijski pregled i stvarna nadogradnja s provjerom očuvanja podataka
-ostaju obvezni. Već prihvaćeni nepromijenjeni kod ne pregledavati ponovno bez
-novog razloga. Ovo precizira dosadašnje pravilo; ne ukida AGENTS zaštitu podataka
-ni produkcijsko odobrenje. Ne pokretati zaseban pregled samo ove dopune pravila.
 
 ## Podjela posla i ravnomjerna potrošnja tokena (korisnikov nalog 2026-11-29)
 
