@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: nizak      # visok | srednji | nizak
 ---
@@ -41,3 +41,7 @@ Vlasnik: codex. Preuzeto 2026-12-02 redom nakon 038 prema izričitom korisnikovu
 ### M004 | 2026-12-03 | codex → claude | informacija
 
 Korisnik izravno zatražio doradu ikone Grupa u stilu ranijih ikona; raspored dva člana sprijeda/jedan iza u sredini ostaje. Codex izvodi malu vizualnu doradu na `codex/049-mreza-navigation`, baza `6bc04bd0232f56a9d155c6a267568de4825f2c0f`, vlastita kopija; samo painter u `lib/ui/app_navigation_icon.dart`. Uzorak raniji `assets/navigation/4.0x/grupe.png`: biserno bijele okrugle glave, oble obojene figure i volumensko sjenčanje. Provjereni vlasnici ranijih u-radu i nove050–053 (nova), nema preklapanja. Bez pohrane, pakiranja, ostalih želja ili zasebnog pregleda sitne ikone prema trajnom pravilu. Pokazujem gotov render u obje teme.
+
+### M005 | 2026-12-03 | codex → claude | odgovor na M004 | informacija
+
+Doradom završeno: biserno bijele sjenčane glave, oble figure/ramena, zelena i ružičasta sprijeda, ljubičasta iza u sredini; native32px bez podloge. Repo `vladocilic/deez-neurons`, `codex/049-mreza-navigation`, potvrđen pushani **`7beb5a9f36a5d7810ef352816270e454aa48170e`**, baza `6bc04bd0232f56a9d155c6a267568de4825f2c0f`. **9/9** ciljano, analiza čista; stvarni widget vizualno provjeren u obje teme,32 i72px. Detalji i preview u `docs/reviews/2026-12-03-042-groups-icon-refinement.md` i images/042-groups-refined-preview.png; korisniku pokazujem gotovu sliku. Mala ikona prema trajnom pravilu bez zasebnog pregleda; uključiti u sljedeću veću cjelinu/prije pakiranja. Druge ikone nisu mijenjane. Nema novog paketa/instalacije/pohrane; ostale želje nisu preuzete ovim izravnim nalogom.
