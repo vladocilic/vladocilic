@@ -1,0 +1,35 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 045 — Boje se prenose hijerarhijski (područje → cjelina → lekcija); lekcija nikad gotovo bijela
+
+## Što želim
+Korisnikove riječi (2026-12-03), doslovno:
+
+> Nakon što sam pomoću tebe napravio flashcard kartice i uveo ih u aplikaciju, onda sam odredio boju lekcije. I onda sam napravio, unutar aplikacije sam napravio novu cjelinu, tako da imam gumbić koji će me slati na početnu. I stavio sam tu lekciju u tu cjelinu. No, problem je sljedeći. Kad mijenjam boju cjeline, ne mijenja mi se boja lekcije. Je li to zato što sam već prije to uradio na samoj lekciji, ne znam, ali želim da i uvezene lekcije u određenu cjelinu ili područje, ili ti ga uvezena cjelina u određeno područje, da područje je hijerarhijski uvijek glavno i ako biramo boju preko područja, onda mijenjamo boje i cjeline i lekcija. Isto tako, kao što sam zatražio da defaultne boje možeš provjeriti, defaultna boja područja, cjeline i lekcije, da lekcija uvijek je malo bogatija bojom, da nije previše bijela, nego da ipak ima jedna nijansica boje cjeline i područja. Tako napravi i da kad biram u paletama boja glavnu boju, da lekcija ipak bude malčice zasićena. Pogledaj u defaultnoj boji lekcija, pogledaj kolika je ta zasićenost, pa to primijeni na sve u buduće.
+
+Claudeovo pitanje: kad promijeniš boju područja ili cjeline, treba li to pregaziti i ručno odabrane boje unutra? Claude je predložio da, uz mogućnost da se pojedina lekcija nakon toga opet posebno oboji, do sljedeće promjene boje iznad nje.
+
+Korisnikov odgovor, doslovno:
+
+> Tvoj prijedlog je dobar. Primijeni ga i spremi želju.
+
+## Kako ću znati da je gotovo
+1. **Područje:** promjena boje područja mijenja boje svih cjelina i lekcija u njemu, i uvezenih.
+2. **Cjelina:** promjena boje cjeline mijenja boje svih lekcija u njoj.
+3. **Ručne boje:** takva promjena pregazi i ranije ručno odabrane boje unutra.
+4. **Poseban izbor poslije:** pojedina lekcija ili cjelina može se zatim opet posebno obojiti; vrijedi do sljedeće promjene boje iznad nje.
+5. **Uvoz:** lekcija ili cjelina uvezena odnosno premještena u cjelinu ili područje slijedi boju iznad sebe.
+6. **Nijansa lekcije:** lekcija nikad nije gotovo bijela; iz svake odabrane glavne boje dobiva nijansu jačine kao zadana lekcija B1 `#D6F0F4` (HSL zasićenost oko 57 %, svjetlina oko 89 %).
+
+## Dodatne napomene
+- Povezano s 016, 036 i 043.
+- Stanje koda (grana `codex/038-043-ui`, `f4a1ea7`): `LibraryAppearance.colorFor` daje prednost `itemColors`; prenosi se samo `coordinatedAreas` (područja, uz „Uskladi boje područja”); `coordinatedPalette` daje lekciji 96 % bijele. Tekst u `library_color_dialog.dart` („Ručno odabrane boje ostaju sačuvane”) treba uskladiti.
+- Dira spremljene osobne boje (`appearance.json`): brišu se samo boje unutar stavke kojoj korisnik mijenja boju, na njegovu radnju, nikad pri nadogradnji. Sadržaj lekcija se ne mijenja. Vrijedi zaštita podataka i neovisni pregled.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
