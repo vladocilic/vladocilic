@@ -1,0 +1,39 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: bilo-tko          # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 061 — Web-knjižnica lekcija s preuzimanjem u aplikaciju
+
+## Što želim
+Korisnikove riječi (2026-12-04), doslovno:
+
+> Sljedeća želja se tiče toga da napravimo na webu gdje ćemo stavljati sva područja, cjeline i lekcije koje ja izradim i da se one mogu jednostavno skidati u aplikaciju. Trebali bi isto tako u aplikaciji imati što jednostavniji način da pristupimo toj biblioteci na webu i da s nje skidamo na svoj uređaj područja, cjeline i lekcije koje želimo.
+
+> Znači, ja ću uploadati te lekcije preko hostingera. Ne želim ih uploadati preko aplikacije, nego želim da se one mogu downloadati u aplikaciju. To jest da korisnici mogu sebi skidati s weba lekcije i područja koje žele.
+
+> Iz jednog paketa područja korisnik bi mogao uzeti samo jednu cjelinu ili samo jednu lekciju ili što već izabere. Tako da bilo bi dobro da napravimo na aplikaciji da se može vidjeti preglednik, da se mogu vidjeti kućice kao što vidi sada korisnik u svojoj biblioteci kućice tih područja i cjelina, tako da isto ih vidi na webu.
+
+> Za tu želju bi trebali još jednu stvar, a to je da imamo police u toj biblioteci, kao što imamo na aplikaciji, da imaju police u koje ćemo sortirati i da imamo pretraživanje isto tako. I vjerojatno ćemo poslije imati nekakva područja tipa matematika, geografija, opće znanje i što već kako budemo razvijali cijelu priču.
+
+## Kako ću znati da je gotovo
+- Pakete koje učitam preko Hostingera korisnici vide u aplikaciji, bez objave preko aplikacije.
+- Web-knjižnica u aplikaciji prikazuje područja i cjeline kao kućice, kao Biblioteka.
+- Korisnik može preuzeti područje, samo jednu cjelinu, jednu lekciju ili vlastiti izbor.
+- Postoje police za razvrstavanje i pretraživanje.
+
+## Dodatne napomene
+Prijedlog izvedbe (Claude; nije provjeren na poslužitelju):
+- Paketi `.flashcardpack` u zasebnoj mapi na Hostingeru; popis sadržaja (hijerarhija, nazivi, boje, sličice) slaže se automatski iz paketa.
+- Polica = podmapa (npr. `knjiznica/Matematika/`); nova polica ne traži novu verziju aplikacije.
+- Aplikacija već ima police za područja (`areaShelves`) i kućice (`LibraryGridCard`); uskladiti izgled.
+- Ulaz „Preuzmi s weba” u Biblioteci; pretraživanje po nazivu područja, cjeline i lekcije.
+- Prva izvedba može preuzeti cijeli paket, a uvesti samo odabrano.
+- Nova objava weba ne smije obrisati mapu s paketima.
+- Preuzimanje ne smije prepisati postojeći sadržaj ni napredak (`AGENTS.md`). Ažuriranje već preuzetih lekcija ostaje otvoreno za kasnije.
+- Javni poslužitelj: provjeriti stanje aktivacije. Objava na produkciji traži korisnikovu potvrdu.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
