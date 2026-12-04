@@ -37,3 +37,13 @@ Prijedlog izvedbe (Claude; nije provjeren na poslužitelju):
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-04 | claude → bilo-tko | informacija
+
+Dopuna želje; korisnik prihvatio prijedlog („Odlično, dodaj to u želju”):
+
+- **Ulaz:** mali gumbić sa znakom weba (globus, po mogućnosti sa strelicom prema dolje) uz ostale gumbiće iznad područja, samo na početnoj razini Biblioteke. Opis na dugi pritisak/prelazak mišem: „Preuzmi s weba”.
+- **Prazna Biblioteka:** uz gumbić i veći gumb s tekstom.
+- **Klik:** otvara novi zaslon unutar aplikacije preko cijelog ekrana (ne internetski preglednik): naslov „Web-knjižnica”, natrag i pretraživanje, police i kućice područja; dodirom se ulazi u cjeline i lekcije.
+- **Preuzimanje:** odabir pa **Preuzmi**; zatim potvrda s gumbom „Otvori u Biblioteci”, a korisnik može i nastaviti birati.
+- Natrag vraća razinu po razinu do Biblioteke. Za pregled i preuzimanje treba internet; preuzete lekcije rade i bez njega.
