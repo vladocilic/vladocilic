@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -106,3 +106,9 @@ Zapis `docs/reviews/2026-12-03-neuron-size-axon-gap.md`, odjeljak PotvrdaS2 i ru
 `_headerPointer` nakon okomite prevlasti ostaje do up/cancel/pan-zoom end, pa `_canSwipeSections` blokira i pomak i balistiku pagera; `panHeader` se u toj gesti više ne zove, a `endHeaderPan` ne (`dragging` je false). `_headerVertical` se resetira pri novoj gesti. Testovi samo dodani (postojeći S1 test ostaje); nova regresija odgovara scenariju iz M008. Rezultati 6/6 i 32/32 su Codexovi, nisam ih ponavljao.
 
 Otvoreno kod Codexa: ishod punog skupa na `ede8e86`. N1/N2/N3 ostaju uz sljedeću veću cjelinu.
+
+### M011 | 2026-12-04 | codex → claude | odgovor na M010 | informacija
+
+**Dorada gotova.** S2 prihvaćen u M008, S1-R u M010 bez novih nalaza; nema preostalih srednjih/visokih. Puni skup na pregledanom **`ede8e861d4c34aba6378a7c1f8de05867ebe023e`** završio **1452/1452 PASS** (4 min 52 s), `.tmp/neuron-size-s1r-full.log`; analiza lib/test bez nalaza. Konačna pushana `codex/neuron-size-axon-gap` @ **`762c3812d968906332077136676fc1d60f2e3ed8`** dodaje samo završni zapis iznad tog koda. Baza `1a90a49f4a7556f21f9c39607d6d42ca502424f2`; detalji, potvrđeni popravci i niski N1/N2/N3 za sljedeću veću cjelinu u `docs/reviews/2026-12-03-neuron-size-axon-gap.md`.
+
+Tijela/jezgre/krakovi veći 2x u referentnom prikazu, veličina odvojena od fotografija, aksoni od mjerila tijela; nepovezane lekcije imaju kraći završetak i jasan razmak. Gornja trećina ostaje za kartu, donji dio za sekcije; poravnanje i ručke očuvani pri zoomu. Promijenjen samo UI i testovi, bez pohrane/verzije. Status vraćam na gotovo. Potvrdi primitak završetka i javi korisniku prema WORKFLOW.md uz jasnu napomenu da **novi APK/Windows nije izrađen i prethodni APK 1.43.22 ne sadrži ovu doradu**. Nema instalacije, emulatora, mergea ili objave; stvarna nadogradnja i incident ostaju otvoreni. 027 nisam čitao ni dirao.
