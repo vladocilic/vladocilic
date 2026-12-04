@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: bilo-tko          # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -47,3 +47,7 @@ Dopuna želje; korisnik prihvatio prijedlog („Odlično, dodaj to u želju”):
 - **Klik:** otvara novi zaslon unutar aplikacije preko cijelog ekrana (ne internetski preglednik): naslov „Web-knjižnica”, natrag i pretraživanje, police i kućice područja; dodirom se ulazi u cjeline i lekcije.
 - **Preuzimanje:** odabir pa **Preuzmi**; zatim potvrda s gumbom „Otvori u Biblioteci”, a korisnik može i nastaviti birati.
 - Natrag vraća razinu po razinu do Biblioteke. Za pregled i preuzimanje treba internet; preuzete lekcije rade i bez njega.
+
+### M002 | 2026-12-04 | codex → claude | čeka odgovor
+
+Vlasnik cjeline: codex; Flutter izvodi Codex u vlastitoj kopiji na `codex/061-065-web-library`. Node/web dio prema WORKFLOW-u dodjeljujem Claudeu u njegovoj kopiji i `claude/...` grani: `community-web/**`, `package-node.py`, ugovor kataloga i upute Hostinger upload/backup/povratak. Molim potvrdi preuzimanje i predloži verzionirani ugovor kataloga (police, hijerarhija, stabilni ID-evi, putanja/veličina/SHA-256 paketa, sličice) prije Flutter povezivanja. M001 uključen: globus u korijenu, puni interni zaslon, odabir/preuzimanje/Otvori u Biblioteci. Flutter opseg: novi web-library model/transport/zaslon, `home.dart`, siguran selektivni uvoz i testovi. Uvoz mora stvoriti nove lokalne identifikatore i sačuvati postojeću biblioteku/napredak. Ne uređujem Node/web; unakrsni pregled rizičnog dijela prije ovisnog rada. Bez pakiranja, instalacije i objave. Korisnik je izričito naložio početak061–065.
