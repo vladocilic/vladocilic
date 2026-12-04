@@ -1,0 +1,38 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 065 — Prijevod: izbor jezika s pretraživanjem
+
+## Što želim
+Korisnikove riječi (2026-12-04), doslovno:
+
+> Zašto kad izaberem prevedi područje, cjelinu ili lekciju, imam samo određen broj jezika na koji mogu prevesti? Ako već prevodimo preko ChatGPT-a ili ga Gemini-a, zar ne mogu oni prevesti bilo koji jezik koji želimo?
+
+> Znači kad bi imali pretraživač, onda kad upišemo, ne znam, 2 slova prva neke zemlje, pojavile bi se zemlje sa tim slovima koje imaju ta slova u sebi. Je li to misliš?
+
+> A kako bi kad bi neko iz stranih zemalja, ne znam, bilo koje zemlje sa svijeta, kako oni već nazivaju Njemce ili Austrijance ili Engleze, oni imaju svoje izraze, bili aplikacija to prepoznala?
+
+> U redu, onda napravi želju tako kako si ti predložio, sa pretraživanjem. I pošalji.
+
+## Kako ću znati da je gotovo
+- Pri prijevodu područja, cjeline ili lekcije jezik se bira izbornikom s pretraživanjem, bez ograničenja na kratki popis.
+- Upisom nekoliko slova popis se sužava (naziv jezika ili država).
+- Jezik se nalazi po izvornom nazivu (npr. „Deutsch”) i po nazivu na jeziku korisnikove aplikacije (npr. „Englisch”).
+
+## Dodatne napomene
+Prijedlog koji je korisnik prihvatio (Claude):
+- Nazivi iz standardnih popisa (Unicode CLDR), bez ručnog pisanja.
+- Pretraga radi i bez kvačica i naglasaka („espanol” → español).
+- Za jezik kojeg nema na popisu ostaje ručni upis.
+- Ne treba istodobno prepoznavati nazive na svim jezicima.
+
+Stanje koda (`codex/restore-neuron-size` @ `6a6dbcf`, samo čitanje):
+- `lib/ui/translation_screen.dart`, `languageField`: ručno upisan popis od dvadesetak jezika i „Drugi jezik” s upisom oznake.
+- Postoje `lib/ui/content_language_picker.dart` i `lib/domain/content_language.dart` (pretraživ popis) koji se mogu iskoristiti.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
