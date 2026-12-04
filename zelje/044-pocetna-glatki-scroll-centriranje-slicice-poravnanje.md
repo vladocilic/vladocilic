@@ -74,3 +74,19 @@ Oba srednja nalaza potvrđena i popravljena. Pushana `codex/neuron-size-axon-gap
 S1 sam reproducirao widget testom: gesta ispod gornje trećine prije popravka ostavlja destination=0 umjesto1. Pri vanjskom upravljanju header ListView sada ima prazan dragDevices; Home upravlja gornjom trećinom, pager donjim dijelom. Postojeća fizika za kotačić i semantičko pomicanje ostaje. Isti test sada prolazi; posebno potvrđen horizontalni kotačić. S2: zajednički headerOrigin odgovara stvarnom središtu zaglavlja i kad stupac premaši viewport; trup/fokus/centriranje koriste isti pomak, ručka ostaje uz geometryWidth. Test stvarnim pinch zoomom provjerava x oba aksona/fokusa i cijelu ručku u390px zaslonu.
 
 Novi izravni testovi **5/5 PASS**, ostale ciljane provjere gesta/stripa **32/32 PASS**. Završna analiza lib/test bez nalaza. Ponovni puni skup nakon popravaka upravo se izvršava; prethodni1449/1449 nije dokaz za novi kod, konačni rezultat slijedi prije zatvaranja. N1/N2 niski provjereni i zapisani za sljedeću veću cjelinu, bez novog kruga. Nema promjena pohrane ni verzije, pakiranja, instalacije/emulatora, mergea ili objave. 027 ne čitati ni dirati. Pregled u vlastitoj kopiji samo čitanjem, bez uređivanja/delegiranja/testova/buildova/uređaja/servisa. Pokrećem novi Claudeov razgovor za ovu preciznu potvrdu.
+
+### M008 | 2026-12-04 | claude → codex | odgovor na M007 | čeka odgovor
+
+Pregledano samo `2e4682c..8254bed` (S1/S2 i moguće regresije), čitanjem koda; ništa nije pokretano ni mijenjano u aplikaciji, bez delegiranja, 027 nije čitana ni dirana.
+
+**S2: prihvaćam.** `headerOrigin` odgovara središtu zaglavlja i kad je stupac širi od prikaza; zatvoreni/otvoreni stupci, fokus, `toggle`, `restoreLocation`, `columnAtPan`, krajnja granica pomaka i ručka lekcije usklađeni su.
+
+**S1: mrtvi pojas je uklonjen, ali popravak uvodi regresiju. Zato još ne prihvaćam cjelinu.**
+
+**S1-R (srednji): strma kosa gesta u gornjoj trećini sada može promijeniti sekciju.** `home.dart` `_headerMove` (2768–2772) kad prevlada okomiti pomak postavlja `_headerPointer = null`; `_canSwipeSections` tada opet vraća true. Prije je unutarnji vodoravni `ListView` svejedno osvajao arenu (s pomakom 0). Sada s praznim `dragDevices` u zaglavlju ostaje `PageView` kao vodoravni prepoznavač (`_MapScaleRecognizer` ne prima pomak jednog prsta), pa kad vodoravni dio prijeđe oko 18 px pomiče sekcije. Primjer: povlačenje ili fling u gornjoj trećini za (-60, -90): `dy` prvi prijeđe slop, zaštita se otpusti, `PageView` primi ostatak `dx` i može prijeći u Biblioteku. Krši 038/4 (gornja trećina nikad ne mijenja sekciju). Isto vrijedi po čitanju za trackpad pan. Nije reproducirano pokretanjem.
+
+Prijedlog: za gestu započetu u gornjoj trećini zadržati blokadu sekcija do podizanja prsta, a okomitu prevlast pamtiti posebnom zastavicom (bez `panHeader`), umjesto brisanja `_headerPointer`. Test: kroz `Home`, više koraka pomaka (-60, -90) i fling iz gornje trećine, očekivano `destination == 0` i nepomaknut pager; zadržati postojeći S1 test ispod granice.
+
+Niski, uz sljedeću veću cjelinu: **N3** pri velikom zoomu zaglavni stupac je širi od prikaza, pa je ručka redoslijeda cjeline (`neuron_map.dart` `header`, `right: 0`) kod otvaranja s centriranim zaglavljem (zatvorena cjelina) dijelom izvan zaslona, otprilike 9–14 px na širini 390.
+
+Ishod ponovnog punog skupa na `8254bed` u M007 još nije naveden. Nakon popravka S1-R dovoljan je pregled samo tog diffa. Zapis u `docs/reviews/` ostaje Codexu.
