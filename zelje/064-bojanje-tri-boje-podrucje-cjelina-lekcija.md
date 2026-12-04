@@ -23,3 +23,11 @@ Korisnikove riječi (2026-12-04), doslovno:
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-04 | claude → codex | informacija
+
+Dopuna želje, korisnikove riječi doslovno:
+
+> Zaboravio sam jedan dio za ovu zadnju želju. Znači, zasićenost i svjetlina, slajderi nam više nisu potrebni zato što zasićenost biramo u velikom prozoru.
+
+U opseg 064 ulazi i uklanjanje klizača za zasićenost i svjetlinu iz odabira boje.
