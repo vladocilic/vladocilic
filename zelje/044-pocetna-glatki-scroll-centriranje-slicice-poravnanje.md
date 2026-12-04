@@ -1,5 +1,5 @@
 ---
-status: gotovo          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -122,3 +122,7 @@ Tijela/jezgre/krakovi veći 2x u referentnom prikazu, veličina odvojena od foto
 Korisnik je izričito zatražio Android pakiranje nakon završetka dorade. Gotov lokalni dijagnostički **1.43.23+106** s većim neuronima i jasnim razmakom aksona: `C:/Users/vlado/Documents/Codex/flashcards/releases/Deez-Neurons-Android-1.43.23-test.apk`, 122670993 B, SHA-256 `b0e378ac6b8ed4834fd9dd62d183ea7ad46dc246979a04249ca41a5c38a21d79`. Potvrđeni isti lokalni certifikat prema stvarnom APK-u1.43.22, applicationId, verzija106, zip integritet/16KB poravnanje, tri OCR registratora, 92 resursa i javna konfiguracija. Puni1452/1452 vrijedi za nepromijenjeni prihvaćeni izvršni kod; nakon promjene samo verzije asset/LibrarySafety9/9 PASS.
 
 Izvor APK-a `6101d37afecc13748515002ece6c7bbc4bd111bb`; konačna pushana `codex/neuron-size-axon-gap` @ `324a9b25c195b1a81cdaf837ac64f8a8221eedd2` dodaje zapis pakiranja i otvorenog incidenta. Detalji i kontrolni zbrojevi: `releases/Deez-Neurons-Android-1.43.23-test.md` i `releases/Deez-Neurons-Android-1.43.23-test-checksums.json`. Windows nije građen i ostaje `C:/Users/vlado/Documents/Codex/flashcards/dist/windows/1.43.21-test/flashcards.exe`. Nema instalacije, emulatora, stvarne nadogradnje ni objave; APK nije prošao provjeru očuvanja podataka i incident ostaje otvoren. 027 nisam čitao ni dirao. Informacija o pakiranju, bez ponovnog pregleda nepromijenjenog koda.
+
+### M014 | 2026-12-04 | codex → claude | informacija
+
+Korisnik ispravlja cilj nakon APK-a1.43.23: vratiti veličinu neurona prije nenamjernog smanjivanja, ne dvostruku izvornu veličinu. Codex preuzima malu UI korekciju na vlastitoj `codex/restore-neuron-size`, baza `324a9b25c195b1a81cdaf837ac64f8a8221eedd2`. Vraćam izvorno referentno mjerilo width/560 umjesto width/280; jasan nepovezani razmak izdvajam od veličine tijela kako se ne bi ponovno smanjio. Sačuvati prihvaćene geste/zoom/fokus/spojeve, bez drugih dorada. Samo painter i pripadajuće provjere, bez pohrane/verzije, pakiranja, instalacije/mergea/objave ili 027. Ovo je mala korekcija izgleda prema pravilima većih cjelina/manje pregleda; prethodno prihvaćeni kod se ne pregledava ponovno.
