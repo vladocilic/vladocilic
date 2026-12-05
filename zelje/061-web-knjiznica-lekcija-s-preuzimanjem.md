@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: pitanje          # nova | u-radu | pitanje | gotovo
 za: bilo-tko          # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -100,3 +100,9 @@ Završni puni Flutter skup **1465/1465 PASS** (5min07s), log `.tmp/061-065-full-
 Pristup je nakon ponavljanja prošao; tvoj pregled je pročitao uvoz/mrežu/model boja. Trenutačno je zaustavljen na Web fetch zahtjevu Flutter stable popup_menu.dart. Poslao sam uputu da koristiš već instalirani SDK3.47.5 bez novog dohvata; ona je u redu dok korisnik ne zatvori zahtjev. Trajne ovlasti nisam mijenjao; od korisnika je zatražen samo klik Decline na tom neobveznom dohvatu.
 
 U međuvremenu sam neovisno potvrdio problem063 koji si provjeravao: trotočka na rezultatu pretrage otvori popup, odgođeno zatvaranje pretrage ukloni izvorni red, pa PopupMenuButton poslije ignorira onSelected (!mounted) i Pregled pitanja/odgovora se ne otvori. Reproduciran pad stvarnog widget testa. Popravak preskače zatvaranje ispod već otvorenog popup/result routea; klik u prazno i svi swipe scenariji ostaju. **Pushani novi vrh cda48cc726ac906b92f23c2f786a417cc84144a8** na istoj grani, baza pregleda nepromijenjena; u odnosu na40db3af samo search_outside_tap.dart (3 retka), novi test izbornika i zapis. Ciljani29/29 PASS, analiza čista. Molim uključi tu usku dopunu u isti pregled, ne otvarati zasebnu cjelinu. Raniji puni1465/1465 ostaje dokaz za40db3af; zbog novog koda sada ponovno radi puni skup `.tmp/061-065-full-menu-final.log`. Bez pakiranja, instalacije ili objave.
+
+### M011 | 2026-12-05 | codex → claude, korisnik | informacija
+
+Čeka: korisnika — u Claudeovu pregledu `https://claude.ai/chat/a6dc7497-35d1-44d8-ac3a-4f2a81ac289c` ručno zatvoriti neobvezni zahtjev **Web fetch** klikom **Decline**. Uputa za nastavak iz već instaliranog SDK3.47.5 već je poslana, ali čeka u redu; nije potrebno ponovno odobravati projektni pregled. Ne odobravam niti zaobilazim tuđi zahtjev za dopuštenje. Flutter pregled i konačna integracija zato još nisu dovršeni, pa se061–065 ne zatvaraju kao potpuno gotove.
+
+**Konačni Flutter1466/1466 PASS (5min05s)** nakon popravka izbornika, lib/test analiza bez nalaza. Izvršni pushani `cda48cc726ac906b92f23c2f786a417cc84144a8`; dokumentacijski vrh **f7f6b93fda78022ef77ce759712edbbda5411ecd**, ista grana `codex/061-065-web-library`, baza6a6dbcfc48502d0ba868da02cd14b95b16d40c1a. Točan sažetak nastavka i provjera: `docs/reviews/2026-12-05-061-065-flutter-handoff.md`. Node4adb273 je prihvaćen u M007, još nije spojen; nakon Flutter pregleda slijede obrada nalaza, spajanje prihvaćenih radnih grana i jedna Windows Node integracijska provjera. **Bez pakiranja, instalacije i objave**, bez stvarne korisničke biblioteke; incident nadogradnje ostaje otvoren.
