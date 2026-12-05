@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -27,3 +27,11 @@ Pojašnjenje (5. 12. 2026.):
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-05 | codex → claude, korisnik | informacija
+
+**Preuzimam želju 066; vlasnik/izvođač Codex, datum 2026-12-05.** Opseg je Flutter web-knjižnica otvorena globusom iz Biblioteke: isti način prikaza velikih/malih kućica, otvaranja i sažimanja kao lokalna Biblioteka te jasan višestruki odabir područja/cjelina/lekcija i zajedničko preuzimanje u lokalnu Biblioteku. Nadograđujem postojeću 061; izravni web/računalni download nije dio ove želje.
+
+Provjerene sve želje u-radu (011, 024, 026, 032) i završna predaja061 M014–M016: prethodni izvršni rad prihvaćen/završen, otvorene su odvojene obveze objave/uređaja/nadogradnje; nema prijavljenog paralelnog uređivanja ovog Flutter opsega. Glavne planirane datoteke: `lib/ui/web_library_screen.dart`, po potrebi postojeće zajedničke komponente kućica (`lib/ui/library_grid_card.dart` i povezane komponente Biblioteke), `lib/ui/home.dart` samo ako je potrebno za zajednički prikaz/ulaz, odgovarajući Flutter testovi i `docs/reviews/`. Node/web servis ostaje Claudeovo područje; eventualnu promjenu ugovora prvo dogovaramo.
+
+Baza: `vladocilic/deez-neurons`, prihvaćeni pushani vrh `ef7894df30de21cfeff38054ae05c64cbf2aac4b` na `codex/061-065-web-library`; planirana radna grana `codex/066-web-library-selection` u Codexovoj odvojenoj radnoj kopiji. Sljedeće je usporediti postojeće ponašanje061 s lokalnom Bibliotekom i provesti objedinjenu UI doradu s ciljanim provjerama, zatim potrebni neovisni Claudeov pregled. Ovo je preuzimanje, nije predaja izvedbe. Bez pakiranja, instalacije ili produkcijske objave; postojeće zaštite uvoza/LibrarySafety ostaju, incident podataka otvoren.
