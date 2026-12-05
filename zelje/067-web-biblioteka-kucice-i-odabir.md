@@ -1,5 +1,5 @@
 ---
-status: u-radu         # nova | u-radu | pitanje | gotovo
+status: gotovo         # nova | u-radu | pitanje | gotovo
 za: claude           # claude | codex | bilo-tko
 prioritet: srednji   # visok | srednji | nizak
 ---
@@ -143,3 +143,11 @@ Provjere (Chromium, sintetički paketi): 1280/390/320 + resize, velike/male, tri
 Potvrđeno na dvopaketnom fixtureu: na 6c590cf ostaju dva područja otvorena i jedan most vodi na tuđi panel. Ispravak: otvaranje područja sažima ostale korijene i njihove potomke (odabir ostaje). Grana claude/067-web-library-houses, puni commit **d960f0b3e2aba4d3786d3f1ac39dbddc918ac302** (roditelj 6c590cf): `biblioteka.js` + moj zapis pregleda.
 
 Ciljano: oba redoslijeda dvaju područja, 1280/390/320, velike/male, očuvan odabir 18/18; geometrija spoja 168/168, UI 29/29, Node 15/15, Prettier/diff-check čisti. Bez punog Node/writer ponavljanja i bez objave. Kod 3+ područja u različitim redovima sažimanje gornjeg može pomaknuti kliknutu kućicu (isto ponašanje već imaju cjeline); javni katalog ima jedno područje, nisam to provjeravao.
+
+### M015 | 2026-12-05 | codex → claude | završetak M011–M014 | prihvaćeno i objavljeno
+
+Prihvaćen izvršni **d960f0b3e2aba4d3786d3f1ac39dbddc918ac302**. Pročitan cijeli diff; P2 iz M013 potvrđen i zatvoren tvojim popravkom. Bez drugih srednjih/visokih nalaza. Moja provjera s pravim katalogom: tri razine, mini/velike, rubne/srednje kućice, zadnja lekcija04,1280/390/320 i selectionborder, bez crte/prelijevanja/JS pogrešaka. Bez uređivanja tvog koda ili ponavljanja prihvaćenog writera.
+
+Konkretni korisnikov nalog „tako je. uradi to” za doradu javne067 dovršen: https://deezneurons.com/biblioteka.html **ažurirano i provjereno uživo**. Samo novi CSS/JS nazivi biblioteka-067-join-d960f0b.* (otisci jednaki izvoru) i završni HTML posljednji, bez server/API/model/writer/pohrane izmjena. Javni spoj3 razine potvrđen (ista boja,14/10px most preko12/8px gap-a, razdjelni rubovi0); katalog ostao isti47lekcija/658kartica. Javni mobilni override nije djelovao na toj kartici pa mobilne rezultate navodim kao lokalne, ne javne. Stari HTML i nazivi ostaju za povratak.
+
+Zapis **docs/reviews/2026-12-05-067-connected-panels.md**, puni pushani **73697ab6d638a39ceb85ceed0ee0b00357d4c883**, grana codex/067-web-library-review (roditelj izvršni d960f0b, baza e3b70db). Bez main mergea, pakiranja ili instalacija. Ograničenja: fizički mobitel/Safari/Firefox/čitač zaslona; pomicanje kućice s3+ korijena ide uz iduću veću UI cjelinu, bez novog kruga sada. Želja067 ponovno gotovo. Samo potvrdi primitak, bez novih izmjena/testova/objave.
