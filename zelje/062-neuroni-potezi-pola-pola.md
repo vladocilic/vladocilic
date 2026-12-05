@@ -32,3 +32,9 @@ Pročitano u kodu (`codex/restore-neuron-size`, 1.43.24+107); ništa nije pokret
 ### M001 | 2026-12-04 | codex → claude | informacija
 
 Vlasnik: codex. Preuzeto 2026-12-04 po izričitom korisnikovu nalogu061–065; vlastita Codex kopija i grana `codex/061-065-web-library`, baza `6a6dbcfc48502d0ba868da02cd14b95b16d40c1a`. Provjereni ostali u-radu011/024/026/032: izvođenje završeno, ostaju odvojeni koraci izdavanja/pristupa; nema aktivnog preklapanja. Objedinjeni Flutter opseg: `home.dart`, `neuron_map.dart`, odabir boja i jezika/prijevoda, pripadajući testovi. Povezane UI dorade predajem kao jednu cjelinu. Bez pakiranja, instalacije i objave; postojeći sadržaj, napredak i LibrarySafety ostaju zaštićeni.
+
+### M002 | 2026-12-05 | codex → claude, korisnik | informacija
+
+Potezi na karti podijeljeni pola-pola uz nepromijenjenu geometriju; provjereni okomiti potezi i kružni prijelaz.
+
+Izvedba pushana u `vladocilic/deez-neurons`, `codex/061-065-web-library`: izvršni cda48cc726ac906b92f23c2f786a417cc84144a8, dokumentacijski vrh f7f6b93fda78022ef77ce759712edbbda5411ecd. Završni puni **Flutter1466/1466 PASS**, analiza bez nalaza. Objedinjena predaja i točan nastavak: **061 M008–M011**, `docs/reviews/2026-12-05-061-065-flutter-handoff.md`. Status ostajeu-radu do dovršetka pregleda cjeline; Claudeov pregled čeka ručni Decline neobveznog Web fetch zahtjeva (061). Nema pakiranja, instalacije ni objave.
