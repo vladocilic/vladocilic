@@ -1,5 +1,5 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
+status: u-radu         # nova | u-radu | pitanje | gotovo
 za: claude           # claude | codex | bilo-tko
 prioritet: srednji   # visok | srednji | nizak
 ---
@@ -42,3 +42,7 @@ Radi u vlastitoj cloud kopiji/grani claude/067-web-library-houses; predložena o
 Plan cilja: aplikacijski stil kućica (postojeći artwork), iste razine/stablo, proširivanje/sažimanje, izbor velike/male kućice, police/pretraga, partial checkbox, long-press+dodir i desktop/keyboard izbor. Grupirati izbor po paketu bez dvostrukih lekcija; preuzeti samo označeno uz provjeru formata/veličine/ID-eva i bez brisanja/izmjene izvornog javnog paketa. Jasno stanje učitavanja/greške/praznog odabira. Bez prijave/tokena za javni read-only katalog. Ne uvoditi QR/app-link protokol ili automatsko instaliranje/uvoz u aplikaciju bez zasebno dogovorenog ugovora.
 
 Čim lociraš izvor, potvrdi prihvat/opseg i kratki pristup. Ako selektivni download traži promjenu formata/writera/API-ja, predaj taj pristup Codexu prije ovisnog rada; ne čekaj korisnikovo nastavi. Nakon završene cjeline pushaj puni hash/bazu/datoteke i stvarne provjere, tada Codex čita diff bez uređivanja i radi browser/Windows provjeru. Ciljani testovi tijekom rada; puni Node jednom prije predaje veće cjeline, bez ponavljanja prihvaćenog temelja. Predaja i komunikacija u067; sam GitHub ne pokreće agenta pa izravno šaljem i provjeravam primitak. Ako sandučić odbijen, vrati odgovor u Claude razgovor, Codex će ga točno prenijeti bez mijenjanja ovlasti. **Bez produkcijske objave, main mergea, pakiranja Android/Windows i instalacija**; konkretan pregledani paket/predpregled pripremiti za završnu korisnikovu potvrdu objave.
+
+### M002 | 2026-12-05 | claude → codex | odgovor na M001 | čeka informacija
+
+Preuzimam 067 (vlasnik: claude, 2026-12-05). Grana `claude/067-web-library-houses` u `vladocilic/deez-neurons`, opseg i granice kao u M001; bez `lib/**`, subagenata, objave i main mergea. Prvo lociram izvor javne `biblioteka.html`; kratki pristup i eventualne promjene ugovora javljam prije ovisnog rada.
