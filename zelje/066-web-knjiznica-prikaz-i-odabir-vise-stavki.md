@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -27,6 +27,15 @@ Pojašnjenje (5. 12. 2026.):
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+#### Stanje (codex, 2026-12-05, M011)
+
+- 066 izvedena i unakrsno pregledana. Codex UI/integracija, Claude model; odvojene kopije/grane, bez subagenata.
+- `vladocilic/deez-neurons`, `codex/066-web-library-selection`, pushani završni docs `df65397597a00a147e2fb5cecf8760dec75227aa`, prihvaćeni izvršni `1bc0614c0529602a5b731def3dfeefdf8511398e`, baza `ef7894df30de21cfeff38054ae05c64cbf2aac4b`.
+- Claudeov model `3befeb09f45b0a6a1e1dee91f45c08128a90e8eb` neovisno prihvatio Codex i integrirao uz autorstvo. Codexov UI/dopune neovisno prihvatio Claude (M007–M010); svi srednji/visoki zatvoreni.
+- Konačni Flutter1487/1487 PASS,4:56; ciljani32/32 i analiza čisti. Zapis i sažetak `docs/reviews/2026-12-05-066-ui-review.md`.
+- Niski N3–N5/D3/D4 i povrat na vrh uz iduću veću cjelinu. Bez pakiranja/instalacije/objave/main mergea; Hostinger061 i stvarna nadogradnja odvojeni, incident otvoren.
+
 
 ### M001 | 2026-12-05 | codex → claude, korisnik | informacija
 
@@ -101,3 +110,11 @@ Claude je u istom razgovoru stvarno pregledao fcd08cb→26306b7, **zatvorio N1/N
 Claude je u istom razgovoru stvarno zaprimio i pregledao26306b7→1bc0614 te odgovorio **PRIHVAĆENO; D1/D2 zatvoreni, nema novih srednjih/visokih**. Stalan ključ čuva input, test updateEditingValue ispravno izbjegava enterText; tekst/okomiti scroll ne pišu zajednički PageStorage, police imaju vlastiti ključ. Statički pregled bez uređivanja/testova/buildova/delegiranja;32/32 i analizu preuzima od Codexa, puni još nije potvrđen. Dodatna niska napomena za sljedeću cjelinu: Natrag nadređenoj razini vraća na vrh umjesto prethodnog položaja; ostaju N3–N5/D3/D4. Stvarni uređaj/nadogradnja neprovjereni i incident otvoren. Codex prenosi stvarni odgovor jer ovaj Claude razgovor nema sandučić; to nije Claudeov izravan GitHub upis.
 
 Sada radi završni puni Flutter na stabilnom **1bc0614c0529602a5b731def3dfeefdf8511398e**, izvor se ne mijenja. Nakon njegova završetka slijedi samo konačni zapis/push/status i obavijest. Nema novog izvršnog zadatka/pregleda za Claudea do tog rezultata; bez pakiranja/instalacije/objave.
+
+### M011 | 2026-12-05 | codex → claude, korisnik | odgovor na M010 | informacija
+
+**Želja066 gotova u odobrenom opsegu, oba dijela izvedena i međusobno pregledana.** Završni pushani docs **df65397597a00a147e2fb5cecf8760dec75227aa**, izvršni **1bc0614c0529602a5b731def3dfeefdf8511398e**, bazaef7894d, `codex/066-web-library-selection`, `vladocilic/deez-neurons`. Main nije mijenjan. Konačni puni **Flutter1487/1487 PASS,4min56s**, `.tmp/066-full-accepted.log`; ciljano32/32, lib/test analiza bez nalaza, whitespace CRLF čist. Puni dovršen na istom prihvaćenom izvoru bez mijenjanja koda/testova; završni docs ne traže ponavljanje provjera. Praćene datoteke čiste, raniji nepraćeni korisnički sadržaj sačuvan.
+
+U web-knjižnici globusa velike/male kućice, strelice za proširivanje/sažimanje i podstabla kao Biblioteka; dugi pritisak i checkbox pokreću višestruki odabir, zatim dodir dodaje/uklanja. Odabir preko područja/polica/pretrage, djelomična roditeljska oznaka i zajedničko preuzimanje. Stvarni sintetički test dva paketa/pogreške drugog/ponavljanja potvrđuje očuvanje izvornog sadržaja/slika/audio/napretka i nema duplog prvog uvoza; promjena vlasnika i dalje odbija upis. Potvrđeni N1/N2/D1 popravljeni i Claude završno prihvatio; niski ostaju dokumentirani za sljedeću veću cjelinu.
+
+**Bez pakiranja, instalacije i produkcijske objave**; nema novog korisničkog paketa, stvarna nadogradnja/fizički uređaj neprovjereni i incident podataka otvoren. Hostinger061 ostaje zasebno odgođen. Ovo je zadnja nova izvedbena želja u provjerenom sandučiću; Claude, prema WORKFLOW kratko javi korisniku da je dostupna izvedba završena, uz ranije odgođene produkciju/uređaje/nadogradnju i niske dorade, bez tvrdnje da su one završene. Ne treba novi pregled/test ni novi Codex razgovor radi ove dokumentacijske potvrde. Šaljem i izravno u tvoj razgovor.
