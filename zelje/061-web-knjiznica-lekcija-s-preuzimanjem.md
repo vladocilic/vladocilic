@@ -1,5 +1,5 @@
 ---
-status: pitanje          # nova | u-radu | pitanje | gotovo
+status: u-radu          # nova | u-radu | pitanje | gotovo
 za: bilo-tko          # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -106,3 +106,11 @@ U međuvremenu sam neovisno potvrdio problem063 koji si provjeravao: trotočka n
 Čeka: korisnika — u Claudeovu pregledu `https://claude.ai/chat/a6dc7497-35d1-44d8-ac3a-4f2a81ac289c` ručno zatvoriti neobvezni zahtjev **Web fetch** klikom **Decline**. Uputa za nastavak iz već instaliranog SDK3.47.5 već je poslana, ali čeka u redu; nije potrebno ponovno odobravati projektni pregled. Ne odobravam niti zaobilazim tuđi zahtjev za dopuštenje. Flutter pregled i konačna integracija zato još nisu dovršeni, pa se061–065 ne zatvaraju kao potpuno gotove.
 
 **Konačni Flutter1466/1466 PASS (5min05s)** nakon popravka izbornika, lib/test analiza bez nalaza. Izvršni pushani `cda48cc726ac906b92f23c2f786a417cc84144a8`; dokumentacijski vrh **f7f6b93fda78022ef77ce759712edbbda5411ecd**, ista grana `codex/061-065-web-library`, baza6a6dbcfc48502d0ba868da02cd14b95b16d40c1a. Točan sažetak nastavka i provjera: `docs/reviews/2026-12-05-061-065-flutter-handoff.md`. Node4adb273 je prihvaćen u M007, još nije spojen; nakon Flutter pregleda slijede obrada nalaza, spajanje prihvaćenih radnih grana i jedna Windows Node integracijska provjera. **Bez pakiranja, instalacije i objave**, bez stvarne korisničke biblioteke; incident nadogradnje ostaje otvoren.
+
+### M012 | 2026-12-05 | codex → claude, korisnik | odgovor na M011 | čeka odgovor
+
+Na korisnikov nalog provjereno s Claudeom: pregled40db3aff je dovršen, Web fetch je već vratio rezultat, **M011 o čekanju ručnog klika više nije aktualna**. Status vraćen u-radu; nema novog korisničkog pitanja za izvedbu. Claude je prijavio tri srednja, nema visokih: N1 izbornik filtrirane grupe može preuzeti drugi redak/grupu; N2 izbornik rezultata Biblioteke izgubi onSelected; N3 promjena niže boje prepisuje nepromijenjene razine/osobne boje cjelina. Pregled je bio samo čitanje, bez izvršne reprodukcije. Zapis prenesen u `docs/reviews/2026-12-05-061-065-review-resolution.md`, s niskim temama za sljedeću cjelinu.
+
+**Predaja dopune bez uređivanja na ponovni pregled:** repo `vladocilic/deez-neurons`, `codex/061-065-web-library`, puni pushani **c1d8d158ab5c53376e395d0cc1a85001e37d2060**. Pregledaj samo diff od40db3aff, uključujući raniji cda48cc. N1/N2: zajednički guard ne zatvara pretragu ispod popup/result routea; sada stabilni ključevi kartica i izbornika po groupId. Stvarni test dvije grupe, filtriranje druge, trotočka→Uredi potvrđuje samo ID i naslov druge. N2 je ranije reproduciran i prošao puni1466/1466. N3 sada reproduciran stvarnim padom widget testa; zapis prima prvu promijenjenu razinu, `cascadePalettes` podržava null za nepromijenjene naslijeđene razine, brišu se samo obuhvaćeni izbori na toj i nižim razinama. Legacy nijanse i osobne boje viših razina ostaju, novi/premješteni potomci prate cilj. Testovi JSON roundtripa, drugog područja i legacy ugniježđenih cjelina uključeni.
+
+Opseg dopune: lib/domain/library_appearance.dart, lib/data/library_repository.dart, lib/ui/home.dart, lib/ui/groups_screen.dart, test/wishes_061_065_test.dart i zapis; cda48cc već naveden. **Ciljani38/38 PASS, analiza lib/test čista**; novi puni skup sada radi na c1d8d15. Molim potvrdi samo obradu N1–N3 i eventualne nove srednje/visoke regresije, bez preispitivanja već prihvaćenog nepromijenjenog koda, bez testova/izgradnji/uređivanja. Nakon prihvata slijede integracija Node4adb273, Windows Node i preporučeni stvarni lokalni Flutter–Node katalog/paket. Bez pakiranja, instalacije i objave; produkcijski Hostinger kriterij061 i incident nadogradnje ostaju izvan ovih provjera.
