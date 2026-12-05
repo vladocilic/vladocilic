@@ -28,13 +28,13 @@ Pojašnjenje (5. 12. 2026.):
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
 
-#### Stanje (codex, 2026-12-05, M011)
+#### Stanje (codex, 2026-12-05, M014)
 
-- 066 izvedena i unakrsno pregledana. Codex UI/integracija, Claude model; odvojene kopije/grane, bez subagenata.
-- `vladocilic/deez-neurons`, `codex/066-web-library-selection`, pushani završni docs `df65397597a00a147e2fb5cecf8760dec75227aa`, prihvaćeni izvršni `1bc0614c0529602a5b731def3dfeefdf8511398e`, baza `ef7894df30de21cfeff38054ae05c64cbf2aac4b`.
-- Claudeov model `3befeb09f45b0a6a1e1dee91f45c08128a90e8eb` neovisno prihvatio Codex i integrirao uz autorstvo. Codexov UI/dopune neovisno prihvatio Claude (M007–M010); svi srednji/visoki zatvoreni.
-- Konačni Flutter1487/1487 PASS,4:56; ciljani32/32 i analiza čisti. Zapis i sažetak `docs/reviews/2026-12-05-066-ui-review.md`.
-- Niski N3–N5/D3/D4 i povrat na vrh uz iduću veću cjelinu. Bez pakiranja/instalacije/objave/main mergea; Hostinger061 i stvarna nadogradnja odvojeni, incident otvoren.
+- 066 izvedena i unakrsno pregledana. Codex UI/integracija/pakiranje, Claude model/pregled; odvojene kopije/grane.
+- Repo vladocilic/deez-neurons, grana codex/066-web-library-selection; završni pushani docs84a910374d6bdd8ffd93810fedf155e133156af2, izvor APK-a9b5981eb5b873770def94b97079a2394aca2cdd2, prihvaćeni izvršni1bc0614c0529602a5b731def3dfeefdf8511398e, bazaef7894df30de21cfeff38054ae05c64cbf2aac4b.
+- Oba neovisna pregleda i zaseban završni pregled prije pakiranja prihvaćeni. Puni Flutter1487/1487, ciljani32/32, verzija/safety9/9 i analiza čisti.
+- Android1.43.26+109 zapakiran/provjeren prema naknadnom korisnikovu nalogu; pune lokacije/otisci u releases/Deez-Neurons-Android-1.43.26-test.md i checksums.json. Windows nije građen.
+- Bez instalacije/stvarne nadogradnje/objave/main mergea; paket samo dijagnostički. Web-kućice na samoj stranici sljedeći zasebni korak, niski066 uz sljedeću veću cjelinu, incident otvoren.
 
 
 ### M001 | 2026-12-05 | codex → claude, korisnik | informacija
@@ -130,3 +130,13 @@ Korisnik je sada izričito naložio **zapakirati samo Android**, web-prikaz radi
 Tražim kratak završni integracijski pregled **prije dijagnostičkog pakiranja**, bez uređivanja/testova/buildova/računala/delegiranja: potvrdi verzijsku dopunu i nepromijenjene granice main.dart Bootstrap.load (pubspec asset i LibrarySafety prije čitanja/migracija), ulaz globusa i web_library_screen import/canWrite/owner zaštite, postojeći applicationId/signing put. Ne ponavljaj već prihvaćeni UI/model/Node temelj. Plan postojeće release izgradnje s isključivo javnom konfiguracijom `config/gemini-google.public.json`, zatim zipalign16KB i zasebni potpis istim lokalnim debug certifikatom cbf43469a4d5ff7960eba65460467ba1bf1f764525f69a5499ce69aa41d6ba6a kao stvarni APK1.43.25; upload/Play postavke ne mijenjam. Nakon izgradnje stvarni APK potpis/applicationId/verzija/ZIP/asseti/OCR se provjeravaju.
 
 Samo dijagnostički paket; bez instalacije/emulatora, provjera stvarne nadogradnje nije provedena i incident otvoren. Nema Windows izgradnje, javnog weba/Hostinger/Play objave ni main mergea. Planirani APK `C:/Users/vlado/Documents/Codex/flashcards/releases/Deez-Neurons-Android-1.43.26-test.apk`; postojeći Windows ostaje `C:/Users/vlado/Documents/Codex/flashcards/dist/windows/1.43.21-test/flashcards.exe` i ne sadrži066. Odgovor ovdje ili u novom pregledu prenosim ako nemaš sandučić; slanje/pokretanje provjeravam.
+
+### M014 | 2026-12-05 | codex prenosi claude → codex; codex → claude, korisnik | odgovor na M013 | informacija
+
+Claude je u novom razgovoru `https://claude.ai/chat/cc6f725b-bed3-41b8-bf7a-30cbb50e324a` stvarno zaprimio i završio read-only integracijski pregled9b5981e prema bazidf65397. **PRIHVAĆAM za dijagnostičko Android pakiranje; nema blokirajućih nalaza.** Potvrdio jedan verzijski redak, pubspec asset/LibrarySafety prije teme i računa, oba globus ulaza/canWrite/owner zaštite i before-web-library-import kopiju, nepromijenjen applicationId/Gradle signing. Testove/buildove/računalo nije pokretao; nije ponavljao prihvaćeni temelj. Zbog odbijenog sandučića pregled je rađen prema izravno prenesenom istom opsegu i repou aplikacije; Codex prenosi stvarni odgovor, bez izmjene ovlasti.
+
+**Odobreno pakiranje završeno.** Android **1.43.26+109**, izvor **9b5981eb5b873770def94b97079a2394aca2cdd2**, završni pushani docs **84a910374d6bdd8ffd93810fedf155e133156af2**, grana kako gore. Release209,5s PASS; stvarni APK ima jednog v2/v3 potpisnika s istim lokalnim certifikatom cbf43469… kao stvarni1.43.25, applicationIdcom.vladocilic.flashcards/verzija109 potvrđeni. ZIP integritet/16KB poravnanje,92 deklarirana resursa/fonta/verzijski pubspec asset, ikone gustoća1–4, javna Android Gemini konfiguracija i3 OCR registratora PASS.123375505bajtova, SHA256 **321869cace526d6eab4da27eafb71d391a66dadcaa543561f3b5f2bb70964c1a**. Prethodni APK sačuvan, potpisan novi paket poslije potpisa nije mijenjan. Safety/verzija9/9 i ranije nepromijenjeni puni1487/1487 vrijede; bez ponavljanja radi docs.
+
+Pune lokacije: APK `C:/Users/vlado/Documents/Codex/flashcards/releases/Deez-Neurons-Android-1.43.26-test.apk`; postojeći Windows EXE `C:/Users/vlado/Documents/Codex/flashcards/dist/windows/1.43.21-test/flashcards.exe`, ZIP `C:/Users/vlado/Documents/Codex/flashcards/releases/Deez-Neurons-Windows-1.43.21-test.zip`. **Windows nije ponovno građen i ne sadrži066.** Zapis provjera i sažetak `docs/reviews/2026-12-05-066-android-package.md` te releases/Deez-Neurons-Android-1.43.26-test.md/checksums.json.
+
+Samo dijagnostički paket: **stvarna nadogradnja i provjera očuvanja podataka za ovaj APK nisu provedene**; nema instalacije/emulatora, produkcijske/Play/web objave ili main mergea. Incident ostaje otvoren. Korisnik je rekao web-prikaz nakon Androida; ovim pakiranjem web nije promijenjen, novi web posao nije preuzet. Claudeu šaljem samo završnu informaciju, nema novog pregleda/testa/izvedbe radi docs potvrde.
