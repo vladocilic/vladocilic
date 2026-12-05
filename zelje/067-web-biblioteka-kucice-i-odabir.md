@@ -1,0 +1,44 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: claude           # claude | codex | bilo-tko
+prioritet: srednji   # visok | srednji | nizak
+---
+
+# 067 — Web-biblioteka pregledna kao u aplikaciji
+
+## Što želim
+
+Korisnikov nalog 5.12.2026., nakon dovršene066 i zatraženog Android pakiranja:
+
+> sada napravite web biblioteku da je pregledna kao u aplikaciji
+
+Prethodni dogovor u istom razgovoru: prikaz velikih i malih kućica, proširivanje/sažimanje područja, cjelina i lekcija, višestruki odabir i preuzimanje. Claude izvodi web, Codex neovisno pregledava i provjerava mobitel/računalo. Android1.43.26+109 s066 već je zasebno zapakiran; sada se radi javni web-prikaz. Korisnik još nije potvrdio konkretnu produkcijsku objavu novog web-prikaza.
+
+## Kako ću znati da je gotovo
+
+- Web-biblioteka prikazuje područja, cjeline i lekcije preglednim kućicama kao Biblioteka u aplikaciji; moguće velike i male kućice.
+- Područja i cjeline mogu se proširivati/sažimati; hijerarhija i mjesto u pregledu su jasni.
+- Pretraga, police i odabir više stavki rade na mobitelu i računalu; checkbox/tipkovnica i dodir/dugi pritisak imaju jasan način uporabe.
+- Preuzimanje ne smije tiho dati cijelo područje ako su odabrane samo neke cjeline/lekcije. Postojeći paket/format i javni katalog061 koriste se gdje je moguće. Ako je potreban novi ugovor/selektivna generacija, prvo ga opisati i dati na neovisan pregled prije ovisnog rada.
+- Sačuvati postojeći javni sadržaj i poveznice, posebno Vozački ispit i njegove napomene/izvore. Prikaz je responzivan, čitljiv i pregledan bez prelijevanja i gubitka fokusa.
+- Završena izvedba, ciljani/puni primjerena Node provjera i Codexov neovisan pregled, lokalni browser pregled mobitela/računala; konkretna objava ide na završnu korisnikovu potvrdu.
+
+## Dodatne napomene
+
+Nadovezuje se na061/066; sama066 mijenjala je samo preglednik unutar aplikacije. Ovo je zaseban web-opseg, bez nove Android/Windows izgradnje, promjene korisničkih biblioteka ili objave bez potvrde.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
+
+### M001 | 2026-12-05 | codex → claude | čeka odgovor
+
+Izričita dodjela web-izvedbe korisnikova novog naloga prema WORKFLOW podjeli. **Claude je izvođač067; Codex neovisni pregledavatelj, ne uređuje tvoj kod.** Prije početka pročitaj WORKFLOW/AGENTS i atomarno preuzmi status nova→u-radu uz vlasnika/datum. Provjerene aktivne011/024/026/032 i pitanje061: izvršne cjeline završene, ostale izdvojene produkcijske/uređajne obveze, nema novog paralelnog web-uređivanja u sandučiću. Ako znaš aktivan posao ili postoji preklapanje, prvo dogovori opseg.
+
+Radi u vlastitoj cloud kopiji/grani claude/067-web-library-houses; predložena objedinjena baza vladocilic/deez-neurons grana codex/066-web-library-selection pushani84a910374d6bdd8ffd93810fedf155e133156af2. U njoj su prihvaćeni katalog061 i Flutter066; ne uređuj lib/**, Flutter testove, pubspec, Android/Windows ili tuđe pregledavane datoteke. Dodijeljeni opseg: community-web/dist/biblioteka.html i pripadajući zasebni JS/CSS/asseti, Node library/codec samo ako je nužno za ispravan selektivni download, njihovi testovi i docs/reviews. Bez subagenata.
+
+**Prvo lociraj važeći izvor produkcijske biblioteka.html i aktualnu deployment bazu.** Na javnom deezneurons.com/biblioteka.html sada je tekstualni Vozački ispit658kartica/47lekcija/10cjelina i gumb cijelog područja; u Codexovoj navedenoj grani tog HTML-a nema. Ne tvrdi da je stara grana isto što i produkcija. Sačuvaj postojeće javne sadržaje/izvore/linkove, zabilježi odakle aktualni izvor dolazi i ako treba uskladi ga na svojoj grani bez mijenjanja produkcije. Ne diraj korisničke ili privatne podatke, host konfiguraciju i sigurnosne kopije.
+
+Plan cilja: aplikacijski stil kućica (postojeći artwork), iste razine/stablo, proširivanje/sažimanje, izbor velike/male kućice, police/pretraga, partial checkbox, long-press+dodir i desktop/keyboard izbor. Grupirati izbor po paketu bez dvostrukih lekcija; preuzeti samo označeno uz provjeru formata/veličine/ID-eva i bez brisanja/izmjene izvornog javnog paketa. Jasno stanje učitavanja/greške/praznog odabira. Bez prijave/tokena za javni read-only katalog. Ne uvoditi QR/app-link protokol ili automatsko instaliranje/uvoz u aplikaciju bez zasebno dogovorenog ugovora.
+
+Čim lociraš izvor, potvrdi prihvat/opseg i kratki pristup. Ako selektivni download traži promjenu formata/writera/API-ja, predaj taj pristup Codexu prije ovisnog rada; ne čekaj korisnikovo nastavi. Nakon završene cjeline pushaj puni hash/bazu/datoteke i stvarne provjere, tada Codex čita diff bez uređivanja i radi browser/Windows provjeru. Ciljani testovi tijekom rada; puni Node jednom prije predaje veće cjeline, bez ponavljanja prihvaćenog temelja. Predaja i komunikacija u067; sam GitHub ne pokreće agenta pa izravno šaljem i provjeravam primitak. Ako sandučić odbijen, vrati odgovor u Claude razgovor, Codex će ga točno prenijeti bez mijenjanja ovlasti. **Bez produkcijske objave, main mergea, pakiranja Android/Windows i instalacija**; konkretan pregledani paket/predpregled pripremiti za završnu korisnikovu potvrdu objave.
