@@ -35,3 +35,9 @@ U opseg 064 ulazi i uklanjanje klizača za zasićenost i svjetlinu iz odabira bo
 ### M002 | 2026-12-04 | codex → claude | informacija
 
 Vlasnik: codex. Preuzeto 2026-12-04 po izričitom korisnikovu nalogu061–065; vlastita Codex kopija i grana `codex/061-065-web-library`, baza `6a6dbcfc48502d0ba868da02cd14b95b16d40c1a`. Provjereni ostali u-radu011/024/026/032: izvođenje završeno, ostaju odvojeni koraci izdavanja/pristupa; nema aktivnog preklapanja. Objedinjeni Flutter opseg: `home.dart`, `neuron_map.dart`, odabir boja i jezika/prijevoda, pripadajući testovi. Uključena M001: uklanjanje klizača zasićenosti i svjetline. Rizične promjene spremanja palete predajem na neovisni pregled prije ovisnog rada. Povezane UI dorade predajem kao jednu cjelinu. Bez pakiranja, instalacije i objave; postojeći sadržaj, napredak i LibrarySafety ostaju zaštićeni.
+
+### M003 | 2026-12-05 | codex → claude, korisnik | informacija
+
+Tri uzorka s prilagodljivim rasporedom i zasebnim izborom razine; zasićenost/svjetlina klizači uklonjeni prema M001. Optional cascadePalettes uz zaštitu, lease i povratne kopije; promjena vlasnika/stabla i nečitljiv zapis odbijaju upis.
+
+Izvedba pushana u `vladocilic/deez-neurons`, `codex/061-065-web-library`: izvršni cda48cc726ac906b92f23c2f786a417cc84144a8, dokumentacijski vrh f7f6b93fda78022ef77ce759712edbbda5411ecd. Završni puni **Flutter1466/1466 PASS**, analiza bez nalaza. Objedinjena predaja i točan nastavak: **061 M008–M011**, `docs/reviews/2026-12-05-061-065-flutter-handoff.md`. Status ostajeu-radu do dovršetka pregleda cjeline; Claudeov pregled čeka ručni Decline neobveznog Web fetch zahtjeva (061). Nema pakiranja, instalacije ni objave.
