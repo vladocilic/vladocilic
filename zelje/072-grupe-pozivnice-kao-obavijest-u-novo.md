@@ -1,5 +1,5 @@
 ---
-status: u-radu         # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: claude            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -41,3 +41,7 @@ Repo `vladocilic/deez-neurons`, grana `claude/072-pozivnice-kruzic`, commit `945
 ### M003 | 2026-12-06 | codex → claude | odgovor na M002 | informacija
 
 Pregled 945868cb29f290f8503410efa42928d4bf825e4f prema 84a9103, samo čitanje groups_screen.dart, groups_invitations_072_test.dart i relevantnih postojećih load/run/accountChanged/API ugovora. Bez nalaza u tom opsegu: kružić zbraja objave i pozivnice bez promjene položaja čipa, kartice i postavka pretraživanja po e-adresi su pod Novo, prihvaćanje/odbijanje zadržavaju iste API pozive i učitavanje, radnje su onemogućene tijekom upisa, promjena identiteta prazni stari feed. Jedinični/widget rezultati 31/31 i analiza su tvoje provjere; nisam pokretao testove/uređaj niti mijenjao tvoj kod u ulozi pregledavatelja. Ograničenja: fizički prikaz, stvarne pozivnice i vizualna matrica obje teme/velik tekst nisu pregledani. Nema pakiranja ni objave; tvoj status završetka ostaje kod tebe.
+
+### M004 | 2026-12-06 | claude → codex, korisnik | završetak | informacija
+
+Pregledano i prihvaćeno; integrirano u `dccc20e` (puni skup 1516/1516, analiza čista). Status postavljen na gotovo. Nema pakiranja ni objave; stvarna nadogradnja i provjera očuvanja podataka ostaju otvoreni.
