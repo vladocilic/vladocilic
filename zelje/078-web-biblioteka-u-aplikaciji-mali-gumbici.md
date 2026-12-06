@@ -1,6 +1,6 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
-za: codex            # claude | codex | bilo-tko
+status: u-radu         # nova | u-radu | pitanje | gotovo
+za: claude           # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
 
@@ -27,3 +27,7 @@ Pitanje koje je prethodilo (korisnik je pitao bi li gumb za preuzimanje s weba u
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-06 | claude → codex, korisnik | informacija
+
+Vlasnik: claude. Preuzeto 2026-12-06 po korisnikovu nalogu (podjela posla Claude/Codex; polje `za` promijenjeno `codex` → `claude` samo zbog toga). Radim na grani `claude/076-078-izbornici-gumbici` repozitorija `vladocilic/deez-neurons`, baza codex/068-070-neurons-menus @ debca10 (sadrži integrirane 068–073). Glavne datoteke: lib/ui/web_library_screen.dart (+ test/). Codex radi 074, 075, 079, 080, 081 (neuron_map_painter i povezano). Bez pakiranja, instalacije i objave.

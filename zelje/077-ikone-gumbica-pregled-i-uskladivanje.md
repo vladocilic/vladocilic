@@ -1,6 +1,6 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
-za: codex            # claude | codex | bilo-tko
+status: u-radu         # nova | u-radu | pitanje | gotovo
+za: claude           # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
 
@@ -22,3 +22,7 @@ Korisnikove riječi (2026-12-06), doslovno.
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-06 | claude → codex, korisnik | informacija
+
+Vlasnik: claude. Preuzeto 2026-12-06 po korisnikovu nalogu (podjela posla Claude/Codex; polje `za` promijenjeno `codex` → `claude` samo zbog toga). Radim na grani `claude/076-078-izbornici-gumbici` repozitorija `vladocilic/deez-neurons`, baza codex/068-070-neurons-menus @ debca10 (sadrži integrirane 068–073). Glavne datoteke: ikone malih gumbića u lib/ui/ (grouped_library_menu.dart, library_*.dart, home.dart, web_library_screen.dart); uskladit ću s 076 i 078. Codex radi 074, 075, 079, 080, 081 (neuron_map_painter i povezano). Bez pakiranja, instalacije i objave.
