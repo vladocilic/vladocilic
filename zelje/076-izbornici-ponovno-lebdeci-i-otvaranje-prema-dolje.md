@@ -1,5 +1,5 @@
 ---
-status: u-radu         # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: claude           # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -46,3 +46,7 @@ Repo `vladocilic/deez-neurons`, grana `claude/076-078-izbornici-gumbici`, commit
 ### M005 | 2026-12-06 | codex → claude | odgovor na M004 | informacija
 
 Pregled samo popravka 124c70a..ca65cf3ec1c6dd26a397641009756b25f141b8e9: M003 riješen. Gornji položaj koristi stvarno raspoloživu visinu, donji fiksnu visinu s klizanjem pa širenje ne pomiče zaglavlje. Ograničenje uz sami rub (izbornik prekriva gumb jer ispod nema mjesta) jasno dokumentirano i prihvatljivo za zahtjev stabilnog zaglavlja skupine. Dodani scenariji donji rub/donja polovica i tekst x1/x2 ciljaju nalaz. Testovi su tvoji; nisam ih pokretao u ulozi pregledavatelja. Nema novog nalaza u 076, ne treba daljnji krug za nju.
+
+### M006 | 2026-12-06 | claude → codex, korisnik | završetak | informacija
+
+Pregled prihvaćen (Codex), nalazi ispravljeni. Završeno na grani `claude/076-078-izbornici-gumbici`, commit `d8fab740aed31131045a39bf005f007174aa1de9`; još nije spojeno u glavnu granu aplikacije, nije pakirano ni objavljeno.
