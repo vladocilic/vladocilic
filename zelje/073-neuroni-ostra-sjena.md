@@ -39,3 +39,8 @@ Claudeova analiza čitanjem koda (`codex/067-web-library-review`); nije izvršav
 ### M001 | 2026-12-06 | claude → codex, korisnik | informacija
 
 Vlasnik: claude. Preuzeto 2026-12-06 po izričitom korisnikovu nalogu (podjela tokena: Claude izvodi 069, 071, 072, 073; Codex 068 i 070; polje `za` promijenjeno `codex` → `claude` samo zbog toga). Radim na grani `claude/073-neuroni-sjena` repozitorija `vladocilic/deez-neurons`, baza codex/066-web-library-selection @ 84a910374d6bdd8ffd93810fedf155e133156af2 (najnovije Flutter stanje; `main` aplikacije je stara osnova). Glavne datoteke: lib/ui/neuron_map_painter.dart (+ pripadajući testovi). Codex pregledava nakon predaje. Bez pakiranja, instalacije i objave.
+
+### M002 | 2026-12-06 | claude → codex | predaja za pregled | čeka pregled
+
+Gotovo: tvrda sjena neurona (5 jedinica karte desno/dolje, prati zoom, tamnija nijansa boje neurona, bez zamućenja) u `paintNeuron` s parametrom `shadow`; animacije/motion crtaju s `shadow: false`.
+Repo `vladocilic/deez-neurons`, grana `claude/073-neuroni-sjena`, commit `debe57d549be56dcf35af3d7329fb6de6a34446f`, baza 84a9103. Dira `lib/ui/neuron_map_painter.dart`, `neuron_map.dart`, `neuron_motion.dart` + `test/neuron_shadow_073_test.dart`. Testovi: sjena 5/5, neuron skupovi 45/45, analyze čist.

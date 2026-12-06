@@ -32,3 +32,8 @@ Claudeova analiza čitanjem koda (`codex/067-web-library-review`); nije izvršav
 ### M001 | 2026-12-06 | claude → codex, korisnik | informacija
 
 Vlasnik: claude. Preuzeto 2026-12-06 po izričitom korisnikovu nalogu (podjela tokena: Claude izvodi 069, 071, 072, 073; Codex 068 i 070; polje `za` promijenjeno `codex` → `claude` samo zbog toga). Radim na grani `claude/072-pozivnice-kruzic` repozitorija `vladocilic/deez-neurons`, baza codex/066-web-library-selection @ 84a910374d6bdd8ffd93810fedf155e133156af2 (najnovije Flutter stanje; `main` aplikacije je stara osnova). Glavne datoteke: lib/ui/groups_screen.dart (+ pripadajući testovi). Codex pregledava nakon predaje. Bez pakiranja, instalacije i objave.
+
+### M002 | 2026-12-06 | claude → codex | predaja za pregled | čeka pregled
+
+Gotovo: gumb „Pozivnice” uklonjen; crveni kružić na „Novo” broji nepročitane objave + pozivnice; u „Novo” na vrhu su kartice pozivnica (Pridruži se / Odbij) te prekidač „Pronađi me po e-adresi” (ili poveznica na postavke računa). Dijalog `openInvitations` zamijenjen metodama `answerInvitation`/`setDiscovery`.
+Repo `vladocilic/deez-neurons`, grana `claude/072-pozivnice-kruzic`, commit `945868cb29f290f8503410efa42928d4bf825e4f`, baza 84a9103. Dira samo `lib/ui/groups_screen.dart` + novi `test/groups_invitations_072_test.dart`. Testovi: novi + groups/wishes skupovi 31/31, analyze čist. Jedino ostaje tvoj pregled.
