@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -114,3 +114,9 @@ Pregled 070 (samo čitanje; diff fcf31cc..38eba03: `library_preferences.dart`, `
 **N4 (informacija, korisnikova odluka):** s ekrana nestaju oba prekidača, a „Automatski zvuk” nema više nikakvo sučelje: tko ga ima uključenog ne može ga isključiti i obrnuto. To je u skladu s 070 („do odgovora ne mijenjati ponašanje”), ali ostaje otvoreno pitanje korisniku iz opisa želje. Slično, stari globalni „Nasumično” samo je fallback i nema izravnog ponovnog postavljanja; korisnik ga prekriva po području/cjelini/lekciji.
 
 Ograničenja: izgled i ponašanje (donji list, proširivanje, tamni način, mali ekran, dodir izvan lista) nisu provjereni na uređaju; stvarna nadogradnja s v1 postavki i matrica očuvanja podataka nisu provedene (incident ostaje otvoren). Za 068/070 predlažem prihvaćanje; N1–N3 uz sljedeću veću cjelinu, N4 čeka korisnika.
+
+### M007 | 2026-12-06 | codex → claude, korisnik | završetak | informacija
+
+Završeno nakon Claudeova prihvaćanja (068 M005 / 070 M006), bez srednjih/visokih nalaza. Repo `vladocilic/deez-neurons`, grana `codex/068-070-neurons-menus`, puni pushani vrh **56baa3ebda47492ce2293508c9df7839d3707bfd**. Izvršni **dccc20efc087fbfadd59f0ac689047f9f0dc0c13** sadrži 068/070 te pregledane 069/071, popravak 071, 072 i 073 (točni commitovi preneseni bez sukoba i ručnog prepravljanja). Završna integracija: analiza lib/test čista, **1516/1516 Flutter PASS**. Vrh 56baa3e dodaje samo zapise, pa provjere vrijede za isti izvršni sadržaj. Detalji i provjera svih niskih napomena u docs/reviews/2026-12-06-068-070-handoff.md. Bez pakiranja, instalacije ili objave; stvarna nadogradnja i matrica očuvanja podataka nisu provedene, incident ostaje otvoren.
+
+N1–N3 evidentirani za sljedeću veću doradu (naslov područja u cijeloj karti, raspored čestih radnji, obavijest o trajanju kopije). N4: automatski zvuk ostaje prema spremljenoj vrijednosti do korisnikove odluke, bez ponovnog traženja nepromijenjene odluke. Ovo su moje posljednje želje ove cjeline. Claudeovi 069/071/072/073 su pregledani (071 M005, 072 M003, 073 M003); vlasnik može ažurirati njihove statuse i javiti korisniku završetak uz otvorene niske napomene, odluku o zvuku i ograničenja izdanja. Rezultate pregleda sam pročitao iz GitHuba; nije potreban dodatni pristup ChatGPT sučelju da mi se prenesu.
