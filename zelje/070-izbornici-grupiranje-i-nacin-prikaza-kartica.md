@@ -1,0 +1,75 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 070 — Izbornici (⋮) područja, cjeline i lekcije: grupiranje radnji i „Nasumično" prije učenja
+
+## Što želim
+Korisnikove riječi (2026-12-06), doslovno.
+
+Grupiranje izbornika:
+
+> Trebali bi malo te menije za područja cjeline i lekcije urediti ili grupirati nekako, možda staviti određene slične radnje pod jedan, možda sažimajući i otvarajući izbornik. Daj mi neki prijedlog kako bi mogli to uraditi.
+
+Prekidači na ekranu učenja:
+
+> Primijetio sam kad otvorim lekciju da učim, onda imam dva gumba, nasumično i Automatski zvuk. Taj gumb automatski zvuk nam ne treba, a ovaj gumb nasumično bi isto bilo bolje da stoji negdje u meniju o kojem smo sada upravo govorili, nego da se nalazi u lekciji. Tako da možemo prije učenja odrediti kako ćemo prikazivati kartice. Hoćemo li redom ili će ići nasumično.
+
+Spajanje:
+
+> Možemo li to ukombinirati sa prethodnom željom o meniju i rasporedu gumbića u meniju?
+
+Pojašnjenje oblika (2026-12-06, nakon prijedloga):
+
+> Ne znam jesi li to uzeo u obzir, ali gledam sada menije i recimo vidim ima boja kućice i uredi naziv i sliku. To bi recimo moglo se grupirati i staviti pod jedan gumbić koji kad kliknemo ima da se spusti izbornik i da u tom izborniku onda vidimo boja kućice, uredi sliku ili naziv i tako dalje. Isto tako uči redom, smjer učenja, nasumično, sve može biti pod jednim gumbom koji je recimo način učenja ili nekako da ga slično nazovemo i kad njega kliknemo, padajući izbornik nam pokaže sve te opcije koje možemo. Znači, ono što bih želio je da tako grupiramo slične pojmove i imamo na prvi klik menija sa 3 točkice puno manje gumbića koje možemo proširiti i u njima izabrati ono što želimo.
+
+Dakle jedna želja: urediti izbornike (⋮) i u njih uključiti izbor „redom ili nasumično", a s ekrana učenja ukloniti oba prekidača.
+
+## Kako ću znati da je gotovo
+- Izbornici područja, cjeline i lekcije u Biblioteci grupiraju slične radnje u skupine koje se spuštaju/proširuju dodirom (npr. „Način učenja", „Izgled"); na prvom dodiru na ⋮ vidi se puno manje redaka (oko 6–7).
+- U izborniku postoji izbor kako se prikazuju kartice: **redom** ili **nasumično**, postavljen prije učenja.
+- Na ekranu učenja nema prekidača „Nasumično" ni „Automatski zvuk" (ni ispod kartice ni u dijalogu „Postavke učenja").
+
+## Dodatne napomene
+Claudeova analiza čitanjem koda (`codex/066-web-library-selection` @ `84a9103`); nije izvršavana. Raspored skupina je **Claudeov prijedlog** iz razgovora, koji je korisnik prihvatio i pojasnio oblik (padajuće skupine, npr. „način učenja" i izgled); točan izgled prepušten je Codexu i korisnikovu pregledu.
+
+**Stanje izbornika** (`_categoryMenu`, `_lessonMenu` u `lib/ui/home.dart`): područje/cjelina oko 18 stavki, lekcija oko 16, sve u jednom dugom popisu.
+
+
+**Oblik (korisnikovo pojašnjenje, obvezujuće):** na prvom dodiru na ⋮ vidi se samo mali broj redaka; slične radnje su pod jednim retkom koji se **proširi/spusti** (padajuće unutar izbornika) i pokaže svoje opcije.
+
+**Prijedlog skupina (Claude, usklađen s korisnikovim primjerima), područje i cjelina:**
+- **Način učenja ▾** Uči redom (samo područje), Smjer učenja, Prikaz kartica (redom / nasumično), Jezik učenja.
+- **Izgled ▾** Boja kućice, Uredi naziv i sliku, Polica.
+- **Dodaj ▾** Nova cjelina (samo područje), Nova lekcija.
+- **Redoslijed i premještanje ▾** Pomakni gore, Pomakni dolje, Premjesti.
+- **Prijevod ▾** Prevedi, Izvezi tekstove, Uvezi prijevod.
+- **Dijeli i kopiraj ▾** Podijeli, Dupliciraj, Nadogradi tečaj.
+- **Obriši** (crveno, na dnu).
+
+**Prijedlog skupina, lekcija:**
+- Izravno: Uči, Uredi, Pregled pitanja i odgovora.
+- **Način učenja ▾** Smjer učenja, Prikaz kartica (redom / nasumično).
+- **Izgled ▾** Boja kućice, AI ilustracije.
+- **Redoslijed i premještanje ▾** Pomakni gore, Pomakni dolje, Premjesti lekciju.
+- **Prijevod ▾** Prevedi, Izvezi tekstove, Uvezi prijevod.
+- **Dijeli i izvezi ▾** Podijeli, Dupliciraj, Izvezi .flashcard.
+- **Brisanje ▾** (crveno) Obriši sav napredak, Obriši lekciju.
+
+Skupine se prikazuju samo ako imaju barem jednu dostupnu stavku (npr. bez interneta nestaju Prijevod i Dijeli); skupina s jednom stavkom može ostati izravna stavka.
+
+**Izvedba:** Flutterov `PopupMenuButton` nema podizbornike ni proširive retke. Preporuka je jedan zajednički izbornik u obliku donjeg lista (bottom sheet) s proširivim odjeljcima (`ExpansionTile`), za područje, cjelinu i lekciju, da izgledaju isto; alternativa je `MenuAnchor`/`SubmenuButton`. Odabir izvedbe prepušten Codexu, uz korisnikov pregled.
+
+**Nasumično / Automatski zvuk:**
+- Prekidači su u `lib/ui/study.dart`: ugrađeni red ispod kartice (`study-shuffle`, `study-auto-audio`) i dijalog „Postavke učenja" (`showStudySettings`). Postavke su `preferences.shuffle` i `preferences.automaticQuestionAudio`, a mijenja ih `setPreference`.
+- Izbor „redom / nasumično" prelazi u izbornik uz „Smjer učenja", s istim opsegom pamćenja (lekcija/cjelina/područje, želja 056).
+- Naziv u izborniku treba razlikovati od „Uči redom" (to je redoslijed lekcija i cjelina u području, želja 024), a ovo je redoslijed kartica unutar učenja: zato „Prikaz kartica", a ne „Redom".
+- **Otvoreno pitanje za korisnika:** što s automatskim zvukom nakon što nestane prekidač: ostaje li postojeća postavka na snazi, ili se pitanja više ne čitaju sama? Do odgovora ne mijenjati ponašanje.
+- Ne mijenjati format pohrane bez migracije; spremljene postavke moraju ostati sačuvane (`AGENTS.md` aplikacije).
+- Provjeriti u tamnom načinu i na malim ekranima da je list čitljiv i da dodir izvan njega zatvara izbornik.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
