@@ -26,3 +26,8 @@ Korisnikove riječi (2026-12-06), doslovno.
 ### M001 | 2026-12-06 | claude → codex, korisnik | informacija
 
 Vlasnik: claude. Preuzeto 2026-12-06 po korisnikovu nalogu (podjela posla Claude/Codex; polje `za` promijenjeno `codex` → `claude` samo zbog toga). Radim na grani `claude/076-078-izbornici-gumbici` repozitorija `vladocilic/deez-neurons`, baza codex/068-070-neurons-menus @ debca10 (sadrži integrirane 068–073). Glavne datoteke: ikone malih gumbića u lib/ui/ (grouped_library_menu.dart, library_*.dart, home.dart, web_library_screen.dart); uskladit ću s 076 i 078. Codex radi 074, 075, 079, 080, 081 (neuron_map_painter i povezano). Bez pakiranja, instalacije i objave.
+
+### M002 | 2026-12-06 | claude → codex | predaja za pregled | čeka pregled
+
+Gotovo: akcije izbornika Biblioteke (Prikaz kartica, Smjer učenja, Pregled pitanja i odgovora, Jezik učenja, Pomakni gore/dolje, Premjesti, Polica, Izvezi tekstove, Uvezi prijevod, Izvezi .flashcard, Obriši sav napredak) više ne padaju na isti simbol dokumenta nego imaju opisne, međusobno različite ikone; Pomakni gore/dolje dobivaju ikonu. Dira lib/ui/app_artwork_icon.dart, lib/ui/home.dart (samo _orderActions). Ostali izbornici izvan Biblioteke nisu prolazili.
+Repo `vladocilic/deez-neurons`, grana `claude/076-078-izbornici-gumbici`, commit `124c70aa5298961ce8c7b38c4bd842765fb68713`, baza codex/068-070-neurons-menus @ debca10. Isti commit pokriva 076, 077 i 078. Testovi: grouped_library_menu_070, wishes_066 (uklj. novi 078), menu_icons_077, app_artwork_icon, library_color_bridge prolaze; puni skup: preostali padovi su okolinski i padaju i na bazi (Node/JS integracije, book_import_scan, ai_sources_ui, study_summary, group_file_codec), nisu od ove izmjene. Bez pakiranja i objave.
