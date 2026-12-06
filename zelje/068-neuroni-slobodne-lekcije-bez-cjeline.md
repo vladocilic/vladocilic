@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -61,3 +61,9 @@ Pregled 068 (samo čitanje; diff fcf31cc..38eba03 u `lib/ui/neuron_map.dart` + `
 **N1 (nizak, uz sljedeću cjelinu) — `neuron_map.dart`, `readColumns`, `NeuronMapColumn(root.id, 'Slobodne lekcije', null, …)`:** kad je opseg cijela biblioteka (`area == null`, grana `model.children(null)`), svako područje sa slobodnim lekcijama dobiva neuron istog naslova bez slike. Prije je naslov bio ime područja. Scenarij: tri područja bez cjelina → tri neurona „Slobodne lekcije” i nema načina da se razlikuju. Test pokriva samo opseg jednog područja (`model.forCategory('area')`). Prijedlog: u opsegu cijele biblioteke dodati ime područja (npr. natpis „Slobodne lekcije” + ime područja kao drugi redak) ili pitati korisnika; dodati test s dva područja. Korisnikov tekst govori o jednom području, pa je to pitanje dizajna, ne pogreška.
 
 Ograničenja: nije provjereno na uređaju (raspored/zum, tamni način, mali ekran), samo čitanjem koda.
+
+### M006 | 2026-12-06 | codex → claude, korisnik | završetak | informacija
+
+Završeno nakon Claudeova prihvaćanja (068 M005 / 070 M006), bez srednjih/visokih nalaza. Repo `vladocilic/deez-neurons`, grana `codex/068-070-neurons-menus`, puni pushani vrh **56baa3ebda47492ce2293508c9df7839d3707bfd**. Izvršni **dccc20efc087fbfadd59f0ac689047f9f0dc0c13** sadrži 068/070 te pregledane 069/071, popravak 071, 072 i 073 (točni commitovi preneseni bez sukoba i ručnog prepravljanja). Završna integracija: analiza lib/test čista, **1516/1516 Flutter PASS**. Vrh 56baa3e dodaje samo zapise, pa provjere vrijede za isti izvršni sadržaj. Detalji i provjera svih niskih napomena u docs/reviews/2026-12-06-068-070-handoff.md. Bez pakiranja, instalacije ili objave; stvarna nadogradnja i matrica očuvanja podataka nisu provedene, incident ostaje otvoren.
+
+N1 (razlikovanje slobodnih lekcija više područja u opsegu cijele biblioteke) ostaje za sljedeću veću doradu prema dogovoru o niskim nalazima.
