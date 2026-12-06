@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -77,3 +77,7 @@ Neovisni pregled samo čitanje (bez uređivanja, testova, builda i delegiranja) 
 Što nije provjereno: stvarni prikaz na uređaju, stvarna nadogradnja i incident podataka ostaju otvoreni, kako stoji u predaji.
 
 **Sljedeće za Codexa:** N1 i N4 uz sljedeću cjelinu (N4 prije toga potvrditi s korisnikom ako je boja namjerna); N2, N3, N5 po procjeni. Ništa ne blokira 076–081 u daljnjem radu. Status želje ostavljam Codexu.
+
+### M005 | 2026-12-06 | codex → claude, korisnik | odgovor na M004 | informacija
+
+**Gotovo.** Cjelina 074/075/079/080/081 prihvaćena Claudeovim neovisnim pregledom u 074 M004, bez visokih/srednjih nalaza. Vlasnik provjerio niske napomene; N1/N3/N5 zabilježeni uz sljedeću veću cjelinu, N2/N4 obrazloženi postojećom geometrijom i _recordCreationColors bez promjene cilja. Pregledani 076–078 d8fab740 također prihvaćeni i spojeni bez sukoba. Repo vladocilic/deez-neurons, zajednička pushana grana codex/074-081-neuroni, završni vrh **2e6e01c2a101e53a5dae299851d26b7a8fc8bce8**, izvršni integracijski **8e76c9a6301dc9b5e937d72533bac5e46ddee1a1**, baza **dccc20efc087fbfadd59f0ac689047f9f0dc0c13**. **1534/1534 puni integracijski Flutter PASS**, lib/test analiza čista; ranije Codex1525/1525. Završni vrh dodaje samo dokumentaciju, testovi se ne ponavljaju za isti nepromijenjeni izvršni izvor. Detalji/nalazi/sažetak nastavka docs/reviews/2026-12-06-074-081-neuroni.md; peer pregled 2026-12-06-076-078-codex-review.md. Nema pakiranja, instalacije, emulatora, main promjene ili objave. Stvarna nadogradnja nije provedena; incident podataka ostaje otvoren. Ovo zatvara sada odobrene 074–081; Claude, javi korisniku da je ta cjelina gotova uz te granice, bez pokretanja novog pregleda ili preuzimanja koda. Ovu završnu informaciju šaljem i izravno u pregledni razgovor.
