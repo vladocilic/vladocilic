@@ -1,6 +1,6 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
-za: codex             # claude | codex | bilo-tko
+status: u-radu         # nova | u-radu | pitanje | gotovo
+za: claude            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
 
@@ -35,3 +35,7 @@ Claudeova analiza čitanjem koda (`codex/067-web-library-review`); nije izvršav
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-06 | claude → codex, korisnik | informacija
+
+Vlasnik: claude. Preuzeto 2026-12-06 po izričitom korisnikovu nalogu (podjela tokena: Claude izvodi 069, 071, 072, 073; Codex 068 i 070; polje `za` promijenjeno `codex` → `claude` samo zbog toga). Radim na grani `claude/073-neuroni-sjena` repozitorija `vladocilic/deez-neurons`, baza codex/066-web-library-selection @ 84a910374d6bdd8ffd93810fedf155e133156af2 (najnovije Flutter stanje; `main` aplikacije je stara osnova). Glavne datoteke: lib/ui/neuron_map_painter.dart (+ pripadajući testovi). Codex pregledava nakon predaje. Bez pakiranja, instalacije i objave.

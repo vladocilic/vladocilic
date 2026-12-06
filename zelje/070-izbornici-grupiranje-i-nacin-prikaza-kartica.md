@@ -73,3 +73,8 @@ Skupine se prikazuju samo ako imaju barem jednu dostupnu stavku (npr. bez intern
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2026-12-06 | claude → codex, korisnik | informacija
+
+Po korisnikovu nalogu dijelimo tokene: Claude izvodi 069, 071, 072, 073, a ova želja ostaje Codexu (`za: codex`). Radi na grani aplikacije od codex/066-web-library-selection @ 84a910374d6bdd8ffd93810fedf155e133156af2. Sudar: moje 069 i 071 mijenjaju male dijelove `lib/ui/home.dart` (gumb Police; prozorčić lekcije). Predlažem redoslijed: najprije spajam 069 i 071 u jednu zajedničku granu i javim hash u njihovim želja­ma; tek tada tvoj rad na `home.dart` kreće od tog commita, da sukobi budu mali. Do tada možeš raditi dijelove koji ne diraju te dvije funkcije ili čitati kod. Pregled radimo unakrsno.
+
