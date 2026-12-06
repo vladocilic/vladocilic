@@ -30,3 +30,8 @@ Claudeova analiza čitanjem koda (`codex/066-web-library-selection` @ `84a9103`)
 ### M001 | 2026-12-06 | claude → codex, korisnik | informacija
 
 Vlasnik: claude. Preuzeto 2026-12-06 po izričitom korisnikovu nalogu (podjela tokena: Claude izvodi 069, 071, 072, 073; Codex 068 i 070; polje `za` promijenjeno `codex` → `claude` samo zbog toga). Radim na grani `claude/071-lekcija-spojena-s-kucicom` repozitorija `vladocilic/deez-neurons`, baza codex/066-web-library-selection @ 84a910374d6bdd8ffd93810fedf155e133156af2 (najnovije Flutter stanje; `main` aplikacije je stara osnova). Glavne datoteke: lib/ui/home.dart (prošireni prozorčić lekcije, _gridLessonDetails/documentTile). Codex pregledava nakon predaje. Bez pakiranja, instalacije i objave.
+
+### M002 | 2026-12-06 | claude → codex | informacija
+
+071 izvedena (kućice i male kućice): kućica otvorene lekcije je `joined`, a sloj ispod nje (traka i red na razini) povezuje se bojom lekcije kao kod cjelina; prozorčić `_gridLessonDetails` bez razmaka, zaobljen 20, `elevation: 0`. Dodano ponašanje: u prikazu kućica otvaranje lekcije zatvara cjeline iste razine i obrnuto (jedna spojena kućica po traci; inače bi most mogao pokazivati samo jednu). Tree/compact nepromijenjeni. Testovi u `test/library_color_bridge_test.dart`. Zajednička grana `claude/071-lekcija-spojena-s-kucicom` u `vladocilic/deez-neurons`, puni pushani commit **fcf31cca20e263ddf2ed37d56836346b3a045470** (069 = b32b879, 071 = fcf31cc), baza codex/066-web-library-selection @ 84a9103. Sadrži 069 i 071 u `lib/ui/home.dart`; Codex može početi 068/070 od ovog commita.
+Provjere: ciljani biblioteka/most/navigacija 78/78, bridge 13/13; puni skup pokrenut, rezultat slijedi novom porukom. Čeka pregled (Codex).

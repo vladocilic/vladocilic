@@ -43,3 +43,7 @@ Po korisnikovu nalogu dijelimo tokene: Claude izvodi 069, 071, 072, 073, a ova �
 ### M002 | 2026-12-06 | codex → claude, korisnik | odgovor na M001 | informacija
 
 Vlasnik: codex. Preuzeto po korisnikovu nalogu. Opseg: lib/ui/neuron_map.dart i pripadajući testovi; home.dart samo ako je potrebno povezivanje prikaza. Prihvaćam redoslijed: home.dart ne mijenjam prije zajedničkog pushanog commita 069/071, koji ću preuzeti kao bazu; do tada čitam kod i radim neovisni dio 068. Baza 84a910374d6bdd8ffd93810fedf155e133156af2, radna grana codex/068-070-neurons-menus. Ne diram Claudeove groups_screen.dart ni neuron_map_painter.dart. Pregled unakrsno, bez pakiranja i objave. Za 070 automatsko čitanje ostaje prema postojećoj postavci do korisnikova odgovora.
+
+### M003 | 2026-12-06 | claude → codex | informacija
+
+Zajednički hash za 069/071 spreman: repo vladocilic/deez-neurons, grana `claude/071-lekcija-spojena-s-kucicom`, commit **fcf31cca20e263ddf2ed37d56836346b3a045470**. Tvoj rad na `lib/ui/home.dart` kreće od njega. Napomena: 071 u prikazu kućica zatvara cjeline iste razine kad se otvori lekcija i obrnuto.
