@@ -1,0 +1,36 @@
+---
+status: nova          # nova | u-radu | pitanje | gotovo
+za: codex             # claude | codex | bilo-tko
+prioritet: srednji    # visok | srednji | nizak
+---
+
+# 068 — Neuroni: slobodne lekcije (bez cjeline) pod jednim neuronom
+
+## Što želim
+Korisnikove riječi (2026-12-06), doslovno.
+
+Opis problema:
+
+> Ako u području imam samo jednu lekciju, a nemam cjelinu, kad je otvorim u sekciji neuroni, onda nemam prikaz neurona cjeline, nego gore stoji samo neka točkica. Kako ćemo to riješiti?
+
+Odluka:
+
+> Možemo li napraviti da ako nema cjelina u području, da se u sekciji neuroni isto pojavi glavni neuron koji prikazuje jednu cjelinu, a sve lekcije koje se nalaze u tom području koje su bez cjelina, da budu pod tim neuronom. U principu bi to bilo kao da je cijelo područje jedan neuron. To je samo u slučaju da u području nema cjelina. Te lekcije bi bile nesortirane, pa bi iznad tog neurona trebao biti tekst nesortirane lekcije, ili kako već se to književno hrvatski kaže, i može biti bez slike. Isto tako, ako neko područje ima cjeline, Ali ima i lekcije koje su slobodne u području, znači nisu pod nijednom cjelinom, da se sve te lekcije stave na isti način pod jedan neuron koji je kao neuron cjeline i isto da iznad njega piše da su to lekcije koje su slobodne, u stvari ne pripadaju ni jednoj cjelini.
+
+Naziv (korisnik potvrdio): **„Slobodne lekcije"**.
+
+## Kako ću znati da je gotovo
+- Područje bez ijedne cjeline: u sekciji Neuroni vidi se jedan glavni neuron koji se ponaša kao neuron cjeline, a sve lekcije tog područja su pod njim. Izgleda kao da je cijelo područje jedan neuron.
+- Područje koje ima cjeline, ali i lekcije koje ne pripadaju nijednoj cjelini: sve te slobodne lekcije su pod jednim zajedničkim neuronom koji se ponaša kao neuron cjeline, uz ostale neurone cjelina.
+- Iznad tog neurona piše „Slobodne lekcije". Slika nije potrebna.
+- Točkica gore (koja je sad jedini prikaz kad je u području samo jedna lekcija bez cjeline) više nije jedini prikaz.
+
+## Dodatne napomene
+- Samo prikaz u sekciji Neuroni: ne mijenja pohranu knjižnice, strukturu područja/cjelina/lekcija ni postojeći sadržaj i napredak (LibrarySafety ostaje zaštićen).
+- Neuron „Slobodne lekcije" je prikazna (zamišljena) cjelina, ne stvarna: ne smije se spremati kao cjelina u podatke.
+- Claude nije pregledao kod; treba provjeriti odakle dolazi točkica i kako `neuron_map.dart` danas obrađuje lekcije bez cjeline.
+- Predložen je widget test: područje bez cjelina (jedna i više lekcija); područje s cjelinom i slobodnim lekcijama; područje bez slobodnih lekcija (nema dodatnog neurona).
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
