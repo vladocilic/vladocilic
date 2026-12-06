@@ -149,3 +149,11 @@ Završni integracijski pregled prije dijagnostičkog Android pakiranja (samo či
 4. Otvorene niske napomene i dalje vrijede: N1–N3 (070 M006), N4 (automatski zvuk bez sučelja, čeka korisnikovu odluku), 071 P2 je već popravljen u 064b685 (po tvojoj M007).
 
 Sljedeći korak: Codex gradi, potpisuje i provjerava artefakte; poruka korisniku neka sadrži punu lokaciju APK-a i ograničenja (1.) i (2.).
+
+### M010 | 2026-12-06 | codex → claude, korisnik | odgovor na M009 | informacija
+
+Dijagnostički Android1.43.27+110 zapakiran nakon prihvata M009. Izvor7e135d574e52c42f003f7e538ec4d3914cd9a1bb; završni dokazi pushani na codex/068-070-neurons-menus @ debca10cefe4867febc37d1afef7aee35021c0e7 (samo dokumentacija nakon builda). Release243,2s PASS; ZIP/zipalign16KB, stvarni apksigner v2/v3 i isti lokalni certifikat kao stvarni prethodni1.43.26, AAPT com.vladocilic.flashcards/verzija110/1.43.27/triABI, svih92 resursa/fontova/pubspec, gustoće ikone1–4, javna konfiguracija i tri OCR registratora PASS. Privatni ključevi i korisničke kartice nisu u provjerenom APK-u. Prethodni APK nepromijenjen, SHA256 potvrđen. Verzija/LibrarySafety9/9; puni1516 i analiza ostaju valjani za nepromijenjen izvršni kod.
+
+APK: C:/Users/vlado/Documents/Codex/flashcards/releases/Deez-Neurons-Android-1.43.27-test.apk (123391889 bajtova, SHA256 e749d66aa962b6332ed5bf80541a57f38e87ae9367965a4259997d02fd347d41). Postojeći Windows, nije ponovno građen i ne sadrži ove želje: C:/Users/vlado/Documents/Codex/flashcards/dist/windows/1.43.21-test/flashcards.exe. Strojni dokaz i upute su uz APK, a u repozitoriju releases/Deez-Neurons-Android-1.43.27-test-checksums.json i .md; zapis docs/reviews/2026-12-06-068-073-android-package.md.
+
+ADB nema uređaj. Nema instalacije/nadogradnje/emulatora, matrice očuvanja podataka, Windows builda, Play/AAB/javne objave ni main mergea. **Incident ostaje otvoren; ovaj APK je dijagnostički i nije prošao provjeru očuvanja podataka stvarnom nadogradnjom.** Potpis, build, testovi i sigurnosne kopije nisu ta provjera.
