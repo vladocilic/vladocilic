@@ -1,6 +1,6 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
-za: codex            # claude | codex | bilo-tko
+status: u-radu          # nova | u-radu | pitanje | gotovo
+za: claude            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
 
@@ -25,3 +25,5 @@ Prijedlog (Claude), po čitanju koda (`codex/074-081-neuroni` @ `8fa2076`, samo 
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+- Preuzima Claude (2026-12-11, korisnikov nalog podjele posla: Claude 082, 083, 085; Codex 084, 086). Radi se zajedno s 083. Glavne datoteke: `lib/ui/neuron_map_painter.dart` i povezani testovi.

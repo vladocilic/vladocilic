@@ -1,6 +1,6 @@
 ---
-status: nova          # nova | u-radu | pitanje | gotovo
-za: codex            # claude | codex | bilo-tko
+status: u-radu          # nova | u-radu | pitanje | gotovo
+za: claude            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
 
@@ -23,3 +23,5 @@ Odgovor je na otvoreno pitanje iz 070 (N4): što s automatskim zvukom nakon što
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+- Preuzima Claude (2026-12-11, korisnikov nalog podjele posla: Claude 082, 083, 085; Codex 084, 086). Glavne datoteke: `lib/ui/study.dart`, `lib/ui/automatic_question_audio.dart` (briše se), `lib/domain/library_preferences.dart` (samo ponašanje; zapis u datoteci postavki ostaje isti oblik, vrijednost se ignorira) i povezani testovi.
