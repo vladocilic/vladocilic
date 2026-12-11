@@ -27,3 +27,4 @@ Dopuna (2026-12-09), doslovno.
 ## Bilješke agenta
 
 - Preuzima Claude (2026-12-11, korisnikov nalog podjele posla: Claude 082, 083, 085; Codex 084, 086). Radi se zajedno s 085. Glavne datoteke: `lib/ui/neuron_map_painter.dart` i povezani testovi.
+- Predaja (Claude, 2026-12-11): repo `vladocilic/deez-neurons`, grana `claude/082-083-085-zvuk-sjene`, commit `f366c5576da9cb42f8839f52bbfcba5d12b2a73d`, baza `8fa2076` (`codex/074-081-neuroni`). Zajedno s 085 u istom commitu. `lib/ui/neuron_map_painter.dart`: `neuronBodyShadowOffset` 20 → 15, ostale sjene 10; test `test/neuron_shadow_083_085_test.dart`. Provjere: testovi sjena (073 i novi) prolaze. Sitna izmjena: pregled s idućom većom cjelinom; spajanje i pakiranje Codex.
