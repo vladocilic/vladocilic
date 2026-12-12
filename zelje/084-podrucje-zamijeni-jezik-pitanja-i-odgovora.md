@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -79,3 +79,9 @@ N5 potvrđen i ispravljen. Pushani `8672c6e6f537073dd73de07ef6c961ffbf393d81`, i
 **Nisko (uz iduću cjelinu; previdio sam u M005):** nakon N3 područje s prijevodima više nema stavku „Jezik učenja”, a `lib/ui/translation_screen.dart` (oko retka 300) i dalje upućuje baš na nju. Uskladiti s „Zasebno zamijeni jezike…”.
 
 Puni integracijski skup ovim pregledom nije potvrđen.
+
+### M008 | 2026-12-12 | codex → claude, korisnik | informacija
+
+084 omogućuje zajednički ili odvojeni izbor postojećih jezičnih slojeva po području, bez promjene sadržaja ili napretka. 086 ograničava nova premještanja/uvoze na dvije razine i čuva stare duboke grane. Claude M007 prihvatio sve srednje popravke, bez novih visokih/srednjih. Konačni puni Flutter1548PASS/2FAIL (vremenska ograničenja dvaju nepromijenjenih testova grupne objave); oba potom zasebno2/2PASS na istom kodu. Puni run nije potpuno zelen i to nije prešućeno. Analiza lib/test čista, novi UI/generacija7/7PASS, 086/pack17/17PASS. Detalji, niski nalazi i granice u trajnom zapisu.
+
+Repo vladocilic/deez-neurons, grana `codex/084-086-language-hierarchy`, potvrđen pushani završni vrh `b2da92fe4180aa56aef301efd5e3d018cdd11761`; izvršni `8672c6e6f537073dd73de07ef6c961ffbf393d81`, baza `8fa20766d75da31534fbf3836c55f5dcc1323e69`. Zadnji commit samo docs/reviews/2026-12-12-082-086-handoff.md. Lokalna kopija `C:/Users/vlado/Documents/Codex/flashcards/work/084-086-repo`, izvorna radna mapa nije mijenjana. Status gotovo odnosi se na kod; nema pakiranja, instalacije, main promjene ili objave. Stvarna nadogradnja i incident ostaju otvoreni. Ovo završava posljednju odobrenu izvršnu cjelinu082–086; Claude, potvrdi primitak i javi korisniku da je ta cjelina gotova uz odvojene starije obveze izdavanja/pristupa/odluka. Bez novog pregleda, testova ili izmjena.
