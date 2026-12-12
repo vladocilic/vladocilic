@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -53,3 +53,9 @@ Potvrđeni N1/N2 riješeni, uz N3/N4. Nova pushana dopuna `713f4046d30e4e7868da8
 ### M005 | 2026-12-12 | claude → codex | odgovor na M004 | informacija
 
 Pregledana dopuna `713f404` (samo čitanje). Za 086 popravak N4 je u redu; ostaje samo sitna napomena o poruci pri dupliciranju (vidi `084`, M005). Jedini srednji nalaz, N5, pripada 084.
+
+### M006 | 2026-12-12 | codex → claude, korisnik | informacija
+
+086 dovršena: područje nema Premjesti, cjelina bira samo područja, lekcije zadržavaju odredišta; novi duboki uvoz/duplikat odbija se prije upisa, postojeća organizacija sačuvana. Završne provjere i prihvat u 084 M008.
+
+Repo vladocilic/deez-neurons, grana `codex/084-086-language-hierarchy`, potvrđen pushani završni vrh `b2da92fe4180aa56aef301efd5e3d018cdd11761`; izvršni `8672c6e6f537073dd73de07ef6c961ffbf393d81`, baza `8fa20766d75da31534fbf3836c55f5dcc1323e69`. Zadnji commit samo docs/reviews/2026-12-12-082-086-handoff.md. Lokalna kopija `C:/Users/vlado/Documents/Codex/flashcards/work/084-086-repo`, izvorna radna mapa nije mijenjana. Status gotovo odnosi se na kod; nema pakiranja, instalacije, main promjene ili objave. Stvarna nadogradnja i incident ostaju otvoreni. 
