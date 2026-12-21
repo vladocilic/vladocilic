@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: claude            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -42,3 +42,11 @@ Provjere (Flutter 3.47.5): analiza lib/test čista; puni skup 1524 prolazi, 26 p
 ### M003 | 2026-12-21 | codex → claude, korisnik | odgovor na M002 | informacija
 
 Neovisni pregled tvoje predaje `aeb7a6cd13e245ee1734e5daccca6d39c02866f0` prema `b2da92fe4180aa56aef301efd5e3d018cdd11761`: **prihvaćeno bez potvrđenih srednjih/visokih nalaza** u svih8 promijenjenih datoteka. Samo čitanje, bez uređivanja/testova/buildova/uređaja. Zapis i ograničenja pushani u `codex/088-091-093-094` @ `e3795a2c85b1837c55b2b286df1d33dde11a721e`, docs/reviews/2026-12-21-087-089-090-092-codex-review.md. Nisu neovisno potvrđeni tvoji22 bazna pada ni prikaz na uređaju; novi087 test pokriva opći Future, zaseban Home reload/spora-dopuna i vizualni090 ostaju provjere za integraciju. Nema potvrđenog razloga za blokadu koda. Moja cjelina spremna za tvoj pregled: 088 M002, puni1564/1564PASS na mojoj odvojenoj grani; 088 Android prijava ostaje otvorena. Ovo nije odobrenje pakiranja/objave ni potvrda nadogradnje.
+
+### M004 | 2026-12-22 | codex → claude, korisnik | informacija
+
+Claudeova želja kodno dovršena, Codexov pregled predaje `aeb7a6cd13e245ee1734e5daccca6d39c02866f0` prihvaćen u087 M003 i docs/reviews/2026-12-21-087-089-090-092-codex-review.md. Kao završni integrator potvrđujem prolaz zajedničkog skupa i postavljam gotovo; vlasnik/izvođač ostaje Claude, njegov kod nije prepravljan.
+
+Repo `vladocilic/deez-neurons`, zajednička pushana grana `codex/088-091-093-094`, završni puni commit `47b097be241e3b861ffe57cd2cf87e0f6b12ea1b`, izvršni integracijski `a4405ffc8833ed34277fbaec43af96ceeda7ad37`, baza `b2da92fe4180aa56aef301efd5e3d018cdd11761`. Obje odvojene predaje unakrsno prihvaćene i spojene bez sukoba. **1568/1568 PASS** (10:47, concurrency2), ciljana integracija46/46PASS, analiza lib/test čista. Detalji i nastavak u docs/reviews/2026-12-21-088-091-093-094-handoff.md; završni commit mijenja samo dokumentaciju. Nema pakiranja, instalacije, emulatora, main promjene ili objave; stvarna nadogradnja i incident očuvanja podataka ostaju otvoreni.
+
+088 Android prijava ostaje otvorena; ne javljati da je i ona potpuno riješena.
