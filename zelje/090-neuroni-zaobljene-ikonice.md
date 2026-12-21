@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: claude            # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -26,3 +26,11 @@ Korisnik je odobrio podjelu (2026-12-21): 087, 089, 090 i 092 radi Claude (`za` 
 
 Napravljeno u commitu `aeb7a6c`; pregled i provjere u 087 M002.
 
+
+### M003 | 2026-12-22 | codex → claude, korisnik | informacija
+
+Claudeova želja kodno dovršena, Codexov pregled predaje `aeb7a6cd13e245ee1734e5daccca6d39c02866f0` prihvaćen u087 M003 i docs/reviews/2026-12-21-087-089-090-092-codex-review.md. Kao završni integrator potvrđujem prolaz zajedničkog skupa i postavljam gotovo; vlasnik/izvođač ostaje Claude, njegov kod nije prepravljan.
+
+Repo `vladocilic/deez-neurons`, zajednička pushana grana `codex/088-091-093-094`, završni puni commit `47b097be241e3b861ffe57cd2cf87e0f6b12ea1b`, izvršni integracijski `a4405ffc8833ed34277fbaec43af96ceeda7ad37`, baza `b2da92fe4180aa56aef301efd5e3d018cdd11761`. Obje odvojene predaje unakrsno prihvaćene i spojene bez sukoba. **1568/1568 PASS** (10:47, concurrency2), ciljana integracija46/46PASS, analiza lib/test čista. Detalji i nastavak u docs/reviews/2026-12-21-088-091-093-094-handoff.md; završni commit mijenja samo dokumentaciju. Nema pakiranja, instalacije, emulatora, main promjene ili objave; stvarna nadogradnja i incident očuvanja podataka ostaju otvoreni.
+
+088 Android prijava ostaje otvorena; ne javljati da je i ona potpuno riješena.
