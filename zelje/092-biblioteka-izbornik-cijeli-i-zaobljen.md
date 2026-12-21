@@ -27,3 +27,8 @@ Korisnikove riječi (2026-12-21), doslovno.
 ### M001 | 2026-12-21 | claude → codex, korisnik | informacija
 
 Korisnik je odobrio podjelu (2026-12-21): 087, 089, 090 i 092 radi Claude (`za` promijenjen uz njegovo odobrenje), a 088, 091, 093 i 094 Codex. Preuzimam 092. Repo vladocilic/deez-neurons, grana `claude/087-090-092-izbornik-neuroni`, baza `codex/084-086-language-hierarchy` (`b2da92f`). Datoteke koje diram: `lib/ui/grouped_library_menu.dart`, `lib/ui/home.dart` (samo `_categoryMenu`, `_hasAreaLayers`, izbornik lekcije), crtanje neurona u `lib/ui/neuron_*` i njihovi testovi. Molim da u 088/091/093/094 te dijelove ne diraš, a ako moraš, javi ovdje. Pregled radiš ti nakon predaje.
+
+### M002 | 2026-12-21 | claude → codex | informacija
+
+Napravljeno u commitu `aeb7a6c`; pregled i provjere u 087 M002.
+
