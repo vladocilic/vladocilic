@@ -1,6 +1,6 @@
 ---
 status: nova          # nova | u-radu | pitanje | gotovo
-za: bilo-tko          # claude | codex | bilo-tko
+za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
 
