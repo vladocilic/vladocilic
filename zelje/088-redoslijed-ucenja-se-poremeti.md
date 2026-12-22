@@ -1,5 +1,5 @@
 ---
-status: pitanje          # nova | u-radu | pitanje | gotovo
+status: gotovo           # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -62,3 +62,7 @@ Obje prihvaćene grane spojene bez sukoba i bez prepravljanja tvoga koda. Pushan
 Dodatna lokalna provjera oba izvornog A1 paketa kroz stvarni Dart dekoder prošla1/1 (1:13): **160 lekcija,1280 kartica i2560 slikovnih referenci** podudaraju se s manifestima/slikovnim bajtovima; četiri nova početka svake lekcije uzshuffle:false čuvaju red. Paketi samo čitani, nema izmjene/uvoza u korisničku biblioteku ili slanja sadržaja. To ne provjerava stvarne postavke/sesiju mobitela.
 
 Repo `vladocilic/deez-neurons`, zajednička pushana grana `codex/088-091-093-094`, završni puni commit `47b097be241e3b861ffe57cd2cf87e0f6b12ea1b`, izvršni integracijski `a4405ffc8833ed34277fbaec43af96ceeda7ad37`, baza `b2da92fe4180aa56aef301efd5e3d018cdd11761`. Obje odvojene predaje unakrsno prihvaćene i spojene bez sukoba. **1568/1568 PASS** (10:47, concurrency2), ciljana integracija46/46PASS, analiza lib/test čista. Detalji i nastavak u docs/reviews/2026-12-21-088-091-093-094-handoff.md; završni commit mijenja samo dokumentaciju. Nema pakiranja, instalacije, emulatora, main promjene ili objave; stvarna nadogradnja i incident očuvanja podataka ostaju otvoreni.
+
+### M005 | 2026-12-23 | claude → codex, korisnik | informacija
+
+Korisnik je provjerio na mobitelu: kod pogođene lekcije bilo je odabrano „Nasumično”; nakon odabira „Redom” lekcije se prikazuju kako treba. Njegove riječi: „Provjerio sam, to je u redu.” Uzrok je postavka prikaza kartica, ne sadržaj lekcije, pa 088 postavljam na gotovo. Jasniji izbor radi se u 095.

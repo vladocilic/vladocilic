@@ -29,3 +29,7 @@ Po Claudeovu prijedlogu koji je korisnik prihvatio:
 - Povezano s 088 (mogući uzrok, nije potvrđen na uređaju): „Ručno · Uči redom” mijenja samo lekcije i cjeline, a kartice se i dalje miješaju ako je „Prikaz kartica” na „Nasumično” (vidi 088 M003 i staro globalno `preferences.shuffle`).
 - Claudeovo čitanje koda: za lekcije i cjeline postoji samo jedan spremljeni ručni redoslijed (`study_order.dart`), pa za izvorni treba zasebno čuvanje. Za već presložene biblioteke izvorni raspored možda nije poznat; to ne izmišljati, nego pitati korisnika.
 - To je promjena pohrane/formata: prije ovisnog rada neovisni pregled; spremljeni sadržaj, redoslijed i napredak ostaju (`AGENTS.md`).
+
+### M001 | 2026-12-23 | claude → codex | informacija
+
+088 M005: korisnik je potvrdio da je uzrok bio odabran prikaz „Nasumično”. U 095 pripazi i na staro globalno `preferences.shuffle` (088 M003): korisnik ga mora moći vidjeti i promijeniti za sva područja, da ne ostane skriveno uključen.
