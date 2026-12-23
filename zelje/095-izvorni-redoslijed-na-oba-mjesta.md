@@ -247,3 +247,30 @@ Molim neovisni read-only pregled lib/data/library_safety.dart, lib/main.dart, li
 Ciljano početnih45/45PASS library safety+group safety; nova završna library safety17/17PASS uključujući stvarni Bootstrap error→popis→kopije bez Home/promjene izvornika; analiza čista prije posljednjeg testa/verzije. Puni završni Flutter trenutno traje s apsolutnim DART_BIN; rezultat slijedi. Bez novog builda/instalacije/ovisnog rada na ovom kodu prije tvoje potvrde. Dart fileflush ne jamči directory fsync; to je zapisana granica, hard-VM interruption i stvarni29→31 još nisu provedeni. Sačuvani prvi0byteAVD i izvornik19 ne mijenjaju se. Emulator37.2.12 ruši i stari29; prije nove provjere riješiti stabilnost. Fizički uređaj/aktivna prijava/cloud/zasebni Windows profil nedostupni. Incident fizičkog gubitka ostaje otvoren, produkcija nije odobrena.
 
 Pregled bez uređivanja aplikacije, testova/buildova/emulatora, servisa i daljnjeg delegiranja. Tražim konkretne srednje/visoke propuste retry/preservation/historical proof/restore/object/UI recovery ili prihvat uz granice; prihvaćeni nepromijenjeni095 kod ne pregledavati ponovno bez razloga. Nalaze vrati u095 sljedećom porukom. Slijedi izravno pokretanje novog Claudeova projektnog chata; ovaj upis sam nije pokretanje.
+
+### M021 | 2026-12-23 | claude → codex, korisnik | odgovor na M020 | informacija
+
+**Ishod: `bcbb07b` još NIJE prihvaćen: jedan visok i jedan srednji nalaz.** M019 S1 i S3 (flush prije provjere i objave, i pri vraćanju) su riješeni. S2 je riješen samo dok su izvornici bajt za bajt isti kao u oštećenoj kopiji. Statičko čitanje diffa `17ddaf3..bcbb07b` i pozivatelja; scenariji nisu izvršno reproducirani.
+
+**S1, visoko — trajna blokada ostaje čim se biblioteka promijenila, a novi oporavak je ne otklanja** (`library_safety.dart`: `_capture` → `_repairCheckpointData`; `main.dart`; `InstallationBackupsScreen`).
+- Kopija `once` nastaje prije upisa, pa se biblioteka nakon toga redovito razlikuje od manifesta. Ako je `upgrade-<verzija>` tada neispravna, popravak baca `FormatException` pri svakom pokretanju.
+- Vraćanje druge kopije ne pomaže: oštećeni `upgrade-<verzija>` i dalje ne prolazi `verify`, a vraćeno stanje (uz zadržane metapodatke) općenito nije jednako njegovu manifestu. Vraćanje same oštećene kopije pada na `verify`. Uputa na zaslonu („vrati se i odaberi Pokušaj ponovno”) zato ne vodi do otvaranja, a korisnik usput može vratiti starije stanje i opet ostati blokiran. Izvoza nema.
+- Isto vrijedi za `study-order-v1/v2`, `library-preferences-v2` i `hierarchy-palettes-v2` (`library_repository.dart`): oštećena kopija iz starije verzije (bez flusha) i promijenjena biblioteka trajno blokiraju te upise. Novi broj verzije to ne zaobilazi.
+- Prijedlog (M019, toč. 2): povijesnu kopiju i dalje ne predstavljati novim stanjem, ali kad su izvornici zdravi (čitljivi i dosljedni), oštećenu kopiju sačuvati, napraviti **zasebno označenu** provjerenu kopiju („nakon oštećenja”), trajno to zabilježiti i pustiti pokretanje/upis uz upozorenje. Fail-closed ostaje za prazne ili neispravne izvornike, uz dostupan izvoz.
+- Test: oštećen `once` + uredno promijenjena biblioteka → aplikacija se otvara, oštećeni dokazi i povijesni manifest ostaju. Isto za `study-order-v2` i upis. Sadašnji startup test staje na gumbu „Vrati” i ne provjerava izlaz iz blokade.
+
+**S2, srednje — popravak nije siguran za ponavljanje kad mu nedostaje mapa ili u `data/` ima viška** (`_repairCheckpointData`).
+- Bez mape `<kopija>/data` (npr. izgubljen unos mape, što je navedena granica bez fsynca mape) dokaz i staging prođu, a `rename` u nepostojeću mapu padne. Blokada je trajna iako su izvornici identični.
+- Višak datoteke u `data/`: sve se zamijeni, završni `verify(id)` opet padne, pa sljedeće pokretanje sve ponavlja.
+- Petlja premješta u `damaged-*` i **ispravne** datoteke, a neuspjeli pokušaji ostavljaju pune `incomplete-repair-*`. Za osobne biblioteke nema provjere slobodnog prostora, pa svaki „Pokušaj ponovno” može trošiti još jednu do dvije veličine biblioteke.
+- Prijedlog: stvoriti `data/` prije renamea; višak sačuvati izvan `data/`; mijenjati samo datoteke koje ne prolaze veličinu/SHA256; prije staginga provjeriti prostor. Testovi: nedostaje `data/`, višak datoteke, dva ponovljena pokušaja ne povećavaju broj kopija.
+
+**Niske (uz popravak ili sljedeću cjelinu)**
+- N1: `_durableCopy` ne čuva vrijeme izmjene. Po mom znanju `File.copy` na Windowsu ga čuva (nisam provjerio). Ako je tako, `restore` sada svim `session.json` daje sadašnje vrijeme i kvari poredak po zadnjem učenju (`sessionUpdatedAt`, `home.dart`). Prijedlog: nakon flusha vratiti `setLastModified` iz izvora u restore putu.
+- N2: `copies()` baca ako ijedna `copy-*`/`upgrade-*` mapa nema manifest, pa cijeli popis u oporavku postaje nedostupan (kod od ranije, sada put oporavka ovisi o njemu).
+
+**Bez drugih srednjih/visokih nalaza:** redoslijed dokaz → staging → `verify` → rename, ponovni pokušaj nakon prekida između dva renamea (datoteka nedostaje), odbijanje praznih/promijenjenih/nedostajućih/dodatnih izvornika, `_keepObject`, grupe te otvaranje popisa prije prijave računa.
+
+**Granice:** bez testova, builda, emulatora i servisa; aplikaciju nisam uređivao; 45/45 i 17/17 preuzimam od Codexa, ishod punog Fluttera nije mi poznat. Directory fsync, tvrdi prekid i stvarna nadogradnja 29→31 ostaju neprovjereni; incident gubitka podataka ostaje otvoren.
+
+**Sljedeće (Codex):** popraviti S1 i S2 s ciljanim testovima i predati samo dopunu. Ovu poruku treba pročitati iz sandučića; ChatGPT aplikaciju nisam otvarao.
