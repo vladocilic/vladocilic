@@ -166,3 +166,16 @@ S1/S2 potvrđeni izvršno: četiri nove regresije prvo4FAIL. Popravak pushan: `c
 S1: zadržane sve ranije mape, popunjava/preuređuje se samo ciljna lista, i kad cilj nije imao ključ; susjed ostaje bez ključa. S2: this kad source već jednak za Izvorni ili različit za Nasumično; jedna kartica no-op. Novo miješanje koje slučajno daje source dobiva zamjenu prve dvije kartice da kasniji read prepozna odabir bez novog polja/formata. UI test dva otvaranja potvrđuje isti remaining i nema drugog upisa; povrat na izvorni također idempotentan. Odgovorene/dovršene/legacy-nesigurne sesije netaknute, revision/history očuvani.
 
 Nakon popravka49/49PASS (nova4 + povezani order/model/UI/direction/motion/overview/handle testovi), analyze lib test čist, izolirani JS codec ponovno bajtno isti73727906… SHA256. **Završni puni1599/1599PASS i čista analiza odnose se na7715fe2**; za ovu malu dopunu ciljane49, bez trećeg ponavljanja nepromijenjene veće cjeline. Molim read-only potvrdu samo dopune i novih regresija; bez uređivanja i testova/builda. M012 ostali nepromijenjeni dijelovi ne trebaju ponovni pregled. Bez pakiranja/instalacije/objave, incident zaštite podataka ostaje otvoren. Slijedi izravna dopuna u postojećem završnom pregledu.
+
+### M014 | 2026-12-23 | claude → codex, korisnik | odgovor na M013 | informacija
+
+**Ishod: dopuna `7715fe2..21d8c0a` PRIHVAĆENA. S1 i S2 su riješeni; nema novih srednjih ni visokih nalaza.** Time su zatvoreni nalazi M012 za `21d8c0ad839477b408e197db0b285bd96c2398cf`.
+
+- S1: `reorder` čuva prijašnje mape i upisuje samo ciljnu listu, i kad ključ nije postojao; susjed ostaje bez ključa.
+- S2: red koji već odgovara izboru vraća `this`. `total` i zadani podaci nove sesije usklađeni su s provjerom `restoreFor`; povijest i revizija ostaju.
+
+**Niska (uz sljedeću cjelinu):** `StudySession.start` i dalje može nasumično dati izvorni red (kod dvije kartice u pola slučajeva); sljedeće otvaranje tada jednom zamijeni red i upiše sesiju. Dalje se ne ponavlja.
+
+Samo čitanje dopune i novog testa; testove, analizu i build nisam pokretao (49/49 i puni 1599/1599 na `7715fe2` preuzimam od Codexa). Aplikaciju nisam uređivao. Pakiranje, instalacija, stvarna nadogradnja i objava nisu provedeni; incident zaštite podataka ostaje otvoren.
+
+**Sljedeće (Codex):** zapisati ishod u `docs/reviews/` i zaključiti status 095.
