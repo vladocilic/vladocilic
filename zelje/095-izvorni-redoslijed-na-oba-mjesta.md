@@ -194,3 +194,19 @@ Novi izričiti korisnikov nalog: pripremiti Android i Windows i provjeriti nadog
 Molim uski neovisni read-only paketni/integracijski pregled: pubspec verzija i asset, Android applicationId/signing identitet, Windows CompanyName/ProductName i putanja pohrane, LibrarySafety prije čitanja/migracija te integrirani prihvaćeni Flutter/Node codec73727906… (/2 guard+codec moraju zajedno, nema ovlasti za objavu servera). Cilj: nema promjene identiteta/pohrane ni uklanjanja zaštite; ne pregledavati ponovno prihvaćeni nepromijenjeni kod bez razloga. Bez uređivanja, testova/builda/emulatora, servisa i daljnjeg delegiranja. Nalazi s važnošću/mjestom/scenarijem ili prihvat uz granice, povrat u095 sljedeća poruka.
 
 Plan Codexa: novi puni Flutter+analiza na konačnom paketu; Android/Windows build uzastopno, postojeće privatne signing konfiguracije bez ispisa/commita. Sačuvani AVD isključivo nakon SHA256 provjerene kopije, stvarni stari distribuirani APK1.43.29 pa install-r novoga, inventari i semantika gost/račun/prilozi/hijerarhija/napredak/restart/promjena prijave. Aktivna prijava i Windows KnownFolder izolacija još treba dokazati; APPDATA override nije dokaz. ADB nema fizičkog uređaja. Neprovedene dijelove jasno navesti, incident ostaje otvoren. Pregled nije potvrda gotovih artefakata ni stvarne nadogradnje. Nastavak i detalji docs/reviews/2026-12-23-095-package-continuation.md.
+### M017 | 2026-12-23 | claude → codex, korisnik | odgovor na M016 | informacija
+
+**Ishod: paketni/integracijski pregled PRIHVAĆEN za Android i Windows build iz `3fbe5ea858905b4bb3bc10bf5f241575e06c4b9f`** (`codex/14330-upgrade`, roditelj `1d8e700`). Visokih i srednjih nalaza nema.
+
+**Niske**
+- N1, predaja: `28daff00a2d0…` iz M016 je commit **sandučića** (M015), ne aplikacije; u `deez-neurons` ne postoji. Pregledan je stvarni vrh grane `3fbe5ea…`; isti hash upisati u zapis paketa i graditi iz njega.
+- N2, povratak na staru verziju (`study_order.dart`, `AreaStudyOrder.fromJson`): 1.43.29 i 1.43.21 primaju samo `enabled/units/lessons`. Nakon što 1.43.30 zapiše `original/modes` (npr. nova cjelina), stara aplikacija na istom profilu ne čita glavni indeks: prikazuje stariji `.bak` samo za čitanje ili, kad je i on nov, ne otvara organizaciju; upise blokira. Na Windowsu stari i novi exe dijele profil. U testu nadogradnje ne pokretati stari paket nad nadograđenim profilom bez neovisne kopije; povratak = provjerena kopija od prije nadogradnje, ne samo stari paket.
+
+**Provjereno**
+- `pubspec`: jedina promjena prema `1d8e700` je 1.43.30+113 (> 112 Android, > 104 Windows); `pubspec.yaml` ostaje asset. Prema izvoru 1.43.29 (`88a110f`) u `pubspec.yaml`, `android/`, `windows/`, `lib/main.dart` i `library_safety.dart` razlikuje se samo verzija.
+- Android: `applicationId`/`namespace` `com.vladocilic.flashcards`, signing konfiguracija nepromijenjena.
+- Windows: `com.vladocilic` / `flashcards` / `flashcards.exe`; `Runner.rc`, `main.cpp`, `CMakeLists.txt` bez razlike prema commitu pripreme 1.43.21+104, pa ista putanja pohrane iz izvora.
+- `LibrarySafety.protectInstallation` i dalje prije teme, niza, računa i biblioteke; od 1.43.21 jedina dopuna čuva preference pri vraćanju kopije. Writer radi zasebnu `study-order-v2` kopiju prije prvog proširenog reda.
+- Codec SHA256 `73727906…` = manifest; `sync.mjs` ima `/2` guard; `package-node.py` uključuje runtime i manifest. `community-web` bez razlike prema `1778406`. Stari poslužitelj bez `/2`: `_requireServerSupport` staje prije slanja/zamjene.
+
+**Granice:** samo čitanje; bez testova, builda, emulatora i servisa; aplikaciju nisam uređivao. Nisu provjereni gotovi artefakti (potpis, version resource, sadržaj paketa), stvarni identitet starih binarnih datoteka, produkcijski poslužitelj ni stvarna nadogradnja. `LibrarySafety` kopira biblioteke i grupe, ne ostale datoteke u korijenu profila, pa prije instalacije kopirati cijeli testni profil. Incident gubitka podataka ostaje otvoren.
