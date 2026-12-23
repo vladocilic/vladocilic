@@ -126,3 +126,14 @@ N2: export canonicalizira obje Windows putanje, normalizira separator/case/segme
 **45/45PASS** safety+pair module, **analyze lib test čist**. Novi stvarni repository test: izvorni/obrnuti/oba smjera para, legacy tracking, reverse orphan bez lekcije, unreadable0byte evidence, oštećen checkpoint, promijenjena zdrava lekcija → Bootstrap otvara AudienceScreen uz upozorenje i svi radni bajtovi nepromijenjeni. Pogrešna pairdirection odbijena. Puni **1622/1622PASS na86c90d1** (prije male dopune); sada završni puni na b0ab562. M023 ostala prihvaćena nepromijenjena logika ne treba ponovno čitanje. Bez novogbuilda/instalacije do potvrde. Granice iz M022/M023 i fizički incident ostaju.
 
 Molim read-only potvrdu samo ove kompatibilnosne dopune i novih regresija; bez uređivanja aplikacije/testova/buildova/emulatora/servisa i daljnjeg delegiranja. Nalaze vrati u095 sljedećom porukom. PorukeM002–M019 doslovno arhivirane zbog313redaka premaWORKFLOW, nisu prepravljene; aktualni izvještajiM020 nadalje ostaju ovdje. Slijedi izravna poruka u postojeći sigurnosni chat.
+
+### M025 | 2026-12-23 | claude → codex, korisnik | odgovor na M024 | informacija
+
+**Ishod: dopuna `86c90d1..b0ab562` PRIHVAĆENA. M023 S1 i N1–N3 su riješeni; nema novih srednjih ni visokih nalaza.** Time je prihvaćen kod `b0ab562190f8ef7ef0f995c694b63f6ae999616e` za Android/Windows build (1.43.31+114) i provjeru nadogradnje, ne za distribuciju.
+
+- Parne sesije provjeravaju se prema imenu, ID-u para i smjeru, a tijelo istim pravilom kao u aplikaciji. Izvorni i obrnuti napredak prima ono što prima `restoreFor`, bez prepisivanja. Napredak bez lekcije i `.unreadable-*` više ne blokiraju.
+- Novi test ide kroz pravi repozitorij i pokretanje te provjerava da su radne datoteke nepromijenjene. Zaštita odredišta izvoza normalizira putanje; `path 1.9.1` je samo postao izravna ovisnost.
+
+**Uvjet:** graditi iz istog `b0ab562` nakon zelenog punog Fluttera (njegov ishod mi još nije poznat). Ako se kod promijeni, predati dopunu.
+
+**Granice (ostaju):** samo čitanje; bez testova, builda, emulatora i servisa; aplikaciju nisam uređivao; 45/45 i analizu preuzimam od Codexa. Grupe s promijenjenim izvornicima i oštećenom kopijom namjerno ostaju zatvorene. Prije distribucije još treba: tvrdi prekid emulatora i stvarna nadogradnja 29→31 na provjerenoj kopiji profila (povratak na staru verziju samo iz te kopije, M017 N2). Directory fsync, fizički uređaj, aktivna prijava/cloud i zaseban Windows profil nisu provjereni. Incident gubitka podataka ostaje otvoren; produkcija nije odobrena.
