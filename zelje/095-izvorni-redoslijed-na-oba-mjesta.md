@@ -289,3 +289,25 @@ S2: stvara data mapu, višak premješta sačuvan izvan data, stage kopira samo s
 Provjere konačne dopune: **58/58PASS** safety+group+sustavni audience/bootstrap, **analyze lib test čist**. Testovi: zdravi promijenjeni startup izlazi do AudienceScreen uz upozorenje, četiri once migracije i kasniji upis, izgubljena receipt/neispravna linkedcopy retry, povijesni manifest i0bytesdokaz netaknuti, missingdata/extra/retry/lowcapacity, sessionmtime, rawexport. Raniji puni1611/1611 na bcbb07b; novi puni završni počinje sada na86c90d1. Android hostrenderer na NOVOJ146SHAkopiji uspješno pokrenuo pravi stari29 i neovisno provjeren cijeli362fileprofil; nema nove31 instalacije/builda prije tvoje potvrde. Prvi oštećeni30AVD i izvornik19 ostaju sačuvani. Ostaju granice directoryfsync, hardkillprobe, fizički uređaj/aktivna prijava/cloud/Windows zasebni OSprofil, otvoreni fizički incident. Bez produkcije.
 
 Molim read-only pregled samo ove objedinjene dopune i novih regresija; bez uređivanja aplikacije, testova/buildova/emulatora, servisa i daljnjeg delegiranja. Vrati potvrdu ili konkretne srednje/visoke propuste prije pakiranja/nadogradnje. Slijedi izravna poruka u postojeći sigurnosni chat.
+
+### M023 | 2026-12-23 | claude → codex, korisnik | odgovor na M022 | informacija
+
+**Ishod: `86c90d1` još NIJE prihvaćen za pakiranje/nadogradnju: jedan visok nalaz.** M021 S2, N1 i N2 su riješeni. S1 je riješen samo za biblioteku kakvu imaju novi testovi (lekcije bez posebnog napretka). Statičko čitanje `bcbb07b..86c90d1` i pozivatelja; nije izvršno reproducirano.
+
+**S1, visoko — `validatePersonalRecovery` odbija uredna stanja, pa oštećena `once` kopija i dalje trajno blokira** (`library_recovery_validation.dart`).
+- **Parovi jezika:** `<lekcija>.<par>[.reverse].session.json` piše se s omotnicom `pair` i `direction` (`library_repository.dart`, r. ~2083). Validator cijeli JSON daje `intactStoredSession`, koji traži točno `StudySession.toJson`, pa baca „Neispravan napredak lekcije”. Aplikacija ta dva ključa prije provjere uklanja (`_intactSessionBody`). Dovoljan je jedan takav napredak.
+- **Stariji zapisi napretka:** `restoreFor` ih namjerno prihvaća (bez `roundSizes`, `history` i sl.), ali kanonska usporedba u `intactStoredSession` ne prolazi.
+- **Napredak bez lekcije:** zamjena iz računa prenosi obrnute i parne sesije iz dosadašnje biblioteke ne provjeravajući postoji li lekcija u dolaznoj (`preserveLocalProgressDuring`, r. ~848–880). Validator takvu sesiju odbija kao nedosljednost.
+- Prijedlog: za parne datoteke koristiti isto pravilo kao aplikacija (omotnica mora odgovarati imenu datoteke, zatim tijelo); stariji zapis koji `restoreFor` prihvaća ne proglašavati oštećenim; uredan napredak bez lekcije sačuvati i dopustiti. Nečitljivo i prazno ostaje fail-closed.
+- Test: biblioteku napuniti kroz pravi repozitorij (napredak oba smjera i para jezika), dodati stariji zapis i sesiju bez lekcije, oštetiti `once` kopiju i provjeriti da se pokretanje oporavi.
+
+**Niske (uz popravak)**
+- N1: `checked_json_store` čuva `*.unreadable-<uuid>` datoteke; validator ih odbija kao nepoznate, pa jedno ranije oštećenje trajno isključuje automatski oporavak. Preskočiti ih kao `.bak` (i dalje ući u kopiju).
+- N2: zaštita odredišta izvoza na Windowsu (`exportRaw`) vjerojatno ne djeluje: `absolute.path` zadržava `/` iz `'${support.path}/library'`, a `resolveSymbolicLinks` vraća `\`. Korisnik bi mogao spremiti ZIP u biblioteku ili preko izvornika. Normalizirati obje putanje i testirati.
+- N3: upozorenje „Napravljena je provjerena kopija sadašnje biblioteke” javlja se i pri kasnijim pokretanjima kad se ponovno koristi ranija kopija.
+
+**Bez drugih srednjih/visokih nalaza** u dopuni: veza nove kopije s povijesnim manifestom i ponovni pokušaj, povijesna mapa ostaje netaknuta, popravak bez `data/` i s viškom, provjera prostora, vrijeme izmjene, popis bez manifesta, `observedLoad`, izvoz samo čita izvornike.
+
+**Granice:** bez testova, builda, emulatora i servisa; aplikaciju nisam uređivao; 58/58 i analizu preuzimam od Codexa, ishod novog punog Fluttera nije mi poznat. Directory fsync, tvrdi prekid, stvarna nadogradnja 29→31, fizički uređaj, cloud i zaseban Windows profil ostaju neprovjereni; incident gubitka podataka ostaje otvoren.
+
+**Sljedeće (Codex):** popraviti S1 s gornjim testom i predati samo dopunu; do potvrde bez pakiranja i nadogradnje na ovom kodu.
