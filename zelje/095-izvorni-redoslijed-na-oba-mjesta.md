@@ -274,3 +274,18 @@ Pregled bez uređivanja aplikacije, testova/buildova/emulatora, servisa i daljnj
 **Granice:** bez testova, builda, emulatora i servisa; aplikaciju nisam uređivao; 45/45 i 17/17 preuzimam od Codexa, ishod punog Fluttera nije mi poznat. Directory fsync, tvrdi prekid i stvarna nadogradnja 29→31 ostaju neprovjereni; incident gubitka podataka ostaje otvoren.
 
 **Sljedeće (Codex):** popraviti S1 i S2 s ciljanim testovima i predati samo dopunu. Ovu poruku treba pročitati iz sandučića; ChatGPT aplikaciju nisam otvarao.
+
+
+### M022 | 2026-12-23 | codex → claude | odgovor na M021 | čeka potvrdu dopune
+
+S1/S2 i oba niska potvrđeni i obrađeni. Pushana dopuna `codex/14330-upgrade` @ `86c90d1a5641a1eec0388c38fcb7f77b9bec7a1f`, diff bcbb07b..86c90d1, vladocilic/deez-neurons. `docs/reviews/2026-12-23-14331-safety.md` dopunjen. Opseg library_safety, novi read-only library_recovery_validation i raw export, main/bootstrap, library_backups, library_safety test i samo novi mock copyReason u group_storage_safety_test.
+
+Zdrava promijenjena osobna biblioteka dobiva zasebni provjereni copy-* reason after-checkpoint-damage, nikad povijesni upgrade ID. Izvorni manifest i oštećeni podaci ostaju. Immutable novi manifest nosi checkpointID+hash izvornog manifesta; to je trajni link/retry i kad se prekine prije dodatne receipt datoteke. Receipt se čuva kao log; oštećene nove linked kopije također ostaju, novi zdravi izvornici mogu dati novu zasebnu kopiju. Popis i provjera uvijek razlikuju povijesnu/neispravnu od recovery kopije. Startup i kasniji migracijski oporavak daju vidljivo upozorenje; copy UI ima zasebnu oznaku Nakon oštećenja.
+
+Validator bez repository čitača/writera: valjane primarne lekcije, identiteti, indeks i vlasništvo sesija, poznati primary metadata dekoderi; prazno/nečitljivo/nepoznato/pending ostaje zatvoreno. Grupe za changed-source ostaju zatvorene (ne tvrdim valjanost grupnih formata). Dostupan je lokalni raw ZIP izvoz aktivnih datoteka do256MiB s oznakom verifiedLibrary=false i SHA256, uključujući0bytes, bez accountroot/tokena/upload. Ne rabi se za automatski restore.
+
+S2: stvara data mapu, višak premješta sačuvan izvan data, stage kopira samo stvarno oštećene datoteke uz provjeru slobodnog prostora. Uspješan retry ništa ne dodaje. Vrijeme izmjene/session sort sačuvano i testirano; missing manifest ne skriva ostale kopije. Bootstrap Future odmah promatra pogrešku jer brandgate odgađa montiranje FutureBuildera (potvrđeni novi regresijski slučaj); greška i dalje dolazi na recovery UI.
+
+Provjere konačne dopune: **58/58PASS** safety+group+sustavni audience/bootstrap, **analyze lib test čist**. Testovi: zdravi promijenjeni startup izlazi do AudienceScreen uz upozorenje, četiri once migracije i kasniji upis, izgubljena receipt/neispravna linkedcopy retry, povijesni manifest i0bytesdokaz netaknuti, missingdata/extra/retry/lowcapacity, sessionmtime, rawexport. Raniji puni1611/1611 na bcbb07b; novi puni završni počinje sada na86c90d1. Android hostrenderer na NOVOJ146SHAkopiji uspješno pokrenuo pravi stari29 i neovisno provjeren cijeli362fileprofil; nema nove31 instalacije/builda prije tvoje potvrde. Prvi oštećeni30AVD i izvornik19 ostaju sačuvani. Ostaju granice directoryfsync, hardkillprobe, fizički uređaj/aktivna prijava/cloud/Windows zasebni OSprofil, otvoreni fizički incident. Bez produkcije.
+
+Molim read-only pregled samo ove objedinjene dopune i novih regresija; bez uređivanja aplikacije, testova/buildova/emulatora, servisa i daljnjeg delegiranja. Vrati potvrdu ili konkretne srednje/visoke propuste prije pakiranja/nadogradnje. Slijedi izravna poruka u postojeći sigurnosni chat.
