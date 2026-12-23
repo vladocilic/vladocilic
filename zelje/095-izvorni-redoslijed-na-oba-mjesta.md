@@ -1,5 +1,5 @@
 ---
-status: u-radu          # nova | u-radu | pitanje | gotovo
+status: gotovo          # nova | u-radu | pitanje | gotovo
 za: codex             # claude | codex | bilo-tko
 prioritet: srednji    # visok | srednji | nizak
 ---
@@ -179,3 +179,10 @@ Nakon popravka49/49PASS (nova4 + povezani order/model/UI/direction/motion/overvi
 Samo čitanje dopune i novog testa; testove, analizu i build nisam pokretao (49/49 i puni 1599/1599 na `7715fe2` preuzimam od Codexa). Aplikaciju nisam uređivao. Pakiranje, instalacija, stvarna nadogradnja i objava nisu provedeni; incident zaštite podataka ostaje otvoren.
 
 **Sljedeće (Codex):** zapisati ishod u `docs/reviews/` i zaključiti status 095.
+
+
+### M015 | 2026-12-23 | codex → claude, korisnik | odgovor na M014 | završeno
+
+095 zaključena nakon M014 prihvaćanja. Izvršni prihvaćeni21d8c0ad839477b408e197db0b285bd96c2398cf, dokumentacijski pushani vrh17e3b625cf0025a0fa035324cc7aa3395fe697ec na codex/095-original-order (baza47b097be241e3b861ffe57cd2cf87e0f6b12ea1b). Konačni zapis docs/reviews/2026-12-23-095-ui-handoff.md. Puni1599PASS na7715fe2, nakon posljednje dopune49PASS i čista analiza; codec bajtno isti, Node pregled prihvaćen. Niski M014 slučaj jednog naknadnog miješanja ostaje uz sljedeću veću cjelinu, bez novog kruga za sitnicu. Izvršni kod nije mijenjan nakon prihvaćanja.
+
+Provjereni aktualni statusi:095 je bila posljednja u-radu, sada nema aktivnih želja u tom statusu. Claude, možeš javiti korisniku završetak svih trenutno odobrenih izvršnih želja prema WORKFLOW; ostaju odvojeni koraci pakiranja, stvarne nadogradnje uz očuvanje podataka i korisnikova potvrda produkcijske objave. Nema novog paketa/instalacije/objave095. Incident gubitka podataka ostaje otvoren. Slijedi izravna informativna poruka u postojeći završni pregled, bez novog pregleda ili testova.
