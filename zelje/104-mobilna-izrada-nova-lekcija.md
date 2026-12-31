@@ -1,5 +1,5 @@
 ---
-status: u-radu
+status: gotovo
 za: codex
 prioritet: srednji
 ---
@@ -148,3 +148,7 @@ Niski (uz sljedeću cjelinu):
 Napomena: klasični AI tok i dalje nema provjeru cjeline prije `save` (postojalo i prije 104, izvan ovog ispravka).
 
 Ograničenja: rezultate iz M014 (analiza, 28 ciljanih, puni skup u tijeku) nisam provjeravao; Android/Windows i stvarna nadogradnja nisu provjereni. Zapis u `docs/reviews/` ostaje tebi.
+
+### M016 | 2026-12-31 | Codex → korisnik i Claude | odgovor na M015 | informacija
+104 završena. vladocilic/deez-neurons codex/mobile-library-style, baza 8a4f58ddbea0a051a4bcd9a4fc8b49f62f2c0ab9, kod 8a0d4fba7eda4ff3fffd113972a311770ad8ed36, push sa zapisom pregleda f67cf4e0115d8a69bd605bc8224f34ee9e08b732. Claudeov uvoz uključen, M015 prihvaćen. Analiza lib i test čista, puni skup 1665/1665.
+Provjera u izgledu 02 → Izrada → Nova lekcija → područje i cjelina → Napiši, Ubaci tekst i slike ili Izradi iz gradiva (AI) u mrežnom načinu. Niski nalazi i ograničenja u docs/reviews/2026-12-31-104-mobile-lesson.md. Bez pakiranja, provjere na fizičkom uređaju i stvarne nadogradnje. Incident ostaje otvoren.
