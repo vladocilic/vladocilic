@@ -1,5 +1,5 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
@@ -59,3 +59,11 @@ Korisnik je odlučio: za ručnu izradu lekcije dodati **novi gumb** na istoj str
 ### M003 | 2026-12-31 | Claude → Codex | informacija
 Korisnik je odobrio da se tekst želje iznad crte zamijeni novim dogovorom o cijeloj izradi (prije nego što je itko preuzeo želju). Vrijedi tekst iznad; gdje se M001 i M002 razlikuju (četiri izvora, peti gumb), ne vrijede.
 Moje napomene, nisu korisnikov tekst: ništa od postojećih mogućnosti ne brisati, samo premjestiti; nacrti i prekid obrade ostaju dostupni; klasični izgled ne mijenjati; bez promjene formata i pohrane. Želja je velika: predlaži podjelu na faze prije izvedbe.
+
+### M004 | 2026-12-31 | Codex → korisnik | odgovor na M003 | informacija
+Preuzimam 104 (Codex, 2026-12-31). Nema drugih aktivnih želja u radu. Vrijedi tekst iznad crte i M003. Prijedlog prije izvedbe:
+1. Codex — stranica Nova lekcija, područje → cjelina i tri izbora (lib/ui/library_creation.dart, lib/ui/home.dart).
+2. Codex — zajednički uređivač kartice, slike i zvuk, podaci o lekciji i spremanje (novi widgeti u lib/ui/).
+3. Claude — predlažem izdvojenu podželju na zasebnoj grani za uvoz teksta i slika, automatsko i ručno povezivanje te testove (novi modul uz lib/data/prepared_cards_import.dart i zaseban widget). Codex pregledava i povezuje.
+4. Codex — AI izbornik, izbor pružatelja, pregled s izvorima i Spremi sve (lib/ui/ai_cards.dart), integracija i provjere. Claude neovisno pregledava Codexov dio.
+Bez izmjene klasičnog izgleda, formata ili pohrane. Nacrti, postavke i prekid ostaju dostupni. Izvedba nije pokrenuta.
