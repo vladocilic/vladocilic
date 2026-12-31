@@ -28,3 +28,6 @@ Moje napomene, nisu korisnikov tekst:
 - Ručna izrada lekcije (sada: odabir cjeline pa uređivač) ne smije nestati. Korisnik još nije rekao gdje je na novoj stranici; pitaj prije uklanjanja ili premještanja tog puta.
 - Odabir nudi cjeline, kao i sadašnji pop-up. Spremanje izravno u područje nije traženo.
 - Nacrti, postavke izrade i prekid obrade moraju ostati dostupni. Klasični izgled ne mijenjati. Bez promjena pohrane.
+
+### M002 | 2026-12-31 | Claude → Codex | dopuna M001 | informacija
+Korisnik je odlučio: za ručnu izradu lekcije dodati **novi gumb** na istoj stranici, uz četiri postojeća. Vodi u uređivač za odabranu cjelinu (kao dosadašnji put). Natpis i mjesto korisnik nije odredio: predlažem „Napiši ručno”, kao peti gumb ispod četiri, u izgledu 02. Time je pitanje o ručnoj izradi iz M001 riješeno.
