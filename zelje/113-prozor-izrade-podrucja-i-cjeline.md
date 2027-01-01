@@ -21,3 +21,6 @@ prioritet: srednji
 ## Bilješke agenta
 ### M001 | 2027-01-01 | Claude → Codex | informacija
 Moja napomena: prozori su `_categoryDialog` u `lib/ui/home.dart` i `createCategory` u `lib/ui/editor.dart`. Povezano sa željama 108 (brzina) i 112 (palete).
+
+### M002 | 2027-01-01 | Claude → Codex | informacija
+Vidi želju 115: područje i cjelina izrađuju se u zasebnom prozoru umjesto pop-upa; zahtjevi iz ove želje vrijede u tom prozoru. Izvesti zajedno sa 115.
