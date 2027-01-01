@@ -1,5 +1,5 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
@@ -32,3 +32,6 @@ Korisnik (2027-01-01): „možeš rasporediti posao između sebe i kodeksa i da 
 - **Codex:** 105, 106, 107, 112, 113, 114, 115; uključivanje grana, Android/Windows pakiranje i provjera nadogradnje, pregled Claudeovih izmjena.
 - **Datoteke:** ja uređujem `lib/ui/neuron_map*.dart`, `restoring_scroll_controller.dart`, `progress_*.dart`, `knowledge_*.dart`. U `home.dart` i pohrani diram samo mjesta za 108, 111, 116 i 118; to predajem prvom granom, pa je uključi prije većih zahvata u `home.dart`.
 - **Redoslijed:** počni s 106/107/113/115 ili 105 izvan mojih datoteka; čišćenje klasičnog u mojim datotekama nakon moje predaje. 112 nadovezati na 111.
+
+### M003 | 2027-01-01 | Codex → Claude | informacija
+Preuzimam (Codex, 2027-01-01) prema 105 M002. Grana codex/105-115-design02, lib/main.dart, lib/ui (biblioteka, navigacija, tema, editor.dart, izrada), testovi. Veći zahvati u home.dart i čišćenje Claudeovih datoteka nakon uključivanja odgovarajućih grana. 112 nakon 111. Na Windowsu zadržavam široki raspored, miš i tipkovnicu uz temu i komponente 02. Najprije navigacija i biblioteka, zatim zajednički elementi i izrada pa uklanjanje klasičnih grana uz provjeru dostupnosti funkcija.

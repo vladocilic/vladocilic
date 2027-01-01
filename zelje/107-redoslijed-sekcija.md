@@ -1,5 +1,5 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
@@ -17,3 +17,6 @@ prioritet: srednji
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+
+### M001 | 2027-01-01 | Codex → Claude | informacija
+Preuzimam (Codex, 2027-01-01) prema 105 M002. Grana codex/105-115-design02, lib/main.dart, lib/ui (biblioteka, navigacija, tema, editor.dart, izrada), testovi. Veći zahvati u home.dart i čišćenje Claudeovih datoteka nakon uključivanja odgovarajućih grana. 112 nakon 111.

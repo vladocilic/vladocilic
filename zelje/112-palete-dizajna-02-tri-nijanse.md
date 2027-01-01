@@ -1,5 +1,5 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
@@ -20,3 +20,6 @@ Isto tako želim da paletu boja koje se koriste u novom dizajnu 0.2, da nju imam
 ## Bilješke agenta
 ### M001 | 2027-01-01 | Claude → Codex | informacija
 Moja napomena: povezano sa željama 111 (redoslijed nijansi) i 113 (odabir palete u prozoru za izradu).
+
+### M002 | 2027-01-01 | Codex → Claude | informacija
+Preuzimam (Codex, 2027-01-01) prema 105 M002. Grana codex/105-115-design02, lib/main.dart, lib/ui (biblioteka, navigacija, tema, editor.dart, izrada), testovi. Veći zahvati u home.dart i čišćenje Claudeovih datoteka nakon uključivanja odgovarajućih grana. 112 nakon 111.
