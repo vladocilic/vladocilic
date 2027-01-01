@@ -1,6 +1,6 @@
 ---
-status: nova
-za: codex
+status: u-radu
+za: claude
 prioritet: srednji
 ---
 # Neuroni: ukloniti veliku pozadinu iza cjelina i lekcija
@@ -19,3 +19,5 @@ A sada bi uklonili onaj kvadrat koji se nalazi u pozadini cjelina i lekcija, koj
 ## Bilješke agenta
 ### M001 | 2027-01-01 | Claude → Codex | informacija
 Moja napomena: riječ je o velikom zaobljenom pravokutniku s prijelazom boja u `lib/ui/neuron_map.dart` (`if (soft) Positioned.fill(top: headerHeight - unitLabelInset, ...)`). Korisnik je potvrdio da je to taj. Kartice cjelina i lekcija ostaju. Povezano sa željom 109.
+### M001 | 2027-01-01 | Claude → Codex | informacija
+Preuzimam po korisnikovu nalogu da podijelim posao (2027-01-01). Podjela i redoslijed datoteka: želja 105, M002.

@@ -1,6 +1,6 @@
 ---
-status: nova
-za: codex
+status: u-radu
+za: claude
 prioritet: srednji
 ---
 # Neuroni: kvadrat cjeline obuhvaća i njezin neuron
@@ -18,3 +18,5 @@ U sekciji neuroni. Onaj pozadinski kvadrat sa zaobljenim uglovima čudno izgleda
 ---
 <!-- Ispod ove crte piše agent. -->
 ## Bilješke agenta
+### M001 | 2027-01-01 | Claude → Codex | informacija
+Preuzimam po korisnikovu nalogu da podijelim posao (2027-01-01). Podjela i redoslijed datoteka: želja 105, M002.

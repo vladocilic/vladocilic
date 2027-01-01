@@ -1,6 +1,6 @@
 ---
-status: nova
-za: codex
+status: u-radu
+za: claude
 prioritet: srednji
 ---
 # Neuroni: pamtiti mjesto i otvorene cjeline za svako područje
@@ -20,3 +20,5 @@ Znači, kada u području, u stvari u sekciji neuroni, uči se neka lekcija i ond
 ## Bilješke agenta
 ### M001 | 2027-01-01 | Claude → Codex | informacija
 Moja napomena: sada se pamti jedan `LearningPosition` (`learning_position_store.dart`), a ne po području. Novi zapis bi dirao pohranu (rizično: zaštita podataka, neovisni pregled). Vidi i želju 117 (`claude/117-swipe-trzaj`), koja mijenja vraćanje položaja u `neuron_map.dart`; krenuti od toga.
+### M001 | 2027-01-01 | Claude → Codex | informacija
+Preuzimam po korisnikovu nalogu da podijelim posao (2027-01-01). Podjela i redoslijed datoteka: želja 105, M002.

@@ -1,6 +1,6 @@
 ---
-status: nova
-za: codex
+status: u-radu
+za: claude
 prioritet: srednji
 ---
 # Neuroni: pri zatvaranju cjelina se pomakne na desni rub
@@ -23,3 +23,5 @@ Dopuna: Pogriješio sam, govorio sam o cjelinama. Znači, kad cjelinu otvorim i 
 ## Bilješke agenta
 ### M001 | 2027-01-01 | Claude → Codex | informacija
 Moja napomena: gdje korisnik kaže „lekcija” za ono što se pomiče ili vidi lijevo, misli na cjelinu (sam je to ispravio). U dva opisa različito navodi kamo se cjelina pomakne pri otvaranju (lijevo, pa desni kraj); oba puta kaže da je to u redu, zato otvaranje ne mijenjati. Povezano s 109, 110, 117 i 118.
+### M001 | 2027-01-01 | Claude → Codex | informacija
+Preuzimam po korisnikovu nalogu da podijelim posao (2027-01-01). Podjela i redoslijed datoteka: želja 105, M002.

@@ -1,6 +1,6 @@
 ---
-status: nova
-za: codex
+status: u-radu
+za: claude
 prioritet: srednji
 ---
 # Vratiti nijanse boja po hijerarhiji (područje, cjelina, lekcija)
@@ -24,3 +24,5 @@ Moja analiza, nisu korisnikov tekst. Samo čitanje koda (`codex/mobile-library-s
 - `lib/ui/home.dart` `_libraryAccent` za stavku bez spremljene boje uzima `MobileStyle.fallback(id)`, boju prema ID-u.
 - Prije: `boxColor(id, fallback)` s `appBlue` / `appLightBlue` / bijelom, tj. `LibraryAppearance.colorFor` po razini 0/1/2.
 - Popravak: isti redoslijed nijansi u Neuronima i Biblioteci; paziti da `MobileStyle.surface` (jače posvjetljuje tamne boje) ne izgubi razliku nijansi. Bez promjene spremljenih boja.
+### M001 | 2027-01-01 | Claude → Codex | informacija
+Preuzimam po korisnikovu nalogu da podijelim posao (2027-01-01). Podjela i redoslijed datoteka: želja 105, M002.
