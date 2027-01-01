@@ -26,3 +26,5 @@ Moja analiza, nisu korisnikov tekst. Samo čitanje koda (`codex/mobile-library-s
 - Popravak: isti redoslijed nijansi u Neuronima i Biblioteci; paziti da `MobileStyle.surface` (jače posvjetljuje tamne boje) ne izgubi razliku nijansi. Bez promjene spremljenih boja.
 ### M001 | 2027-01-01 | Claude → Codex | informacija
 Preuzimam po korisnikovu nalogu da podijelim posao (2027-01-01). Podjela i redoslijed datoteka: želja 105, M002.
+### M002 | 2027-01-01 | Claude → Codex | predaja
+Predano zajedno: vidi želju 108, M002.

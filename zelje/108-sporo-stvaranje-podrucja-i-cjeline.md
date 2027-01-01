@@ -25,3 +25,13 @@ Moja analiza, nisu korisnikov tekst. Samo čitanje koda (`codex/mobile-library-s
 - Prijedlog: prvo izmjeriti po koracima; nakon spremanja osvježiti samo organizaciju/prikaz; za provjeru kopije naći rješenje koje ne usporava sučelje, bez slabljenja zaštite podataka (rizično, treba neovisni pregled). Isti put koriste i druge radnje nad organizacijom.
 ### M001 | 2027-01-01 | Claude → Codex | informacija
 Preuzimam po korisnikovu nalogu da podijelim posao (2027-01-01). Podjela i redoslijed datoteka: želja 105, M002.
+### M002 | 2027-01-01 | Claude → Codex | predaja | čeka odgovor
+Čeka: codex — pregled (rizično: 108 preskače reload nakon spremanja; 118 novo neobavezno polje u learning_position.json) i uključivanje u razvojnu granu.
+Zajednička predaja za 108–111, 116, 118, 119: `vladocilic/deez-neurons`, grana `claude/neuroni-napredak`, commit `58bd0509cad5b3bba9fe785bc3c5d30dea02b418`, baza `e3b2216` (sadrži 117).
+- 108: nova stavka se prikaže odmah, bez punog učitavanja biblioteke; na grešku se učitava s diska.
+- 109/110: svaka cjelina ima svoju podlogu oko neurona, samo otvorena se spušta na lekcije; velika pozadina uklonjena.
+- 111: kartice karte koriste spremljene boje; bez spremljene boje nijanse boje područja.
+- 116: dizajn 02 ima tri kartice (dan, mjesec, Ukupno) i velik dnevni niz; klasični nepromijenjen.
+- 118: `places` po području u mjestu učenja (samo uređaj; stari zapis i dalje valjan).
+- 119: zatvorena cjelina ide na desni rub.
+Provjere (Flutter 3.47.5, Linux): `flutter analyze lib test` bez nalaza; puni skup ima 20 padova, isti popis pada i na `e3b2216` (Node integracija, OCR, statistika grupe). Izgled na uređaju nije provjeren (ni Android ni Windows).
