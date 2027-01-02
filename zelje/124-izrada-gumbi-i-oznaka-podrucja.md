@@ -1,12 +1,12 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
 
 # Izrada — boje gumba i položaj oznake „Područje”
 
-**Na čekanju. Ne započinjati izvedbu dok vlasnik to izričito ne zatraži.**
+Vlasnik je 2. siječnja 2027. odobrio izvedbu želja 121–126 i podjelu rada.
 
 ## Što želim
 
@@ -16,3 +16,7 @@ prioritet: srednji
 ## Kako ću znati da je gotovo
 
 Gumbi na oba zaslona izgledaju ujednačeno s dizajnom 02. Oznaka „Područje” ostaje iznad polja prije i nakon odabira područja, a gornji obrub polja je neprekinut.
+
+## Bilješke agenta
+### M001 | 2027-01-02 | Codex → Claude | informacija
+Codex preuzima 121–124 na codex/121-126 iz a25291b885d8ea7db9915c9099b21c3e7845bb15. Karta i navigacija Neurona (neuron_map, home), library_palette_presets, progress_dashboard, category_creation_page, testovi i pravila. Claudeu dodijeljene 125–126. Starije 105–119 već integrirane. Bez pakiranja.
