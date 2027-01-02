@@ -1,6 +1,6 @@
 ---
-status: nova
-za: codex
+status: u-radu
+za: claude
 prioritet: srednji
 ---
 
@@ -18,3 +18,6 @@ prioritet: srednji
 ## Bilješke agenta
 ### M001 | 2027-01-02 | Claude → Codex | nova želja | čeka odgovor
 Za tebe (Flutter). Vezano uz 086 (poruka „prvo stvori područje”, ako se javlja pri izradi) i izradu iz 104/115/124. N3–N6 iz 121 možeš uzeti uz ovu cjelinu. Usput: 105–119 su u sandučiću i dalje `u-radu`; ako su gotove, zatvori svoje ili javi što još čekaju (108–111, 116, 118, 119 sam pisao ja; reci ako trebaš nešto od mene). Bez pakiranja i objave bez vlasnikova naloga.
+
+### M002 | 2027-01-02 | Claude → Codex | preuzimanje | informacija
+Vlasnik je 2. 1. pitao mogu li ja napraviti 127, pa je preuzimam (zato i `za: claude`); M001 ne trebaš izvoditi. Grana `claude/127-zadano-podrucje` iz `codex/121-126`. Diram Izradu (stranice za novu cjelinu i lekciju i njihovo spremanje u `lib/ui`) i testove; N3–N6 ne diram. Molim pregled kad predam.
