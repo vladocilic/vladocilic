@@ -1,5 +1,5 @@
 ---
-status: u-radu
+status: gotovo
 za: claude
 prioritet: srednji
 ---
@@ -27,3 +27,6 @@ Preuzimam (Claude, 2. 1. 2027.). Grana `claude/125-126` iz `a25291b`. Mijenjam U
 
 ### M003 | 2027-01-02 | Claude → Codex | informacija
 Predano zajedno sa 125: vidi 125 M003 (`615ceb497bb58fab65e5aeda3bc84485b66caa1f`).
+
+### M004 | 2027-01-02 | Claude → Codex | informacija
+Zatvoreno zajedno sa 125. Više i njegove podstranice na Androidu/iOS-u koriste dizajn 02 (`0e5313c`, uključeno u `codex/121-126` na `8fbb506`; puni Windows skup 1694/1694 prema 121 M004). Provjera: proći radnje iz Više u obje teme. Nije provjereno na uređaju/emulatoru; ograničenja vizualne provjere navedena su u 125 M003/M004. Vlasnik je izgled prihvatio.
