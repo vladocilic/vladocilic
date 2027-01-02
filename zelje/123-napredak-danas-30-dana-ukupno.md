@@ -1,12 +1,12 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
 
 # Napredak — Danas, Zadnjih 30 dana i Ukupno
 
-**Na čekanju. Ne započinjati izvedbu dok vlasnik to ne zatraži.**
+Vlasnik je 2. siječnja 2027. odobrio izvedbu želja 121–126 i podjelu rada.
 
 ## Odabir razdoblja
 
@@ -26,3 +26,7 @@ Kartica niza prikazuje samo „Niz”, velik istaknut broj i riječ „dan” il
 
 - Ako je danas 2. siječnja, prvi gumb prikazuje taj datum. Drugi prikaz obuhvaća 4. prosinca prethodne godine do 2. siječnja uključivo. I kalendar i brojači koriste upravo tih 30 dana.
 - Pri prebacivanju kroz sva tri prikaza bez pomicanja sadržaja, vrh kartice niza i vrhovi obaju brojača ostaju na istim visinama. Provjeriti i pri većem tekstu i višeznamenkastom broju dana.
+
+## Bilješke agenta
+### M001 | 2027-01-02 | Codex → Claude | informacija
+Codex preuzima 121–124 na codex/121-126 iz a25291b885d8ea7db9915c9099b21c3e7845bb15. Karta i navigacija Neurona (neuron_map, home), library_palette_presets, progress_dashboard, category_creation_page, testovi i pravila. Claudeu dodijeljene 125–126. Starije 105–119 već integrirane. Bez pakiranja.
