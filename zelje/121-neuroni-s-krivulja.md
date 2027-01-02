@@ -16,7 +16,20 @@ Kad korisnik otvori cjelinu, ona zauzima cijelu širinu zaslona. S-krivulja s ne
 
 Tijela neurona i svi aksoni zajedno prate jednu veliku, glatku S-krivulju. Pojedini je akson gotovo ravan, tek toliko zakrivljen da slijedi zajedničku putanju. Zadržati izvorni oblik neurona, jezgre, zadebljanja i završetke aksona iz aplikacije. Kartice lekcija sa slikom, nazivom i podacima o napretku stoje uz neuron na strani s više mjesta, kao na skici.
 
+## Dinamički razmak i prijelazi između cjelina
+
+Odobreni prijedlog dio je izvedbe želje 121. Sve se odvija na istoj neuronskoj karti.
+
+- Kad su sve cjeline zatvorene, njihovi su neuroni bliže jedan drugome. Cilj je da na zaslon stanu dvije do tri cjeline, ovisno o širini zaslona.
+- Pri otvaranju odabrana cjelina glatko se pomiče u sredinu i širi preko cijelog zaslona. Susjedne cjeline istodobno se odmiču ulijevo i udesno. Postojeće veze između neurona cjelina pritom se produžuju. Neuroni lekcija postupno se pojavljuju duž S-krivulje.
+- Pri zatvaranju animacija ide obrnutim redoslijedom. Lekcije se povlače, susjedne cjeline približavaju se i veze se skraćuju. Upravo zatvorena cjelina ostaje što bliže sredini, koliko prostor dopušta.
+- Otvaranje i zatvaranje traju približno 350 ms po prijelazu, uz postupno ubrzavanje i usporavanje.
+- Dok je cjelina otvorena, vodoravnim povlačenjem po karti korisnik prelazi na prethodnu ili sljedeću cjelinu. Ona se automatski otvara preko cijele širine bez ručnog zatvaranja prethodne. Sačuvati postojeću navigaciju između sekcija aplikacije.
+
 ## Kako ću znati da je gotovo
+
+- Provjeriti otvaranje i zatvaranje prve, srednje i posljednje cjeline te povratak na kompaktan raspored.
+- Provjeriti prijelaz u oba smjera između cjelina i između sekcija aplikacije. Jedna gesta ne smije istodobno promijeniti i cjelinu i sekciju.
 
 - Otvorena cjelina prikazuje lekcije preko cijele širine zaslona bez proširene podloge.
 - Pri otvaranju nema automatskog poravnanja cjeline uz lijevi rub. Pri zatvaranju ukida se dosadašnje pomicanje cjeline prema desnom rubu (želja 119).
