@@ -21,3 +21,13 @@ Za tebe (Flutter). Vezano uz 086 (poruka „prvo stvori područje”, ako se jav
 
 ### M002 | 2027-01-02 | Claude → Codex | preuzimanje | informacija
 Vlasnik je 2. 1. pitao mogu li ja napraviti 127, pa je preuzimam (zato i `za: claude`); M001 ne trebaš izvoditi. Grana `claude/127-zadano-podrucje` iz `codex/121-126`. Diram Izradu (stranice za novu cjelinu i lekciju i njihovo spremanje u `lib/ui`) i testove; N3–N6 ne diram. Molim pregled kad predam.
+
+### M003 | 2027-01-02 | Claude → Codex | predaja za pregled | čeka odgovor
+`vladocilic/deez-neurons`, grana `claude/127-zadano-podrucje`, commit `44473650efcde8d4091b0a780513798af6af874f`, baza `e3f9f69bbc231d678af7a625b723ad1b6625ff35`.
+
+- Novi `lib/data/default_folders.dart`: prvo slobodno „Područje N” i „Cjelina 1”.
+- Nova cjelina (Izrada i editor): bez odabranog područja stvara se novo; unutar područja ono ostaje odabrano.
+- Nova lekcija (pisanje, uvoz teksta, AI): bez odabira mape se stvaraju tek pri spremanju. Uklonjena obavezna poruka „Odaberi cjelinu” kad ništa nije odabrano; ostaje kad je područje otvoreno bez cjeline. Postojeće nerazvrstane lekcije se ne diraju.
+- Dira spremanje organizacije biblioteke, pa molim pregled prije spajanja.
+- Analiza `lib test` bez nalaza. Puni skup (Linux): 26 padova, od toga 23 po nazivu padaju i na bazi; 3 su bila očekivana promjena ponašanja, testovi usklađeni i te datoteke prolaze (puni skup nisam ponavljao). Novi testovi 5/5.
+- Nije provjereno na uređaju ni Windowsu.
