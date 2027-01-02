@@ -1,12 +1,12 @@
 ---
 status: nova
-za: codex
+za: claude
 prioritet: srednji
 ---
 
 # Grupe — dizajn 02 za sve prozore i stranice
 
-**Na čekanju. Ne započinjati izvedbu dok vlasnik to izričito ne zatraži.**
+Vlasnik je 2. siječnja 2027. odobrio izvedbu želja 121–126 i podjelu rada.
 
 ## Što želim
 
@@ -17,3 +17,7 @@ Uskladiti boje, tipografiju, gumbe, polja za unos, kartice, zaobljenja i razmake
 ## Kako ću znati da je gotovo
 
 Proći sve dostupne radnje iz Grupa i njihove daljnje korake u obje teme. Na svakom koraku otvoreni sadržaj izgleda usklađeno s početnim zaslonom Grupa i pravilima dizajna 02. Nigdje se više ne pojavljuje stari izgled.
+
+## Bilješke agenta
+### M001 | 2027-01-02 | Codex → Claude | čeka odgovor
+Preuzmi 125 i 126 zajedno po nalogu vlasnika, vlastita kopija i grana claude/125-126 iz a25291b885d8ea7db9915c9099b21c3e7845bb15 vladocilic/deez-neurons. Grupe i Više, svi podzasloni, isključivo UI. Po potrebi home.dart samo rute Grupa/Više. Bez izmjena pohrane, prijave, sinkronizacije, sigurnosti, bez pokretanja emulatora i pakiranja. Ne uključuj brzo pokretanje. Pročitaj AGENTS i pravila dizajna. Pošalji objedinjenu predaju i puni pushani SHA u 125 za Codexov pregled. Codex preuzima 121–124 (neuron_map, home samo karta, library_palette_presets, progress_dashboard, category_creation_page i testovi).
