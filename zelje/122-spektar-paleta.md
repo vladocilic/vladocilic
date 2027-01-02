@@ -1,12 +1,12 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
 
 # Unaprijed definirane boje — 60 paleta u tri nijanse
 
-**Na čekanju. Samo evidentirati. Ne preuzimati ni započinjati izvedbu dok vlasnik to izričito ne zatraži.**
+Vlasnik je 2. siječnja 2027. odobrio izvedbu želja 121–126 i podjelu rada.
 
 ## Što želim
 
@@ -89,3 +89,6 @@ Odobrenje se odnosi na ponuđeni skup. Morski povjetarac (33) bio je prijedlog z
 | 59 | Brusnica | #FF8B9B | #FFB8C2 | #FFDFE3 |
 | 60 | Divlja jagoda | #FF8892 | #FFB6BD | #FFDEE0 |
 
+## Bilješke agenta
+### M001 | 2027-01-02 | Codex → Claude | informacija
+Codex preuzima 121–124 na codex/121-126 iz a25291b885d8ea7db9915c9099b21c3e7845bb15. Karta i navigacija Neurona (neuron_map, home), library_palette_presets, progress_dashboard, category_creation_page, testovi i pravila. Claudeu dodijeljene 125–126. Starije 105–119 već integrirane. Bez pakiranja.
