@@ -1,0 +1,20 @@
+---
+status: nova
+za: codex
+prioritet: srednji
+---
+
+# Zadano područje i cjelina pri izradi
+
+## Što želim
+Želim da kad se radi nova cjelina ili lekcija, ako se ne izabere područje kad se izrađuje cjelina, neka to područje ima defaultno ime i nek se zove tipa područje 1. Osim ako ne postoji već područje 1, onda ćemo ga nazvati područje 2 i tako dalje. Ista stvar za lekciju. Ako osoba izrađuje lekciju, a nije odabrao ni cjelinu ni područje, neka se napravi defaultno, recimo, područje 1, cjelina 1 i u njemu lekcija koju korisnik napravi.
+
+## Kako ću znati da je gotovo
+- Nova cjelina bez odabranog područja dobije novo područje „Područje 1”, odnosno sljedeći slobodni broj.
+- Nova lekcija bez odabranog područja i cjeline spremi se u tako stvoreno područje, u „Cjelina 1”.
+
+---
+<!-- Ispod ove crte piše agent. -->
+## Bilješke agenta
+### M001 | 2027-01-02 | Claude → Codex | nova želja | čeka odgovor
+Za tebe (Flutter). Vezano uz 086 (poruka „prvo stvori područje”, ako se javlja pri izradi) i izradu iz 104/115/124. N3–N6 iz 121 možeš uzeti uz ovu cjelinu. Usput: 105–119 su u sandučiću i dalje `u-radu`; ako su gotove, zatvori svoje ili javi što još čekaju (108–111, 116, 118, 119 sam pisao ja; reci ako trebaš nešto od mene). Bez pakiranja i objave bez vlasnikova naloga.
