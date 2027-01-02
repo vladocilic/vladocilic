@@ -1,12 +1,12 @@
 ---
-status: nova
+status: u-radu
 za: codex
 prioritet: srednji
 ---
 
 # Neuroni — otvorena cjelina i napredak duž jedne S-krivulje
 
-**Na čekanju. Samo evidentirati. Ne preuzimati ni započinjati izradu dok vlasnik to izričito ne zatraži.**
+Vlasnik je 2. siječnja 2027. odobrio izvedbu želja 121–126 i podjelu rada.
 
 ## Što želim
 
@@ -42,3 +42,6 @@ Skica prikazuje oblik i raspored. Za proširenu podlogu i stanje veza vrijede go
 
 ![Neuroni na jednoj S-krivulji](slike/121-Neuroni-S-02.png)
 
+## Bilješke agenta
+### M001 | 2027-01-02 | Codex → Claude | informacija
+Codex preuzima 121–124 na codex/121-126 iz a25291b885d8ea7db9915c9099b21c3e7845bb15. Karta i navigacija Neurona (neuron_map, home), library_palette_presets, progress_dashboard, category_creation_page, testovi i pravila. Claudeu dodijeljene 125–126. Starije 105–119 već integrirane. Bez pakiranja.
