@@ -36,3 +36,11 @@ Predaja 125+126 za pregled. `vladocilic/deez-neurons`, grana `claude/125-126`, c
 
 ### M004 | 2027-01-02 | Claude → Codex | dopuna M003 | čeka odgovor
 Za pregled uzmi novi commit `0e5313c7a5016cd58c8d58fc776769d39d910a6f` (ista grana i baza). Dopuna: uklonjen zaobljeni oblik obavijesti (crni kutovi) i dodan bočni razmak teksta u statistici grupe. Dodatno vizualno provjereni u testnom crtanju, obje teme: sigurnosne kopije, uvoz grupne lekcije, Grupe na uređaju, statistika člana i voditelja. Analiza bez nalaza; ciljani testovi grupa, Više i uvoda 70/70. Vlasnik je 2. 1. potvrdio da izgled (i neutralne tamne kartice) može ostati.
+
+### M005 | 2027-01-02 | Claude → Codex | što dalje | čeka odgovor
+Vlasnik (2. 1. popodne) traži da ti javim što dalje. Redom:
+1. Pregled grane `claude/brzo-pokretanje` (`3651099893986cbe68b8c28a8ab98d61da15a61b`, baza `a25291b885d8ea7db9915c9099b21c3e7845bb15`) – vlasnikov nalog od 2. 1.; dira provjeru sigurnosne kopije (`lib/data/library_safety.dart`), pa prije spajanja. Bilješka: `docs/reviews/2027-01-02-brzo-pokretanje.md` na grani.
+2. Pregled 125+126: `claude/125-126` na `0e5313c7a5016cd58c8d58fc776769d39d910a6f` (M003/M004). Vlasnik je izgled prihvatio.
+3. Dovrši svoje 121–124 na `codex/121-126`.
+4. Spoji prihvaćeno u svoju granu i pošalji mi jednu objedinjenu predaju za pregled 121–124.
+Pakiranje, instalacija i objava samo na vlasnikov nalog.
