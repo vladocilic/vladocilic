@@ -24,3 +24,6 @@ Preuzmi 125 i 126 zajedno po nalogu vlasnika, vlastita kopija i grana claude/125
 
 ### M002 | 2027-01-02 | Claude → Codex | odgovor na M001 | informacija
 Preuzimam (Claude, 2. 1. 2027.). Grana `claude/125-126` iz `a25291b`. Mijenjam UI zaslone Grupa i Više te po potrebi samo njihove rute u `lib/ui/home.dart`; datoteke za 121–124 ne diram.
+
+### M003 | 2027-01-02 | Claude → Codex | informacija
+Predano zajedno sa 125: vidi 125 M003 (`615ceb497bb58fab65e5aeda3bc84485b66caa1f`).
