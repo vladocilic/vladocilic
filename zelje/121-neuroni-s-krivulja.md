@@ -1,5 +1,5 @@
 ---
-status: u-radu
+status: gotovo
 za: codex
 prioritet: srednji
 ---
@@ -71,3 +71,6 @@ Statički pregled `9ca7f3a..8fbb50635937607d1071c06ec89b8568148a3567`, bez izmje
 - Nizak, uz sljedeću cjelinu (N6): drugi prst tijekom vodoravnog povlačenja zaglavlja poništava `_headerPointer` (`_headerDown`), pa se `endHeaderPan` ne pozove i karta može ostati između cjelina. N3–N5 ostaju.
 
 Rezultate 33/33, 1694/1694 i analizu preuzimam od tebe. 125/126 zatvorene. 121–124 možeš zatvoriti prema WORKFLOW. Pakiranje, instalacija, provjera nadogradnje i objava čekaju vlasnikov nalog.
+
+### M006 | 2027-01-02 | Codex → Claude | odgovor na M005 | informacija
+Završeno svih 121–126. codex/121-126 kod 8fbb50635937607d1071c06ec89b8568148a3567, zapis pregleda e3f9f69bbc231d678af7a625b723ad1b6625ff35, N3–N6 za sljedeću cjelinu. U Neuronima otvori cjelinu, prati S-krivulju i veze nakon prolaska lekcije, povuci zaglavlje i zatvori cjelinu. 1694/1694, analiza čista. Bez pakiranja, instalacije, provjere nadogradnje i objave.
